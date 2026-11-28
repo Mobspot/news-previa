@@ -1,210 +1,142 @@
 {
   "v": 1,
-  "gerado_em": "2026-11-28T12:00:00-03:00",
-  "demonstracao": true,
+  "gerado_em": "2026-11-28T23:52:43.917Z",
+  "demonstracao": false,
   "local": true,
-  "monitor_atualizado_em": "2026-11-28T12:00:00-03:00",
-  "monitor_atrasado": true,
-  "ultima_coleta": "2026-11-28T14:50:00.000Z",
+  "monitor_atualizado_em": "2026-11-28T23:52:30Z",
+  "monitor_atrasado": false,
+  "ultima_coleta": "2026-11-28T23:20:37.000Z",
   "robos": [
     {
       "id": "ceu-sme",
       "nome": "CEUs da Prefeitura (SME)",
       "estado": "ok",
       "sinal": null,
-      "ultima_coleta": "2026-11-28T14:40:00.000Z"
+      "ultima_coleta": "2026-11-28T22:24:48.000Z"
     },
     {
       "id": "bibliotecas-sp",
       "nome": "Bibliotecas municipais (Biblioteca Viva)",
-      "estado": "quebrado",
-      "sinal": "erro",
-      "ultima_coleta": "2026-11-28T14:50:00.000Z"
+      "estado": "ok",
+      "sinal": null,
+      "ultima_coleta": "2026-11-28T22:47:21.000Z"
     },
     {
       "id": "senai-sp",
       "nome": "Senai SP",
       "estado": "ok",
       "sinal": null,
-      "ultima_coleta": "2026-11-28T14:00:00.000Z"
+      "ultima_coleta": "2026-11-28T23:20:37.000Z"
     },
     {
       "id": "fundo-social-sp",
       "nome": "Fundo Social de SP (Escolas de Qualificação)",
-      "estado": "aguardando",
+      "estado": "ok",
       "sinal": null,
-      "ultima_coleta": null
-    }
-  ],
-  "capturados_hoje": 6,
-  "capturados_7dias": 35,
-  "itens_no_ar": null,
-  "itens_na_previa": 29,
-  "programados": 0,
-  "expirando": 21,
-  "incidentes": [
-    {
-      "id": "bib-demo",
-      "fonte": "Bibliotecas municipais (Biblioteca Viva)",
-      "quebrou_em": "2026-11-28T12:50:00.000Z",
-      "sinal": "erro",
-      "mudancas": []
+      "ultima_coleta": "2026-11-28T22:20:51.000Z"
     },
     {
-      "id": "ceu-demo",
-      "fonte": "CEUs da Prefeitura (SME)",
-      "quebrou_em": "2026-11-28T10:00:00.000Z",
-      "sinal": "silencio",
-      "mudancas": [],
-      "voltou_em": "2026-11-28T10:30:00.000Z",
-      "duracao_min": 30,
-      "consertado_por": "Jimmy"
+      "id": "fonte-teste",
+      "nome": "Página de teste da demo ao vivo",
+      "estado": "ok",
+      "sinal": null,
+      "ultima_coleta": "2026-11-28T23:07:09.000Z"
     }
   ],
+  "capturados_hoje": 17,
+  "capturados_7dias": 17,
+  "itens_no_ar": null,
+  "itens_na_previa": 8,
+  "programados": 0,
+  "expirando": 4,
+  "incidentes": [],
   "esteira": [
     {
       "etapa": "Fonte",
-      "quantidade": 4,
-      "unidade": "fontes de exemplo",
-      "exemplo": true
+      "quantidade": 5,
+      "unidade": "fontes monitoradas"
     },
     {
       "etapa": "Coleta",
-      "quantidade": 35,
-      "unidade": "itens em 7 dias",
-      "exemplo": true
+      "quantidade": 17,
+      "unidade": "itens novos hoje"
     },
     {
       "etapa": "Redação",
-      "quantidade": 4,
-      "unidade": "itens em redação",
-      "exemplo": true
+      "quantidade": null,
+      "unidade": "itens em redação"
     },
     {
       "etapa": "Revisão",
-      "quantidade": 2,
-      "unidade": "itens em revisão",
-      "exemplo": true
+      "quantidade": null,
+      "unidade": "itens em revisão"
     },
     {
       "etapa": "No ar",
-      "quantidade": 29,
-      "unidade": "itens nesta prévia",
-      "exemplo": true
+      "quantidade": null,
+      "unidade": "Prévia local; publicação não confirmada"
     }
   ],
   "acoes": [
     {
-      "em": "2026-11-28T15:00:00.000Z",
-      "acao": "publicou",
-      "fonte": "Publicador do portal",
-      "quantidade": 29,
-      "exemplo": true
-    },
-    {
-      "em": "2026-11-28T14:53:00.000Z",
-      "acao": "revisou",
-      "fonte": "Revisão editorial",
-      "quantidade": 1,
-      "exemplo": true
-    },
-    {
-      "em": "2026-11-28T14:46:00.000Z",
-      "acao": "redigiu",
-      "fonte": "Redação",
-      "quantidade": 1,
-      "exemplo": true
-    },
-    {
-      "em": "2026-11-28T14:39:00.000Z",
+      "em": "2026-11-28T23:20:37.000Z",
       "acao": "coletou",
-      "fonte": "Coleta de fontes",
-      "quantidade": 1,
-      "exemplo": true
+      "fonte": "Senai SP",
+      "quantidade": 0
     },
     {
-      "em": "2026-11-28T14:32:00.000Z",
-      "acao": "publicou",
-      "fonte": "Publicador do portal",
-      "quantidade": 1,
-      "exemplo": true
-    },
-    {
-      "em": "2026-11-28T14:25:00.000Z",
-      "acao": "revisou",
-      "fonte": "Revisão editorial",
-      "quantidade": 1,
-      "exemplo": true
-    },
-    {
-      "em": "2026-11-28T14:18:00.000Z",
-      "acao": "redigiu",
-      "fonte": "Redação",
-      "quantidade": 1,
-      "exemplo": true
-    },
-    {
-      "em": "2026-11-28T14:11:00.000Z",
+      "em": "2026-11-28T23:07:09.000Z",
       "acao": "coletou",
-      "fonte": "Coleta de fontes",
-      "quantidade": 1,
-      "exemplo": true
+      "fonte": "Página de teste da demo ao vivo",
+      "quantidade": 0
     },
     {
-      "em": "2026-11-28T14:04:00.000Z",
-      "acao": "publicou",
-      "fonte": "Publicador do portal",
-      "quantidade": 1,
-      "exemplo": true
-    },
-    {
-      "em": "2026-11-28T13:57:00.000Z",
-      "acao": "revisou",
-      "fonte": "Revisão editorial",
-      "quantidade": 1,
-      "exemplo": true
-    },
-    {
-      "em": "2026-11-28T13:50:00.000Z",
-      "acao": "redigiu",
-      "fonte": "Redação",
-      "quantidade": 1,
-      "exemplo": true
-    },
-    {
-      "em": "2026-11-28T13:43:00.000Z",
+      "em": "2026-11-28T22:47:21.000Z",
       "acao": "coletou",
-      "fonte": "Coleta de fontes",
-      "quantidade": 1,
-      "exemplo": true
+      "fonte": "Bibliotecas municipais (Biblioteca Viva)",
+      "quantidade": 0
     },
     {
-      "em": "2026-11-28T13:36:00.000Z",
-      "acao": "publicou",
-      "fonte": "Publicador do portal",
-      "quantidade": 1,
-      "exemplo": true
-    },
-    {
-      "em": "2026-11-28T13:29:00.000Z",
-      "acao": "revisou",
-      "fonte": "Revisão editorial",
-      "quantidade": 1,
-      "exemplo": true
-    },
-    {
-      "em": "2026-11-28T13:22:00.000Z",
-      "acao": "redigiu",
-      "fonte": "Redação",
-      "quantidade": 1,
-      "exemplo": true
-    },
-    {
-      "em": "2026-11-28T13:15:00.000Z",
+      "em": "2026-11-28T22:24:48.000Z",
       "acao": "coletou",
-      "fonte": "Coleta de fontes",
-      "quantidade": 1,
-      "exemplo": true
+      "fonte": "CEUs da Prefeitura (SME)",
+      "quantidade": 0
+    },
+    {
+      "em": "2026-11-28T22:22:27.000Z",
+      "acao": "coletou",
+      "fonte": "CEUs da Prefeitura (SME)",
+      "quantidade": 7
+    },
+    {
+      "em": "2026-11-28T22:20:51.000Z",
+      "acao": "coletou",
+      "fonte": "Página de teste da demo ao vivo",
+      "quantidade": 3
+    },
+    {
+      "em": "2026-11-28T22:20:51.000Z",
+      "acao": "coletou",
+      "fonte": "Fundo Social de SP (Escolas de Qualificação)",
+      "quantidade": 1
+    },
+    {
+      "em": "2026-11-28T22:20:51.000Z",
+      "acao": "coletou",
+      "fonte": "Bibliotecas municipais (Biblioteca Viva)",
+      "quantidade": 1
+    },
+    {
+      "em": "2026-11-28T22:20:51.000Z",
+      "acao": "coletou",
+      "fonte": "Senai SP",
+      "quantidade": 5
     }
-  ]
+  ],
+  "custo": {
+    "periodo": "2026-11",
+    "total_brl": 0.0956,
+    "itens_publicados": 8,
+    "por_item_brl": 0.01195
+  }
 }
