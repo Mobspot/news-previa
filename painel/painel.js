@@ -1,0 +1,25 @@
+// Standalone: only config.json and the configured public JSON endpoint are required.
+const byId=id=>document.getElementById(id);
+const el=(tag,text,cls)=>{const e=document.createElement(tag);if(text!==undefined)e.textContent=String(text);if(cls)e.className=cls;return e;};
+const signal=s=>s==='silencio'?'silêncio':s;
+const dt=s=>s&&Number.isFinite(Date.parse(s))?new Date(s).toLocaleString('pt-BR',{timeZone:'America/Sao_Paulo'}):'Sem registro';
+async function refresh(){
+ const status=byId('status'),button=byId('refresh');button.disabled=true;
+ try{
+  const cr=await fetch('./config.json',{cache:'no-store'});if(!cr.ok)throw Error();const cfg=await cr.json();const target=new URL(cfg.dados_url,location.href);if(target.protocol!=='https:'&&target.origin!==location.origin)throw Error();
+  const r=await fetch(target,{cache:'no-store',signal:AbortSignal.timeout(15000)});if(!r.ok)throw Error();const p=await r.json();if(p.v!==1||!Array.isArray(p.robos)||!Array.isArray(p.incidentes))throw Error();
+  status.textContent=`${p.demonstracao?'Demonstração: números sintéticos. ':''}${p.local?'Prévia local: não comprova conteúdo no ar. ':''}Atualizado em ${dt(p.gerado_em)}.${p.monitor_atrasado&&!p.demonstracao?' Monitor sem batimento recente; verifique a operação.':''}`;
+  const stages=Array.isArray(p.esteira)?p.esteira:[{etapa:'Fonte',quantidade:p.robos.length},{etapa:'Coleta',quantidade:p.capturados_hoje},{etapa:'Redação'},{etapa:'Revisão'},{etapa:'No ar',quantidade:p.itens_no_ar}];
+  byId('pipeline').replaceChildren();for(const stage of stages){const row=el('li'),valid=Number.isSafeInteger(stage.quantidade)&&stage.quantidade>=0;row.append(el('h3',stage.etapa),el('strong',valid?stage.quantidade:'Sem registro'),el('span',stage.unidade??''));if(stage.exemplo===true)row.append(el('span','exemplo','example-badge'));byId('pipeline').append(row);}
+  byId('timeline').replaceChildren();const actions=Array.isArray(p.acoes)?p.acoes.slice(0,20):[];const verbs={revisou:'Revisou',redigiu:'Redigiu',coletou:'Coletou',quebrou:'Quebrou',consertou:'Consertou',publicou:'Publicou',expirou:'Expirou'};for(const action of actions){if(!verbs[action.acao])continue;const row=el('li'),time=el('time',dt(action.em));time.dateTime=action.em;row.append(el('strong',`${verbs[action.acao]} · ${action.fonte}${Number.isSafeInteger(action.quantidade)&&action.quantidade>=0?` · ${action.quantidade} itens`:''}`),time);if(action.exemplo===true)row.append(el('span','exemplo','example-badge'));byId('timeline').append(row);}if(!byId('timeline').children.length)byId('timeline').append(el('li','Nenhuma ação registrada.'));
+  byId('metrics').replaceChildren();
+  for(const [label,value] of [['Robôs monitorados',p.robos.length],['Capturados hoje',p.capturados_hoje],['Capturados em 7 dias',p.capturados_7dias],[p.local?'Itens na prévia':'Itens no ar',p.local?p.itens_na_previa:p.itens_no_ar],['Programados / expirando',`${p.programados} / ${p.expirando}`]]){const d=el('div',undefined,'metric');d.append(el('strong',value),el('span',label));byId('metrics').append(d);}
+  byId('robot-list').replaceChildren();byId('robots').hidden=!p.robos.length;
+  for(const bot of p.robos){const d=el('article',undefined,'robot'),st=['ok','quebrado','aguardando'].includes(bot.estado)?bot.estado:'aguardando';d.append(el('span',st==='ok'?'● Em operação':st==='quebrado'?'● Precisa de atenção':'○ Aguardando',`state ${st}`),el('h3',bot.nome),el('p',`Última coleta: ${dt(bot.ultima_coleta)}`));if(bot.sinal)d.append(el('p',`Sinal: ${signal(bot.sinal)}`));byId('robot-list').append(d);}
+  byId('incident-list').replaceChildren();byId('incidents').hidden=!p.incidentes.length;
+  for(const inc of p.incidentes){const row=el('article',undefined,'incident');for(const [label,value]of [['Fonte / sinal',`${inc.fonte} · ${signal(inc.sinal)}`],['Quebrou',dt(inc.quebrou_em)],['Voltou',inc.voltou_em?dt(inc.voltou_em):'Em aberto'],['Recuperação',inc.voltou_em?`${inc.duracao_min} min · ${inc.consertado_por}`:'Aguardando conserto']]){const d=el('div');d.append(el('small',label),el('strong',value));row.append(d);}byId('incident-list').append(row);}
+  const ranking=Array.isArray(p.ranking)?p.ranking:[];byId('ranking').hidden=!ranking.length;byId('ranking').querySelector('ol').replaceChildren();for(const x of ranking){if(!/^\/(agenda|cursos|vagas|servicos|noticias)\/[a-z0-9-]+\/$/.test(x.url))continue;const li=el('li'),a=el('a',`${x.titulo} · ${x.cliques} cliques`);a.href='https://news.mobspot.com.br'+x.url;li.append(a);byId('ranking').querySelector('ol').append(li);}
+  byId('cost').hidden=!p.custo;byId('cost').querySelector('div').replaceChildren();if(p.custo){byId('cost').querySelector('div').append(el('strong',new Intl.NumberFormat('pt-BR',{style:'currency',currency:'BRL'}).format(p.custo.por_item_brl)),el('p',`${p.custo.itens_publicados} itens publicados · período ${p.custo.periodo}`));}
+ }catch{status.textContent='Dados indisponíveis. A última atualização não pôde ser confirmada.';}finally{button.disabled=false;}
+}
+byId('refresh').addEventListener('click',refresh);refresh();
