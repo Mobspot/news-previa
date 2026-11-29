@@ -1,11 +1,11 @@
 {
   "v": 1,
-  "gerado_em": "2026-11-29T17:48:52.175Z",
+  "gerado_em": "2026-11-29T18:05:34.250Z",
   "demonstracao": false,
   "local": true,
-  "monitor_atualizado_em": "2026-11-29T17:48:30Z",
+  "monitor_atualizado_em": "2026-11-29T17:58:30Z",
   "monitor_atrasado": false,
-  "ultima_coleta": "2026-11-29T17:35:00.000Z",
+  "ultima_coleta": "2026-11-29T17:48:30.000Z",
   "robos": [
     {
       "id": "ceu-sme",
@@ -19,7 +19,7 @@
       "nome": "Bibliotecas municipais (Biblioteca Viva)",
       "estado": "ok",
       "sinal": null,
-      "ultima_coleta": "2026-11-29T17:07:33.000Z"
+      "ultima_coleta": "2026-11-29T17:48:30.000Z"
     },
     {
       "id": "senai-sp",
@@ -85,6 +85,12 @@
     }
   ],
   "acoes": [
+    {
+      "em": "2026-11-29T18:05:08.000Z",
+      "acao": "coletou",
+      "fonte": "Senai SP",
+      "quantidade": 0
+    },
     {
       "em": "2026-11-29T17:48:30.000Z",
       "acao": "coletou",
@@ -198,18 +204,12 @@
       "acao": "coletou",
       "fonte": "Fundo Social de SP (Escolas de Qualificação)",
       "quantidade": 0
-    },
-    {
-      "em": "2026-11-29T07:08:09.000Z",
-      "acao": "coletou",
-      "fonte": "Página de teste da demo ao vivo",
-      "quantidade": 0
     }
   ],
   "custo": {
     "periodo": "2026-11",
-    "total_brl": 6.0173,
+    "total_brl": 6.0318,
     "itens_publicados": 13,
-    "por_item_brl": 0.46286923076923076
+    "por_item_brl": 0.46398461538461533
   }
 }
