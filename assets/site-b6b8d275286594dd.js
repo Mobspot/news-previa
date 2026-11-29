@@ -10,7 +10,7 @@ document.querySelector('.menu-toggle')?.addEventListener('click',e=>{const b=e.c
 document.addEventListener('keydown',e=>{if(e.key==='Escape'){document.querySelector('#navigation')?.classList.remove('open');document.querySelector('.menu-toggle')?.setAttribute('aria-expanded','false');document.querySelectorAll('.share[open]').forEach(x=>x.open=false);}});
 document.querySelectorAll('[data-font]').forEach(b=>b.addEventListener('click',()=>{scale=Math.max(0,Math.min(3,scale+Number(b.dataset.font)));applyFont();save('pzs-font',scale);}));
 contrast?.addEventListener('click',()=>{const active=document.body.classList.toggle('contrast');contrast.setAttribute('aria-pressed',String(active));save('pzs-contrast',active);});
-document.querySelectorAll('[data-copy]').forEach(b=>b.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(b.dataset.copy);status('Link copiado.');b.textContent='Link copiado';}catch{status('Cópia indisponível. Use WhatsApp ou copie o endereço da página.');b.textContent='Copie o endereço da página';}}));
+document.querySelectorAll('[data-copy]').forEach(b=>b.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(b.dataset.copy);status('Link copiado.');b.classList.add('copied');b.title='Link copiado';setTimeout(()=>{b.classList.remove('copied');b.title='Copiar link';},2500);}catch{status('Cópia indisponível. Use WhatsApp ou copie o endereço da página.');}}));
 document.querySelectorAll('[data-share]').forEach(b=>b.addEventListener('click',async()=>{try{if(navigator.share)await navigator.share({title:b.dataset.title,url:b.dataset.share});else status('Escolha WhatsApp ou copiar link neste menu.');}catch(e){if(e.name!=='AbortError')status('Compartilhamento indisponível. Use as alternativas neste menu.');}}));
 const form=document.querySelector('#search-form');
 if(form){
@@ -23,19 +23,4 @@ if(form){
   });
 }
 
-// Move the same control, retaining open state, focus and event handlers.
-const placeCardShare=img=>{
- const card=img.closest('.card'),control=card?.querySelector('.card-share');
- if(!control)return;
- const target=card.querySelector(img.getBoundingClientRect().width<200?'.meta':'.card-media');
- if(target&&control.parentElement!==target){
-  const focused=control.contains(document.activeElement)?document.activeElement:null;
-  target.append(control);focused?.focus({preventScroll:true});
- }
-};
-const cardImages=[...document.querySelectorAll('.card-media img')];
-cardImages.forEach(placeCardShare);
-if(typeof ResizeObserver!=='undefined'){
- const shareObserver=new ResizeObserver(entries=>entries.forEach(({target})=>placeCardShare(target)));
- cardImages.forEach(img=>shareObserver.observe(img));
-}else window.addEventListener('resize',()=>cardImages.forEach(placeCardShare));
+

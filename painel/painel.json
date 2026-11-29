@@ -1,11 +1,11 @@
 {
   "v": 1,
-  "gerado_em": "2026-11-29T20:49:54.296Z",
+  "gerado_em": "2026-11-29T20:57:46.123Z",
   "demonstracao": false,
   "local": true,
-  "monitor_atualizado_em": "2026-11-29T20:44:48Z",
+  "monitor_atualizado_em": "2026-11-29T20:55:30Z",
   "monitor_atrasado": false,
-  "ultima_coleta": "2026-11-29T20:37:12.000Z",
+  "ultima_coleta": "2026-11-29T20:48:58.000Z",
   "robos": [
     {
       "id": "ceu-sme",
@@ -55,19 +55,26 @@
       "estado": "ok",
       "sinal": null,
       "ultima_coleta": "2026-11-29T20:10:30.000Z"
+    },
+    {
+      "id": "subprefeituras-zs",
+      "nome": "Subprefeituras da Zona Sul (Prefeitura de SP)",
+      "estado": "ok",
+      "sinal": null,
+      "ultima_coleta": "2026-11-29T20:48:58.000Z"
     }
   ],
   "capturados_hoje": 33,
   "capturados_7dias": 50,
   "itens_no_ar": null,
-  "itens_na_previa": 27,
+  "itens_na_previa": 31,
   "programados": 0,
   "expirando": 14,
   "incidentes": [],
   "esteira": [
     {
       "etapa": "Fonte",
-      "quantidade": 7,
+      "quantidade": 8,
       "unidade": "fontes monitoradas"
     },
     {
@@ -92,6 +99,12 @@
     }
   ],
   "acoes": [
+    {
+      "em": "2026-11-29T20:55:54.000Z",
+      "acao": "coletou",
+      "fonte": "Fábricas de Cultura (unidades da Zona Sul)",
+      "quantidade": 0
+    },
     {
       "em": "2026-11-29T20:48:58.000Z",
       "acao": "coletou",
@@ -205,18 +218,12 @@
       "acao": "coletou",
       "fonte": "Fábricas de Cultura (unidades da Zona Sul)",
       "quantidade": 12
-    },
-    {
-      "em": "2026-11-29T18:35:01.000Z",
-      "acao": "coletou",
-      "fonte": "Bibliotecas municipais (Biblioteca Viva)",
-      "quantidade": 0
     }
   ],
   "custo": {
     "periodo": "2026-11",
-    "total_brl": 7.3699,
-    "itens_publicados": 27,
-    "por_item_brl": 0.2729592592592593
+    "total_brl": 7.4555,
+    "itens_publicados": 31,
+    "por_item_brl": 0.2405
   }
 }
