@@ -2,13 +2,13 @@
   "v": 1,
   "codigo": "news",
   "subdominio": "news.mobspot.com.br",
-  "release": "94c389a51a787f872760bc35",
+  "release": "cc4a197b365311f08799d892",
   "template_versao": "portal-0.1.0",
   "modo": "previa",
-  "gerado_em": "2026-11-29T18:38:29.573Z",
+  "gerado_em": "2026-11-29T18:45:57.772Z",
   "demonstracao": false,
   "og_origem": "fallback-editorial",
-  "og_url": "/_releases/94c389a51a787f872760bc35/assets/og-a25ff16ad0aef170.png",
+  "og_url": "/_releases/cc4a197b365311f08799d892/assets/og-a25ff16ad0aef170.png",
   "itens": [
     {
       "id": "0afc319cc4ea1a8e",
@@ -24,6 +24,11 @@
       "id": "2da21e174d423d55",
       "url": "/agenda/oficina-de-percussao-com-libras-na-fabrica-de-cultura-capao/",
       "valido_ate": "2026-12-03T23:59:59-03:00"
+    },
+    {
+      "id": "4900bbe196b04833",
+      "url": "/agenda/bate-papo-sobre-acessibilidade-na-fabrica-de-cultura-capao/",
+      "valido_ate": "2026-12-04T23:59:59-03:00"
     },
     {
       "id": "61864db703db6b78",
@@ -66,14 +71,39 @@
       "valido_ate": "2026-11-30T23:59:59-03:00"
     },
     {
+      "id": "820e3c823156fb9c",
+      "url": "/agenda/som-di-quintal-tem-edicao-especial-na-casa-de-cultura-m-boi/",
+      "valido_ate": "2026-12-05T23:59:59-03:00"
+    },
+    {
       "id": "89b5041058b36db7",
       "url": "/agenda/baile-zouk-no-ceu-caminho-do-mar/",
       "valido_ate": "2026-11-29T23:59:59-03:00"
     },
     {
+      "id": "91934e73cb230d14",
+      "url": "/agenda/contacao-de-historia-sobre-circo-e-samba-na-fabrica-de-cultura-jardim/",
+      "valido_ate": "2026-12-09T23:59:59-03:00"
+    },
+    {
       "id": "94f86f6229c8fa99",
       "url": "/noticias/bom-prato-de-capao-redondo-e-santo-amaro-funciona-no/",
       "valido_ate": "2026-12-18T11:07:45-03:00"
+    },
+    {
+      "id": "9a6ac66cc1b32f6f",
+      "url": "/agenda/oficina-de-criacao-de-brinquedos-na-fabrica-de-cultura-jardim-sao/",
+      "valido_ate": "2026-12-05T23:59:59-03:00"
+    },
+    {
+      "id": "9cab02a0f76d9a3b",
+      "url": "/agenda/ciranda-do-brincar-na-fabrica-de-cultura-jardim-sao/",
+      "valido_ate": "2026-12-04T23:59:59-03:00"
+    },
+    {
+      "id": "adf26aa9900623bb",
+      "url": "/agenda/bibliocine-sobre-historias-lgbtqiapn-no-capao/",
+      "valido_ate": "2026-12-05T23:59:59-03:00"
     },
     {
       "id": "c480ccc54f5199e8",
@@ -104,6 +134,7 @@
   "paginas": [
     "/",
     "/agenda/",
+    "/agenda/jardim-sao-luis/",
     "/agenda/capao-redondo/",
     "/cursos/",
     "/cursos/santo-amaro/",
@@ -111,11 +142,13 @@
     "/noticias/vila-mariana/",
     "/bairros/",
     "/bairro/santo-amaro/",
+    "/bairro/jardim-sao-luis/",
     "/bairro/capao-redondo/",
     "/bairro/vila-mariana/",
     "/noticias/evento-sobre-os-300-anos-do-cafe-na-vila/",
     "/agenda/roda-de-conversa-e-oficina-sobre-presentes-na-fabrica-de-cultura-jardim/",
     "/agenda/oficina-de-percussao-com-libras-na-fabrica-de-cultura-capao/",
+    "/agenda/bate-papo-sobre-acessibilidade-na-fabrica-de-cultura-capao/",
     "/cursos/curso-de-confeiteiro-aos-sabados-no-senai-santo-amaro-comeca-em-6-de-fev/",
     "/noticias/bom-prato-movel-muda-de-endereco-em-cidade/",
     "/agenda/2-semana-de-moda-periferica-na-fabrica-de-cultura-jardim-sao/",
@@ -124,8 +157,13 @@
     "/agenda/encontro-com-marina-corazza-na-fabrica-de-cultura-capao/",
     "/cursos/curso-de-fabricacao-de-ovos-de-pascoa-no-senai-santo-amaro/",
     "/agenda/corpo-que-samba-leva-samba-rock-ao-ceu-tres-lagos/",
+    "/agenda/som-di-quintal-tem-edicao-especial-na-casa-de-cultura-m-boi/",
     "/agenda/baile-zouk-no-ceu-caminho-do-mar/",
+    "/agenda/contacao-de-historia-sobre-circo-e-samba-na-fabrica-de-cultura-jardim/",
     "/noticias/bom-prato-de-capao-redondo-e-santo-amaro-funciona-no/",
+    "/agenda/oficina-de-criacao-de-brinquedos-na-fabrica-de-cultura-jardim-sao/",
+    "/agenda/ciranda-do-brincar-na-fabrica-de-cultura-jardim-sao/",
+    "/agenda/bibliocine-sobre-historias-lgbtqiapn-no-capao/",
     "/agenda/sarau-afrikanse-no-ceu-casa-blanca/",
     "/noticias/concurso-do-ipa-abre-98-vagas-para-atuacao-em-unidades-da-capital/",
     "/agenda/geracao-portela-canta-clara-nunes-no-ceu-paraisopolis/",
@@ -134,110 +172,148 @@
     "/expediente/"
   ],
   "contagens": {
-    "/agenda/": 9,
-    "/agenda/capao-redondo/": 3,
+    "/agenda/": 15,
+    "/agenda/jardim-sao-luis/": 5,
+    "/agenda/capao-redondo/": 6,
     "/cursos/": 4,
     "/cursos/santo-amaro/": 4,
     "/noticias/": 5,
     "/noticias/vila-mariana/": 3,
     "/bairro/santo-amaro/": 4,
-    "/bairro/capao-redondo/": 4,
+    "/bairro/jardim-sao-luis/": 5,
+    "/bairro/capao-redondo/": 7,
     "/bairro/vila-mariana/": 3
   },
   "checks": {
-    "html": 33,
+    "html": 41,
     "links": "ok",
     "jsonld": "ok",
     "paginas_ralas": "ok",
     "og_bytes": 12778
   },
   "bytes_por_pagina": {
-    "index.html": 767762,
-    "agenda/index.html": 487024,
-    "agenda/capao-redondo/index.html": 410374,
-    "cursos/index.html": 391344,
-    "cursos/santo-amaro/index.html": 391498,
-    "noticias/index.html": 449452,
-    "noticias/vila-mariana/index.html": 350117,
-    "bairros/index.html": 128604,
-    "bairro/santo-amaro/index.html": 196329,
-    "bairro/capao-redondo/index.html": 258340,
-    "bairro/vila-mariana/index.html": 197372,
-    "noticias/evento-sobre-os-300-anos-do-cafe-na-vila/index.html": 342478,
-    "agenda/roda-de-conversa-e-oficina-sobre-presentes-na-fabrica-de-cultura-jardim/index.html": 257333,
-    "agenda/oficina-de-percussao-com-libras-na-fabrica-de-cultura-capao/index.html": 430010,
-    "cursos/curso-de-confeiteiro-aos-sabados-no-senai-santo-amaro-comeca-em-6-de-fev/index.html": 327734,
-    "noticias/bom-prato-movel-muda-de-endereco-em-cidade/index.html": 356337,
-    "agenda/2-semana-de-moda-periferica-na-fabrica-de-cultura-jardim-sao/index.html": 485370,
-    "cursos/curso-de-autocad-2d-no-senai-santo-amaro/index.html": 386979,
-    "agenda/retrospectiva-2026-na-fabrica-de-cultura-capao/index.html": 414344,
-    "agenda/encontro-com-marina-corazza-na-fabrica-de-cultura-capao/index.html": 334552,
-    "cursos/curso-de-fabricacao-de-ovos-de-pascoa-no-senai-santo-amaro/index.html": 225754,
-    "agenda/corpo-que-samba-leva-samba-rock-ao-ceu-tres-lagos/index.html": 264201,
-    "agenda/baile-zouk-no-ceu-caminho-do-mar/index.html": 310155,
-    "noticias/bom-prato-de-capao-redondo-e-santo-amaro-funciona-no/index.html": 270327,
-    "agenda/sarau-afrikanse-no-ceu-casa-blanca/index.html": 263189,
-    "noticias/concurso-do-ipa-abre-98-vagas-para-atuacao-em-unidades-da-capital/index.html": 238857,
-    "agenda/geracao-portela-canta-clara-nunes-no-ceu-paraisopolis/index.html": 320337,
-    "cursos/curso-de-confeiteiro-no-senai-santo-amaro-comeca-em-2-de-fevereiro/index.html": 226230,
-    "noticias/visitas-guiadas-gratuitas-ao-cafezal-do-instituto-biologico-na-vila/index.html": 353123,
-    "expediente/index.html": 128119,
-    "busca/index.html": 127036,
-    "404.html": 126456,
+    "index.html": 768355,
+    "agenda/index.html": 587137,
+    "agenda/jardim-sao-luis/index.html": 515319,
+    "agenda/capao-redondo/index.html": 476135,
+    "cursos/index.html": 391400,
+    "cursos/santo-amaro/index.html": 391554,
+    "noticias/index.html": 449505,
+    "noticias/vila-mariana/index.html": 350167,
+    "bairros/index.html": 129232,
+    "bairro/santo-amaro/index.html": 196385,
+    "bairro/jardim-sao-luis/index.html": 201516,
+    "bairro/capao-redondo/index.html": 278403,
+    "bairro/vila-mariana/index.html": 197422,
+    "noticias/evento-sobre-os-300-anos-do-cafe-na-vila/index.html": 342528,
+    "agenda/roda-de-conversa-e-oficina-sobre-presentes-na-fabrica-de-cultura-jardim/index.html": 281289,
+    "agenda/oficina-de-percussao-com-libras-na-fabrica-de-cultura-capao/index.html": 450070,
+    "agenda/bate-papo-sobre-acessibilidade-na-fabrica-de-cultura-capao/index.html": 389177,
+    "cursos/curso-de-confeiteiro-aos-sabados-no-senai-santo-amaro-comeca-em-6-de-fev/index.html": 327790,
+    "noticias/bom-prato-movel-muda-de-endereco-em-cidade/index.html": 356393,
+    "agenda/2-semana-de-moda-periferica-na-fabrica-de-cultura-jardim-sao/index.html": 509326,
+    "cursos/curso-de-autocad-2d-no-senai-santo-amaro/index.html": 387035,
+    "agenda/retrospectiva-2026-na-fabrica-de-cultura-capao/index.html": 434404,
+    "agenda/encontro-com-marina-corazza-na-fabrica-de-cultura-capao/index.html": 354612,
+    "cursos/curso-de-fabricacao-de-ovos-de-pascoa-no-senai-santo-amaro/index.html": 225810,
+    "agenda/corpo-que-samba-leva-samba-rock-ao-ceu-tres-lagos/index.html": 264240,
+    "agenda/som-di-quintal-tem-edicao-especial-na-casa-de-cultura-m-boi/index.html": 372478,
+    "agenda/baile-zouk-no-ceu-caminho-do-mar/index.html": 310194,
+    "agenda/contacao-de-historia-sobre-circo-e-samba-na-fabrica-de-cultura-jardim/index.html": 256294,
+    "noticias/bom-prato-de-capao-redondo-e-santo-amaro-funciona-no/index.html": 270386,
+    "agenda/oficina-de-criacao-de-brinquedos-na-fabrica-de-cultura-jardim-sao/index.html": 246185,
+    "agenda/ciranda-do-brincar-na-fabrica-de-cultura-jardim-sao/index.html": 245771,
+    "agenda/bibliocine-sobre-historias-lgbtqiapn-no-capao/index.html": 425156,
+    "agenda/sarau-afrikanse-no-ceu-casa-blanca/index.html": 263228,
+    "noticias/concurso-do-ipa-abre-98-vagas-para-atuacao-em-unidades-da-capital/index.html": 238907,
+    "agenda/geracao-portela-canta-clara-nunes-no-ceu-paraisopolis/index.html": 320393,
+    "cursos/curso-de-confeiteiro-no-senai-santo-amaro-comeca-em-2-de-fevereiro/index.html": 226286,
+    "noticias/visitas-guiadas-gratuitas-ao-cafezal-do-instituto-biologico-na-vila/index.html": 353173,
+    "expediente/index.html": 128175,
+    "busca/index.html": 127092,
+    "404.html": 126512,
     "painel/index.html": 124414
   },
   "arquivos": {
     "404.html": {
-      "sha256": "7791ddb171dadbbe7ce0e99f9fdf9997364b1ea81810827dd5fecf8f7ba19377",
-      "bytes": 4822
+      "sha256": "46e17b7354c6c447527e242ddc3a644a0418b388472a943f509542db10dd89e2",
+      "bytes": 4878
     },
     "_headers": {
       "sha256": "e862d7188e7c44bf8e67408d269b16194ce779fe9867f53713a926275a60a1dd",
       "bytes": 122
     },
     "agenda/2-semana-de-moda-periferica-na-fabrica-de-cultura-jardim-sao/index.html": {
-      "sha256": "4edcd1893cab04368744ebc5ddcc6b456f25567a03d2c710a20611af2f34bf30",
-      "bytes": 28760
+      "sha256": "4980b771283fa589365d9c3a14b55b9a55efc090ce9bdbe2cc0ea5b7dd66e128",
+      "bytes": 34723
     },
     "agenda/baile-zouk-no-ceu-caminho-do-mar/index.html": {
-      "sha256": "92875416013e38525334becffed7ae28dc586d696d496e04d6bc5184c4341a4e",
-      "bytes": 30498
+      "sha256": "c1da64091778b11f42bcf5907dad43b3db05b8ca59945f0d79a8301f9dd5e326",
+      "bytes": 30537
+    },
+    "agenda/bate-papo-sobre-acessibilidade-na-fabrica-de-cultura-capao/index.html": {
+      "sha256": "77a8f061fb06dd181c229eb4a82869921f0a78683b297c4d30fe53f61133526c",
+      "bytes": 34198
+    },
+    "agenda/bibliocine-sobre-historias-lgbtqiapn-no-capao/index.html": {
+      "sha256": "d52701499be0ced942888f564554c31cc2c6b331e2199eb1e85ca10077c975a1",
+      "bytes": 33770
     },
     "agenda/capao-redondo/index.html": {
-      "sha256": "4dddd2c6215b9a0ebbb2262d4c75862f85e9c0a23c0ba75f72fdbecb624adaff",
-      "bytes": 26901
+      "sha256": "b27164706e5432198c7c1dda789de2ccae1537786e7b10588bf78f1249f7f6f3",
+      "bytes": 35524
+    },
+    "agenda/ciranda-do-brincar-na-fabrica-de-cultura-jardim-sao/index.html": {
+      "sha256": "bd8fb349c624f28183e44506bd0f24335e6a3b4b35784a5da0df1bdc16fb4314",
+      "bytes": 34213
+    },
+    "agenda/contacao-de-historia-sobre-circo-e-samba-na-fabrica-de-cultura-jardim/index.html": {
+      "sha256": "305658948097376c96cdb2cccd7a6e62c5d9f9dcf71c74d4fa6a234873984973",
+      "bytes": 34766
     },
     "agenda/corpo-que-samba-leva-samba-rock-ao-ceu-tres-lagos/index.html": {
-      "sha256": "4d524d9799582ffa7384a3445d14676e2cc36b70e78838644ae8cefaa1dc3b39",
-      "bytes": 30308
+      "sha256": "eaa769305e4d985f658fc13a5a63cef78cd4c2ee3ae2f28bc685ff8264e861e5",
+      "bytes": 30347
     },
     "agenda/encontro-com-marina-corazza-na-fabrica-de-cultura-capao/index.html": {
-      "sha256": "02c2e8a98bf39b3cf330cacb4d4665d691f036ebb8a08d2d6f5182e8e39686bb",
-      "bytes": 30999
+      "sha256": "8fed52c53048de8554de0740a6bd2bb2dd294c271c178e0a91edd9acd4d2ebcb",
+      "bytes": 33943
     },
     "agenda/geracao-portela-canta-clara-nunes-no-ceu-paraisopolis/index.html": {
-      "sha256": "ce90748b8a18e9e64e11f1c0849dad504db304f79d9974b65aed2845e800436b",
-      "bytes": 24779
+      "sha256": "dfa9215c227e88c605fb9d1f3243125a79c6afb41d4fc532a8e035af8a5dfc10",
+      "bytes": 24835
     },
     "agenda/index.html": {
-      "sha256": "24cd969a4d2050b1c6289e422197219b0f415ccc9dea6eef5f83c70e8c18aaff",
-      "bytes": 43608
+      "sha256": "84877e4ac6b04454f7b4e6341c4c97337b859fc59db413e6a8042b8029ddf0dd",
+      "bytes": 60862
+    },
+    "agenda/jardim-sao-luis/index.html": {
+      "sha256": "8c298a2ce98e53ef710106be613117bb92b7f884974a291a138778fc75eabbaa",
+      "bytes": 32988
+    },
+    "agenda/oficina-de-criacao-de-brinquedos-na-fabrica-de-cultura-jardim-sao/index.html": {
+      "sha256": "5a8fdec951faee943ea5e76974bc7631951026e8dd6d5c476e6f7d5065e154e6",
+      "bytes": 34627
     },
     "agenda/oficina-de-percussao-com-libras-na-fabrica-de-cultura-capao/index.html": {
-      "sha256": "171765d3727a66094b17d76509d64439156a56fc05464fd600b581dd3986608a",
-      "bytes": 30975
+      "sha256": "a3553d8acdcec5ec1ec6e018e0f0a746056abafd0db828fe26cbc8b520842e3a",
+      "bytes": 33919
     },
     "agenda/retrospectiva-2026-na-fabrica-de-cultura-capao/index.html": {
-      "sha256": "45cc6efe09870546eeae20d37c1325285ddf3bed40caea45983d05084f4c88b3",
-      "bytes": 30871
+      "sha256": "c9a0cbcbc42a694fd5377bfda13c46d4b302a98f7d654f2e9ae871a43c611afd",
+      "bytes": 33815
     },
     "agenda/roda-de-conversa-e-oficina-sobre-presentes-na-fabrica-de-cultura-jardim/index.html": {
-      "sha256": "721b3ad94f372c9121312657ffd5dbfc660a72a867733dd8f55401bc3d137ffd",
-      "bytes": 28452
+      "sha256": "a2f15817367fe2cd35206ff4b994a03c9094eb8a8c397ffae495c71101b5e2ee",
+      "bytes": 34415
     },
     "agenda/sarau-afrikanse-no-ceu-casa-blanca/index.html": {
-      "sha256": "7afa8918352b70136bab69b94d99d308642381821a3accfcd57acc8b7d40be76",
-      "bytes": 30213
+      "sha256": "aca2864d1faccb82e999859c6908c2f7968a3674c08b94f41456b4d8bb821cf7",
+      "bytes": 30252
+    },
+    "agenda/som-di-quintal-tem-edicao-especial-na-casa-de-cultura-m-boi/index.html": {
+      "sha256": "5b121bf31d7ff365f7d33249a8a69010d64fe37a3c2203ab1df8ffbde3f64d02",
+      "bytes": 34126
     },
     "assets/font-02194deb92d3975d.woff2": {
       "sha256": "02194deb92d3975dd30e11a3824a1f1db32b48c93654e60560cb81ce8e7b5f95",
@@ -254,6 +330,14 @@
     "assets/font-f9a06e79cd3a2a20.woff2": {
       "sha256": "f9a06e79cd3a2a20951c0f0e28f66dd0e6d3fda73911d640a2125c8fcb78f21a",
       "bytes": 24452
+    },
+    "assets/img-000d6286f0ed410f.webp": {
+      "sha256": "000d6286f0ed410f231f799accb397d9a84f5e4eed0e017dc51aa96d43852f91",
+      "bytes": 10056
+    },
+    "assets/img-00cbe87cf76db5ff.jpg": {
+      "sha256": "00cbe87cf76db5ffa93db058d14a76e9f23c8366455b63e907c83e3857f296f7",
+      "bytes": 33396
     },
     "assets/img-01afc1d928610c4e.webp": {
       "sha256": "01afc1d928610c4e9ca18aef003ee88359de4cddd1e36452dac4e6a8c9370a9d",
@@ -287,6 +371,14 @@
       "sha256": "10702ed2ff41471d850e29f092bd4fdf6b835dbae1073768fc02b4b46de743e5",
       "bytes": 15756
     },
+    "assets/img-1133d85a544ab5ae.webp": {
+      "sha256": "1133d85a544ab5aeaca2c1b31c2d308d5bff2638011b62130fcdc8c47b60288f",
+      "bytes": 73270
+    },
+    "assets/img-121f8f19ba587186.jpg": {
+      "sha256": "121f8f19ba5871868d01f43af28e7fae402ff1b580a689e92d817ad921d70090",
+      "bytes": 136414
+    },
     "assets/img-1227b15e080ea6fb.webp": {
       "sha256": "1227b15e080ea6fb34f157bf7d3755a964a66ca4abe4b9acdfce1b8256677139",
       "bytes": 1768
@@ -298,6 +390,10 @@
     "assets/img-20db967cf6bc6856.webp": {
       "sha256": "20db967cf6bc6856cc6497b9d74c9e7f280ff77d23676a6d5e3c14a0036b79e5",
       "bytes": 5754
+    },
+    "assets/img-22021341d0d37dc7.webp": {
+      "sha256": "22021341d0d37dc734826f45c24569bae206971ac7110b39dc11605c869ded0c",
+      "bytes": 1760
     },
     "assets/img-28292c889ea66ced.webp": {
       "sha256": "28292c889ea66cedaf8ab69d6694da79bc6da3320bd933a7fba5a445644338db",
@@ -327,13 +423,29 @@
       "sha256": "30493f38f38aa880a895258a9086526dd2b2d3a6d53bedf21021d475a59a54b6",
       "bytes": 166352
     },
+    "assets/img-308a28ca200007e0.jpg": {
+      "sha256": "308a28ca200007e0f0515813136d922339c0a8096762771c51e8a92c159ec656",
+      "bytes": 18532
+    },
+    "assets/img-314719d785ea350e.webp": {
+      "sha256": "314719d785ea350e880fdda1d5685a56d63545aebd0159e420c5f73811d23e28",
+      "bytes": 15378
+    },
     "assets/img-33178d3f5ed5e87b.webp": {
       "sha256": "33178d3f5ed5e87bca304bb3b2f5b5be1ddbce72bd995c7d6a23c55d2638bb74",
       "bytes": 79220
     },
+    "assets/img-33e6bf90ae10cbc4.jpg": {
+      "sha256": "33e6bf90ae10cbc4bf1f21889ed933c9e37312cac2d36060f1d3a630cb4573cd",
+      "bytes": 30742
+    },
     "assets/img-346803a3890a5883.webp": {
       "sha256": "346803a3890a58833277e7e185ab713fd9ad1d3b748ac671c495d028bc64a8ab",
       "bytes": 154210
+    },
+    "assets/img-3864313f1e3c1abe.webp": {
+      "sha256": "3864313f1e3c1abeaab57d002df2ff9f7efc8a72b0cfae350c62a28b17eba7ab",
+      "bytes": 61792
     },
     "assets/img-39c5498b7a494a80.webp": {
       "sha256": "39c5498b7a494a80bab5e4e87ff9c167cd14affc83d9200a13646fe3cdd87fbf",
@@ -347,13 +459,33 @@
       "sha256": "3d58ce8708d2e189bb0292149806f707c1dac47522968a531d4ad9d285811241",
       "bytes": 235823
     },
+    "assets/img-3d9855c2c5a72698.webp": {
+      "sha256": "3d9855c2c5a72698598502faaa0c354140a5d40af54c4e42479e5ab40d01f128",
+      "bytes": 16896
+    },
     "assets/img-3ea1fbba7846b641.jpg": {
       "sha256": "3ea1fbba7846b641c20cbe523b06eab328a2c908cc2fcc5d57c396789b163ef0",
       "bytes": 6378
     },
+    "assets/img-409b98840813d447.jpg": {
+      "sha256": "409b98840813d44782a780840883b4254ecea57d3836ec211862126a9b10b12f",
+      "bytes": 26006
+    },
     "assets/img-411eced2a7647f1e.webp": {
       "sha256": "411eced2a7647f1e31a4cc5eec1e4bfef9c23bfdcf5d0dfabcf64d90a34c669b",
       "bytes": 17442
+    },
+    "assets/img-4138f175125f3868.webp": {
+      "sha256": "4138f175125f38680192cad845305debb56f6231e6e0d3717a44e97e62e5eeef",
+      "bytes": 6464
+    },
+    "assets/img-44321894ac11173a.jpg": {
+      "sha256": "44321894ac11173a5ec4c0ccaa711ab4ca00f951088a7958a691c494be69a46e",
+      "bytes": 17116
+    },
+    "assets/img-4557507a3849ef92.webp": {
+      "sha256": "4557507a3849ef924cb90a41e18eedb0f2ff739f5e6f3db501249220c7ea7f45",
+      "bytes": 16140
     },
     "assets/img-46a76ae0f9b90e89.jpg": {
       "sha256": "46a76ae0f9b90e8976edb1d6fbaa38d4408ba4d22f0fe9ed382cd2c7073c2972",
@@ -366,6 +498,14 @@
     "assets/img-4dc902f42116e18e.jpg": {
       "sha256": "4dc902f42116e18e9374dac7b56d64eb05053d5f0aa12aadcec5aebd6e1445d5",
       "bytes": 18614
+    },
+    "assets/img-51ac238215b1058f.jpg": {
+      "sha256": "51ac238215b1058fb40d64e28dd9c1ab5e70e3b53fab02b2cb14c4767a096353",
+      "bytes": 174319
+    },
+    "assets/img-52ac9e0f1b446dd3.jpg": {
+      "sha256": "52ac9e0f1b446dd3da7323400d4abf27b66a7dc3bfeca811a3545a3408247067",
+      "bytes": 8185
     },
     "assets/img-56a5689a0379159a.jpg": {
       "sha256": "56a5689a0379159a7a2db825159353ef52685ca59546bab08dcad1edd60a331d",
@@ -383,6 +523,14 @@
       "sha256": "586af8157fe8735d8df4ebb34f5c956c664f6de661d44a6ecd10358a329959d0",
       "bytes": 25423
     },
+    "assets/img-587021712989cc76.webp": {
+      "sha256": "587021712989cc76977586ac594a02aff124a2e941b76e16b8ec4f441c005d05",
+      "bytes": 2752
+    },
+    "assets/img-593c3aae4ce4e052.jpg": {
+      "sha256": "593c3aae4ce4e052eb150ba90a70480b85679db45968f014d77109689388ec93",
+      "bytes": 28939
+    },
     "assets/img-5b4d0b88d58c532b.webp": {
       "sha256": "5b4d0b88d58c532b67c4192ef5a260672434808b49ba7e7cde90c87eaef8832c",
       "bytes": 2106
@@ -398,6 +546,10 @@
     "assets/img-60999a19ff062e8c.webp": {
       "sha256": "60999a19ff062e8cc8c4d7f7b8f19799f692e389eac43bbd20d7d9b1470e6203",
       "bytes": 3642
+    },
+    "assets/img-60c9eed02fa1eedb.jpg": {
+      "sha256": "60c9eed02fa1eedb4f5085d44d33d0d0e8488dd155fc54b4ac440350b8819fe1",
+      "bytes": 19553
     },
     "assets/img-62cc0ef980865a96.jpg": {
       "sha256": "62cc0ef980865a96501ae7e597e01b5a5ee51f7d0f807fda7292f1eac4bad283",
@@ -423,9 +575,17 @@
       "sha256": "6f055639aa4d56683c2d99409db63780e25eca33945f9a1b2b5be4a287be802a",
       "bytes": 88607
     },
+    "assets/img-72101ecca8838db6.webp": {
+      "sha256": "72101ecca8838db6efcb37ee351ae61e68147dd0e58314fbdcbebdc2233628fc",
+      "bytes": 3236
+    },
     "assets/img-7328adc0a42cb8fd.webp": {
       "sha256": "7328adc0a42cb8fd663866a48f2f987da68ed19b3a278af751b4ab5fd6665c8d",
       "bytes": 82312
+    },
+    "assets/img-73798753ca188099.jpg": {
+      "sha256": "73798753ca188099a688dc3ab6de2ea0a1bf91a63c984f9bff7938d2316b4b7f",
+      "bytes": 121285
     },
     "assets/img-73893af894948fd3.webp": {
       "sha256": "73893af894948fd3db8402b476873309bd49d3450f97208d18de9c260959fafa",
@@ -443,6 +603,14 @@
       "sha256": "766c3222caf9508114117d9042267ac4287dcfc554423b6b118bfe3f520e927d",
       "bytes": 72422
     },
+    "assets/img-774c0e0dfcd9741c.jpg": {
+      "sha256": "774c0e0dfcd9741c0a40a1ede9b9b129646eab8a5669a29eb80d9a8c9f0cb772",
+      "bytes": 20756
+    },
+    "assets/img-77cc4b3144c284ae.jpg": {
+      "sha256": "77cc4b3144c284ae4c97676482ad79fd8ffc5b8bcea48a4ffb9be9082a61e635",
+      "bytes": 62688
+    },
     "assets/img-78b805e5c79a497e.webp": {
       "sha256": "78b805e5c79a497e262457a0f79e7466a92ba33e85f1c1ed154be7f555d47f35",
       "bytes": 16958
@@ -450,6 +618,10 @@
     "assets/img-7a0f770b3b710cc9.webp": {
       "sha256": "7a0f770b3b710cc999601dc7f811e28e42ac293d1d517bc687d7efaa59da8009",
       "bytes": 53902
+    },
+    "assets/img-7b1b9666c7e1a63a.jpg": {
+      "sha256": "7b1b9666c7e1a63a137b433a99cb9278b4ed98147a38e5fe8e32c54a18de57b8",
+      "bytes": 44989
     },
     "assets/img-7bac7c641d69ca07.webp": {
       "sha256": "7bac7c641d69ca07fb462f255dd961e30a6bac62d2ad5256d0eff386ea584ee0",
@@ -471,6 +643,10 @@
       "sha256": "81f399d4385eec97fbd5e900b1f0b7a5f5c65680fb90b64beeab6e76ab9508a1",
       "bytes": 165702
     },
+    "assets/img-853bfe58ff3c24fa.jpg": {
+      "sha256": "853bfe58ff3c24faf6cd1b12b46953d26640f88f1a9b920fd4aceb7e2167a542",
+      "bytes": 28014
+    },
     "assets/img-8687f4418be893a5.webp": {
       "sha256": "8687f4418be893a5af9af91c55d0aa3c532828246055366237ff97cdbd2e43e6",
       "bytes": 89630
@@ -478,6 +654,10 @@
     "assets/img-883b6f1a515d27a3.webp": {
       "sha256": "883b6f1a515d27a3ed8c889a018835c4cc60c3021d755e2bcdef1dff34aa0e02",
       "bytes": 14414
+    },
+    "assets/img-89b4f61f59d8d0d0.webp": {
+      "sha256": "89b4f61f59d8d0d0fbcad25e89c0fdfd9f920ecc24f68a50d945973a198a449b",
+      "bytes": 5914
     },
     "assets/img-8b28fad31c09e203.jpg": {
       "sha256": "8b28fad31c09e2032cfb13b24898b7bc9931de432586d605ab07c76ab4c3eef0",
@@ -487,9 +667,17 @@
       "sha256": "8cdef674987b061ad988e3192542c685cb4d24263fb681800acaf9ded6f75fe0",
       "bytes": 86622
     },
+    "assets/img-8d455cb8db4a9816.webp": {
+      "sha256": "8d455cb8db4a98162590fdadc5d8163960bb8876f4126f80e3a6130dfd5f821a",
+      "bytes": 6826
+    },
     "assets/img-8df514637d631a2d.jpg": {
       "sha256": "8df514637d631a2d9b0976b180c321227d2ac021a5511a70fe68a6fb990a1be8",
       "bytes": 36883
+    },
+    "assets/img-8e9d0eb42a1643bd.jpg": {
+      "sha256": "8e9d0eb42a1643bd6280c2dbcac43065cd03fb04be9ff38a04d351144e933aff",
+      "bytes": 9808
     },
     "assets/img-8fc66929f648c178.webp": {
       "sha256": "8fc66929f648c178febdd0c8eb929a215564741accc9efb814eb29f242e2c73e",
@@ -503,6 +691,10 @@
       "sha256": "9122a136503d085de5cc16b84a8f55f44a138383160bdd10b8e032676bcdc68c",
       "bytes": 86878
     },
+    "assets/img-9185893e94feedfe.webp": {
+      "sha256": "9185893e94feedfea915bf877729cfbb3c7a1f515556f486bf0c0fe372d3ca85",
+      "bytes": 130782
+    },
     "assets/img-92c4b747a7c52c7a.webp": {
       "sha256": "92c4b747a7c52c7a28de7ae8814d53c81fa695fc7d852690b26a883ccc217144",
       "bytes": 126056
@@ -510,6 +702,10 @@
     "assets/img-92febb4b76956f19.webp": {
       "sha256": "92febb4b76956f19fec33b0585d2ef7c9cd2cb70fd63736b8d78afaf235bc12b",
       "bytes": 22944
+    },
+    "assets/img-946f1cf554b1e950.webp": {
+      "sha256": "946f1cf554b1e9500bfa3612ba4d6315e91a8ddd4e51262544f69bdc2a71a37a",
+      "bytes": 3516
     },
     "assets/img-95188d8f3cf23d04.webp": {
       "sha256": "95188d8f3cf23d0413a91b3bb1a4dbe7b7a5d195b358e1ada82a45dac1df27f9",
@@ -531,9 +727,17 @@
       "sha256": "993a2a93e8dc6a9cdaf0bb5e1150e45a588329db760080d82260ad9172b89c17",
       "bytes": 26530
     },
+    "assets/img-9a37d322983d91a2.webp": {
+      "sha256": "9a37d322983d91a2fd3a3843f0cb189429588afce6111436f86b322a622b9c89",
+      "bytes": 163640
+    },
     "assets/img-9a71b247a4c8b1d3.webp": {
       "sha256": "9a71b247a4c8b1d3e7bf0b354b0ec352da7e9bcf4b13811e0faa048fb0309ef8",
       "bytes": 54252
+    },
+    "assets/img-9b1ef64afbdae37c.webp": {
+      "sha256": "9b1ef64afbdae37c081214ad33dd5afc8e5d1eb8e920ac036dd4fd2d1d128c16",
+      "bytes": 4316
     },
     "assets/img-9c389e63d469fc58.webp": {
       "sha256": "9c389e63d469fc58d4f1bf3d072bdc3a9c79b2320054cb406d5578e5ca6faa01",
@@ -543,9 +747,25 @@
       "sha256": "9fbc8168be431814cc970714ac6b820fb6b4a2a0994fa19ac4886feb1d249f21",
       "bytes": 35990
     },
+    "assets/img-a03cab7fc53f7c33.jpg": {
+      "sha256": "a03cab7fc53f7c33c93500b8705a3df8524c88260dcc9580eb2ee31aa728737a",
+      "bytes": 7728
+    },
+    "assets/img-a1584eea299738fc.webp": {
+      "sha256": "a1584eea299738fc2f94a6f60e10ae0c9cb3e6426aa9978983d43e0a0fe20c81",
+      "bytes": 5130
+    },
+    "assets/img-a5a754676db20920.jpg": {
+      "sha256": "a5a754676db209208664fdef3963e38df45b6886231515073b1414b9b97801bf",
+      "bytes": 19266
+    },
     "assets/img-a664d0075b2c2236.jpg": {
       "sha256": "a664d0075b2c22368827f5da1225eac92b07b8e7e7307eefd76a79072e105072",
       "bytes": 24440
+    },
+    "assets/img-a6c765f0651301b4.jpg": {
+      "sha256": "a6c765f0651301b481a7d84e51848a052dc9e902ff05877f7a84bf433a81c59c",
+      "bytes": 7319
     },
     "assets/img-a717466f07adc177.webp": {
       "sha256": "a717466f07adc1772e34f27a0e16b611731162045a8c33a3f7679d42b198cfe2",
@@ -555,17 +775,45 @@
       "sha256": "a7cb7e0c626acedbeefd1a582714507a6652e4b1c4f70ce4ab1a03291ac35aca",
       "bytes": 66084
     },
+    "assets/img-a998fcd06287fb04.webp": {
+      "sha256": "a998fcd06287fb04714ce346dbe61ffa440ef7bb88b1c29911ae6c54988ca33d",
+      "bytes": 24812
+    },
     "assets/img-ad2f10b170726578.jpg": {
       "sha256": "ad2f10b170726578fbfb2bfe74a2fdea1b764ae0a31b317aeaef13a2b54cbc82",
       "bytes": 211584
+    },
+    "assets/img-afa886b7a984c694.jpg": {
+      "sha256": "afa886b7a984c6940674c74ea1c2ab6db4548b748c512ab70b30a4d55dfee230",
+      "bytes": 17255
+    },
+    "assets/img-b07b82e2f4678d7c.jpg": {
+      "sha256": "b07b82e2f4678d7c1d8ada46adefc73022205194eefddbaaf4e3fece535f9e27",
+      "bytes": 77228
     },
     "assets/img-b18197a2bcfbdb45.webp": {
       "sha256": "b18197a2bcfbdb4584225d349fe58fa059175c13c5535e9eb121835a137aedb4",
       "bytes": 3892
     },
+    "assets/img-b30630cf3a59a4fb.webp": {
+      "sha256": "b30630cf3a59a4fbbceac8005d32e7ff4a2aa22898f224ef46706d52068266c2",
+      "bytes": 8824
+    },
+    "assets/img-b6d8745bbbb91348.webp": {
+      "sha256": "b6d8745bbbb913488da691920dc1a68346a9971d302e45b62059d5a2d943b9ef",
+      "bytes": 16500
+    },
+    "assets/img-b9bf2954a2821ab3.jpg": {
+      "sha256": "b9bf2954a2821ab36ddab77399eb2a1e44202e400c5b5f6e41a0d161a4e1ead7",
+      "bytes": 63796
+    },
     "assets/img-bb6a717309fe19af.jpg": {
       "sha256": "bb6a717309fe19aff8e4b9a976938a72961c98e55d0426c602de06c1940c7af4",
       "bytes": 11895
+    },
+    "assets/img-bbdc126c00be2f2f.webp": {
+      "sha256": "bbdc126c00be2f2fa3ac65bd3276a5f826ce8181d1e205c0c8ec8dd3a14252f7",
+      "bytes": 45100
     },
     "assets/img-bc8a78b580af5055.jpg": {
       "sha256": "bc8a78b580af50554f71b4fcb028aec484f0d614b962a0edbe16eb8aeedfdea6",
@@ -599,9 +847,17 @@
       "sha256": "c07581513850d9d7ee3cdeb9857228b0179aa4da9dded453077bf3b674289b3c",
       "bytes": 26469
     },
+    "assets/img-c22116dd9da50f0e.jpg": {
+      "sha256": "c22116dd9da50f0ef0115dfc744f39fc070671bbf615763cb783908a5d7e9d87",
+      "bytes": 19716
+    },
     "assets/img-c4c9ff20fdc9a6a4.webp": {
       "sha256": "c4c9ff20fdc9a6a4c0ed478221d887214e648182b9602d41b1e4c4d8151df3e6",
       "bytes": 37912
+    },
+    "assets/img-c52a139c8866c609.webp": {
+      "sha256": "c52a139c8866c609c1f2c5d064d795140541afaeaee39f52930b1ea1ac377ea5",
+      "bytes": 2998
     },
     "assets/img-c597bfee9b6e1d6c.jpg": {
       "sha256": "c597bfee9b6e1d6cfbe8ee9d4969ee2dfd2f61030c19614698009f2753446771",
@@ -639,6 +895,14 @@
       "sha256": "cc6bbe50a66fae5808a2eb0c422bbddefa3a6a3316e35567887a267ca261d200",
       "bytes": 29554
     },
+    "assets/img-ce9be0710938c9cc.jpg": {
+      "sha256": "ce9be0710938c9cc6d22dfe2c9b5fb3cf7b37abc17585d391dc8babf628aebeb",
+      "bytes": 7889
+    },
+    "assets/img-d0cca731291d6002.webp": {
+      "sha256": "d0cca731291d6002f4f8318052569bdee7735d90878fc14b49da618e6baad8d3",
+      "bytes": 1672
+    },
     "assets/img-d25a3f202b123809.jpg": {
       "sha256": "d25a3f202b123809c5b40d99a0058c888824ac5bdf3f9fffb62f6d1e83f75914",
       "bytes": 16710
@@ -666,6 +930,10 @@
     "assets/img-db6a998c73024c4d.jpg": {
       "sha256": "db6a998c73024c4d9e47880a4339a8474de2a1f30bc82589fa4d94b73d343069",
       "bytes": 125219
+    },
+    "assets/img-dc7e300060746a79.webp": {
+      "sha256": "dc7e300060746a79d05c96a91e461acb51e82b3f180449e7741a315ef06386a0",
+      "bytes": 76586
     },
     "assets/img-dca86b26f61564fb.jpg": {
       "sha256": "dca86b26f61564fb6e368804dde2691c08f9bde6599e3637e19062bc0cca0ea1",
@@ -751,6 +1019,10 @@
       "sha256": "3aed9ffc5e993e1fd4152a68a745d5c7568f5b8ac31865b8ea2693605b1870f9",
       "bytes": 76381
     },
+    "assets/og-item-4900bbe196b04833-fe9d0c872ab7a1c3.png": {
+      "sha256": "fe9d0c872ab7a1c3b515072ca9e0379138646fc3cf41463c4152fd3fcd50d28a",
+      "bytes": 80321
+    },
     "assets/og-item-61864db703db6b78-175e460439c46a06.png": {
       "sha256": "175e460439c46a0673e993fbebfbd927388724d990a576ca13f457be0a5bc364",
       "bytes": 62362
@@ -783,13 +1055,33 @@
       "sha256": "5c65a05407feb77f63783d221a42ebf849cf986c921077bcfffa70ae799b7435",
       "bytes": 51719
     },
+    "assets/og-item-820e3c823156fb9c-61ca8af77a24f69f.png": {
+      "sha256": "61ca8af77a24f69fb304b2b74487b3e6d30a81c66d7f0fbb17c7d88c4c94a372",
+      "bytes": 61367
+    },
     "assets/og-item-89b5041058b36db7-d29393ce0a71ad67.png": {
       "sha256": "d29393ce0a71ad67ab799f59cb5d7a5071ce920fedd857ad5ec915e658ae7c8c",
       "bytes": 63950
     },
+    "assets/og-item-91934e73cb230d14-930fdef81c4fcc82.png": {
+      "sha256": "930fdef81c4fcc82ada8f89eedd3b1e26490601f10871bec43b414ef81d37564",
+      "bytes": 48223
+    },
     "assets/og-item-94f86f6229c8fa99-b41c043be798a88e.png": {
       "sha256": "b41c043be798a88ec8da5882cd70b54c2f55690e74f824da2f2a447975548efb",
       "bytes": 102480
+    },
+    "assets/og-item-9a6ac66cc1b32f6f-9819542e26d241df.png": {
+      "sha256": "9819542e26d241dff1442344494439b556c92bc2cc370fe1dbe6d9a04e774c30",
+      "bytes": 29495
+    },
+    "assets/og-item-9cab02a0f76d9a3b-006cd805fd9ca26e.png": {
+      "sha256": "006cd805fd9ca26e4c79ccb8456ba2a93614d260f202651721a65728702d43ac",
+      "bytes": 67169
+    },
+    "assets/og-item-adf26aa9900623bb-a138589ce2e68bb5.png": {
+      "sha256": "a138589ce2e68bb5e3d3fd23c845bc70fc712c542ca3d423016ca120446e5ada",
+      "bytes": 56994
     },
     "assets/og-item-c480ccc54f5199e8-8837d7e49a1fece5.png": {
       "sha256": "8837d7e49a1fece5ff7c9c83abfeb5e2a88302deed68481b58c74a66d1e47fa1",
@@ -811,69 +1103,73 @@
       "sha256": "9ea3d5097c1bda6e939ff4327efc494e80c8be7edb2bb5468cad4105cfa71fe8",
       "bytes": 75566
     },
-    "assets/site-715ec163630a0f9d.css": {
-      "sha256": "715ec163630a0f9d5de8ff204d2a9720ef492240a32f06a7402219723a552fc3",
-      "bytes": 27377
-    },
     "assets/site-be09f843fbae24a7.js": {
       "sha256": "be09f843fbae24a7b3f08acdfa32786903bbb52929788679d81c460a97bf09fc",
       "bytes": 4337
     },
+    "assets/site-c8b7fe0df247e098.css": {
+      "sha256": "c8b7fe0df247e098c1b7b24bbec2491956016ee5e97838f6460d7a872d3559e8",
+      "bytes": 27377
+    },
     "bairro/capao-redondo/index.html": {
-      "sha256": "15496690670b3341f74ed4a3d626dbc2b54b21bc849d50116557891566c6018f",
-      "bytes": 17237
+      "sha256": "0438f86e0adede26798a3056e627635033dd6444973152d0edb3c26adc401817",
+      "bytes": 20184
+    },
+    "bairro/jardim-sao-luis/index.html": {
+      "sha256": "a10d62190c4f348bbca5538e4a4a2aa10dba50255229a92aa50a730abf8318d0",
+      "bytes": 17249
     },
     "bairro/santo-amaro/index.html": {
-      "sha256": "83d95bbb356598fecc86ddfb82610b758d264c34b045550b1f1831af1b95a479",
-      "bytes": 16777
+      "sha256": "c81a30ec650ec5807d71945663c82597221b5d15828f9653f50fbfec6f64e461",
+      "bytes": 16833
     },
     "bairro/vila-mariana/index.html": {
-      "sha256": "a724563c0d59d45623a577970b3c666b9709e5685435159036b14ebba84b8519",
-      "bytes": 14000
+      "sha256": "82a962def6a42015ce4133b511549927665dedf5c018e994005ec5b5539ac8d6",
+      "bytes": 14050
     },
     "bairros/index.html": {
-      "sha256": "226619648ffdd2d80004bc4f772ecb40251589af6201625db9e17060930a8448",
-      "bytes": 6970
+      "sha256": "bea6aa1039f69ec48395057d443ba80c369b25b4043a64d6d7a0140486a2fb52",
+      "bytes": 7598
     },
     "busca/index.html": {
-      "sha256": "f34b7853527360d25eb191da6c9ea22f39bad42ab9915f58768f638e63871fff",
-      "bytes": 5402
+      "sha256": "0da4196e698a77896c51e97aaeb801a50cb6784d5166f48703f6ddf119585db2",
+      "bytes": 5458
     },
     "busca/index.json": {
-      "sha256": "561effee56a0fd0606ded90d88dac9b5e32b3e1edcee9a77eb1a12a95f59962a",
-      "bytes": 5687
+      "sha256": "80f7de4dcbff174941344e09e5345ff059fbab766ba0583d9d3de39c7eb35a0d",
+      "bytes": 7668
     },
     "cursos/curso-de-autocad-2d-no-senai-santo-amaro/index.html": {
-      "sha256": "3d4b051eb62faf0e0bb4fa832167084c9a83b10164eb54929a529fa58fbe85c6",
-      "bytes": 31278
+      "sha256": "0011604e7d6292d3ffa3490c8d635a2f20c6fc65143e9a5eb83b0a3caa7ba66d",
+      "bytes": 31334
     },
     "cursos/curso-de-confeiteiro-aos-sabados-no-senai-santo-amaro-comeca-em-6-de-fev/index.html": {
-      "sha256": "d089ced9d43c1c5cd9f386f47f3b92f1b9727eff1c2e83f472864c76442d4ca4",
-      "bytes": 31067
+      "sha256": "b783af82decf8f7d3ece8bf79587e83c5eb2c7ccff88d5674a0621f29469c745",
+      "bytes": 31123
     },
     "cursos/curso-de-confeiteiro-no-senai-santo-amaro-comeca-em-2-de-fevereiro/index.html": {
-      "sha256": "9953339be47d0224b0a39b1303bb7724d67f8ae3c9e874bfca1ab43875c5c45a",
-      "bytes": 31281
+      "sha256": "dccb2749b25e97ad183f54857abfeeeec90041f642f89184184fc3cb357c891e",
+      "bytes": 31337
     },
     "cursos/curso-de-fabricacao-de-ovos-de-pascoa-no-senai-santo-amaro/index.html": {
-      "sha256": "fed9742fd1f2be41781c29956171f730e971bde2c596d5c0f5f4ecd405c26acc",
-      "bytes": 30805
+      "sha256": "1a3472e66e25645d50e89ec1e3b4de5e4767d84e3fe97d0130970586b8f9040e",
+      "bytes": 30861
     },
     "cursos/index.html": {
-      "sha256": "af00cb610d3f38237ec9029f7383c8b2995c5311d6ce88d5ee1a2fd742fef521",
-      "bytes": 29321
+      "sha256": "4a7af921c0ff6e63425cea60b88224703d26904c30147daf646eae794e74f207",
+      "bytes": 29377
     },
     "cursos/santo-amaro/index.html": {
-      "sha256": "bd137352928a79130f7402eae98d0272b8f3defa149509fb922ef07bea578265",
-      "bytes": 29475
+      "sha256": "8028a901fbaa61eb4fe81fa42d5990c3cb51ff8f8a3e59d04f25054400cc7e15",
+      "bytes": 29531
     },
     "expediente/index.html": {
-      "sha256": "11006b9a8a14ff127a84db366e489bb4f07add9c885b70e180b2de903beb478a",
-      "bytes": 6485
+      "sha256": "a8b26a84a4e071665a978d8a3a18a7d9892b020453881b4a38bf3e1b0e1a0d4e",
+      "bytes": 6541
     },
     "index.html": {
-      "sha256": "652b5d9a786b3945f885950242d5c06dcab6f3b72d79e7f4f8d3b2524c3e320b",
-      "bytes": 45205
+      "sha256": "0e4000c79bd211f14fc222d6a08e732c0627629314df5d0363e0d507ec0f95ec",
+      "bytes": 45798
     },
     "licenses/icons.txt": {
       "sha256": "b69331bf4b9f524658f9ca25fc1c61cb558073436489f1af33b0098e50f02ef0",
@@ -888,40 +1184,40 @@
       "bytes": 4314
     },
     "llms.txt": {
-      "sha256": "26f2eb0ce9c4de7521ccedcd6c8bb6fe1a9eaca6815787964f5ac2907310a445",
-      "bytes": 3825
+      "sha256": "1de9076e3fd5a029f2106c449d5fdb96b3a52a0fdb8c78966daa7423cc9faa4e",
+      "bytes": 4995
     },
     "noticias/bom-prato-de-capao-redondo-e-santo-amaro-funciona-no/index.html": {
-      "sha256": "eb004de06f46589ea89d863038fe08d76fa8b2545f3b0bb7ad4cc1147dfc7479",
-      "bytes": 23474
+      "sha256": "a6eba9ff100bf7782e6fc371e7789886b3f1eb6e572054d0828c750ef34c67d0",
+      "bytes": 23533
     },
     "noticias/bom-prato-movel-muda-de-endereco-em-cidade/index.html": {
-      "sha256": "942073c1ae393f950b1102106376ae979b0b1cdbf8f38d974a46d2cd87ce7e42",
-      "bytes": 23119
+      "sha256": "d2d8ae85fe3fd725c00bfe66657c8f297ff64a85e64b162e0ccc73ef73a9ff79",
+      "bytes": 23175
     },
     "noticias/concurso-do-ipa-abre-98-vagas-para-atuacao-em-unidades-da-capital/index.html": {
-      "sha256": "4e29e2db52dcbb1f760a72a960191324d6a16672e20ff58e7716b1127fe44707",
-      "bytes": 29953
+      "sha256": "65c503e493e649657574f8aa17a4926980130efaf3f53d730d613b2ef5a15c49",
+      "bytes": 30003
     },
     "noticias/evento-sobre-os-300-anos-do-cafe-na-vila/index.html": {
-      "sha256": "cccff4234d850de932b721032b077c2226250adb820c0931481490b2eb358e2f",
-      "bytes": 29253
+      "sha256": "9865d276c422e0728bfbecefdcc42826f2812d7a90bc3c5953bfa6d8346c654a",
+      "bytes": 29303
     },
     "noticias/index.html": {
-      "sha256": "81a79a6da1eeff3f77064676d9a24f75b9a2b3a87708c0eec64c9d2e7bd0c846",
-      "bytes": 31958
+      "sha256": "8d9a23c71408e21531479a8f566004db27301ad7965b057dc2294a51d7fa7ce7",
+      "bytes": 32011
     },
     "noticias/vila-mariana/index.html": {
-      "sha256": "bdac43a8f0b782ba3c81a31200aa3535c01fe0c1bd507a4720eaff76eb6bf5a0",
-      "bytes": 26711
+      "sha256": "d23283b2412bb87b66ac525becde48f70cff5d58a97bb67653e982ca16991be7",
+      "bytes": 26761
     },
     "noticias/visitas-guiadas-gratuitas-ao-cafezal-do-instituto-biologico-na-vila/index.html": {
-      "sha256": "d04ac5043d7ef0180325abad5c25188565699dc34f18284f1f85576999fdf184",
-      "bytes": 29717
+      "sha256": "9aef822299c8aa16e90057d2d0ac076b0f6f76ccb252f3d4bf07b4dbd4794f9f",
+      "bytes": 29767
     },
     "painel.json": {
-      "sha256": "b36a2415081dabd3f4def1c02c50342debb3a99b19bc3c611644000630c1e83d",
-      "bytes": 5187
+      "sha256": "d79e24aa255b41f3969e02a890c89557426cbb8e36726033980c33c5630476a4",
+      "bytes": 5388
     },
     "painel/config.json": {
       "sha256": "d9fbcc570e8ce8e04d359ba0f5643f3c37db3b2a22c308b64b63fb842c6223b6",
@@ -952,7 +1248,7 @@
       "bytes": 4314
     },
     "painel/index.html": {
-      "sha256": "58781cebcccd6ae9be2bdc57fa91eb47d002f5837528f5efc2271f888a4646d5",
+      "sha256": "fcc8163965ebb5a783306b9817fbe92bbc3a111c61f7240ca0f70a7423a93dc6",
       "bytes": 2780
     },
     "painel/painel.css": {
@@ -964,16 +1260,16 @@
       "bytes": 5098
     },
     "painel/painel.json": {
-      "sha256": "b36a2415081dabd3f4def1c02c50342debb3a99b19bc3c611644000630c1e83d",
-      "bytes": 5187
+      "sha256": "d79e24aa255b41f3969e02a890c89557426cbb8e36726033980c33c5630476a4",
+      "bytes": 5388
     },
     "robots.txt": {
       "sha256": "3fbadda644192b48a89570721ad1a670f36ff9183f61319109a03007a3cbcc42",
       "bytes": 75
     },
     "sitemap.xml": {
-      "sha256": "4d4943b6c3005ecd675632318fe6333f5d65164c2a62d16ff7aac7b9612e7cb0",
-      "bytes": 2887
+      "sha256": "3d3908690f9e51268bfc9004934f7e9d5e7b35619812cb0c07a008b3ca850a34",
+      "bytes": 3728
     }
   }
 }
