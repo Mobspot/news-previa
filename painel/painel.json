@@ -1,11 +1,11 @@
 {
   "v": 1,
-  "gerado_em": "2026-11-29T17:37:09.975Z",
+  "gerado_em": "2026-11-29T17:48:52.175Z",
   "demonstracao": false,
   "local": true,
-  "monitor_atualizado_em": "2026-11-29T17:27:57Z",
+  "monitor_atualizado_em": "2026-11-29T17:48:30Z",
   "monitor_atrasado": false,
-  "ultima_coleta": "2026-11-29T17:26:28.000Z",
+  "ultima_coleta": "2026-11-29T17:35:00.000Z",
   "robos": [
     {
       "id": "ceu-sme",
@@ -41,19 +41,26 @@
       "estado": "ok",
       "sinal": null,
       "ultima_coleta": "2026-11-29T17:12:09.000Z"
+    },
+    {
+      "id": "agencia-sp",
+      "nome": "Agência SP (Governo do Estado)",
+      "estado": "ok",
+      "sinal": null,
+      "ultima_coleta": "2026-11-29T17:35:00.000Z"
     }
   ],
   "capturados_hoje": 8,
   "capturados_7dias": 25,
   "itens_no_ar": null,
-  "itens_na_previa": 8,
+  "itens_na_previa": 13,
   "programados": 0,
   "expirando": 4,
   "incidentes": [],
   "esteira": [
     {
       "etapa": "Fonte",
-      "quantidade": 5,
+      "quantidade": 6,
       "unidade": "fontes monitoradas"
     },
     {
@@ -78,6 +85,12 @@
     }
   ],
   "acoes": [
+    {
+      "em": "2026-11-29T17:48:30.000Z",
+      "acao": "coletou",
+      "fonte": "Bibliotecas municipais (Biblioteca Viva)",
+      "quantidade": 0
+    },
     {
       "em": "2026-11-29T17:35:00.000Z",
       "acao": "coletou",
@@ -191,18 +204,12 @@
       "acao": "coletou",
       "fonte": "Página de teste da demo ao vivo",
       "quantidade": 0
-    },
-    {
-      "em": "2026-11-29T06:33:54.000Z",
-      "acao": "coletou",
-      "fonte": "CEUs da Prefeitura (SME)",
-      "quantidade": 0
     }
   ],
   "custo": {
     "periodo": "2026-11",
-    "total_brl": 5.5026,
-    "itens_publicados": 8,
-    "por_item_brl": 0.687825
+    "total_brl": 6.0173,
+    "itens_publicados": 13,
+    "por_item_brl": 0.46286923076923076
   }
 }

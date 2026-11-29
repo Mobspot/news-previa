@@ -2,18 +2,28 @@
   "v": 1,
   "codigo": "news",
   "subdominio": "news.mobspot.com.br",
-  "release": "5c52e8c43e915e1458bec06f",
+  "release": "7a51193c2087379f5049759d",
   "template_versao": "portal-0.1.0",
   "modo": "previa",
-  "gerado_em": "2026-11-29T17:37:09.975Z",
+  "gerado_em": "2026-11-29T17:48:52.175Z",
   "demonstracao": false,
   "og_origem": "fallback-editorial",
-  "og_url": "/_releases/5c52e8c43e915e1458bec06f/assets/og-a25ff16ad0aef170.png",
+  "og_url": "/_releases/7a51193c2087379f5049759d/assets/og-a25ff16ad0aef170.png",
   "itens": [
+    {
+      "id": "0afc319cc4ea1a8e",
+      "url": "/noticias/evento-sobre-os-300-anos-do-cafe-na-vila/",
+      "valido_ate": "2026-12-16T12:50:00-03:00"
+    },
     {
       "id": "61864db703db6b78",
       "url": "/cursos/curso-de-confeiteiro-aos-sabados-no-senai-santo-amaro-comeca-em-6-de-fev/",
       "valido_ate": "2027-02-06T00:00:00-03:00"
+    },
+    {
+      "id": "6511f4b033c94ad7",
+      "url": "/noticias/bom-prato-movel-muda-de-endereco-em-cidade/",
+      "valido_ate": "2026-12-19T12:25:00-03:00"
     },
     {
       "id": "7097cbc2627fa1eb",
@@ -36,9 +46,19 @@
       "valido_ate": "2026-11-29T23:59:59-03:00"
     },
     {
+      "id": "94f86f6229c8fa99",
+      "url": "/noticias/bom-prato-de-capao-redondo-e-santo-amaro-funciona-no/",
+      "valido_ate": "2026-12-18T11:07:45-03:00"
+    },
+    {
       "id": "c480ccc54f5199e8",
       "url": "/agenda/sarau-afrikanse-no-ceu-casa-blanca/",
       "valido_ate": "2026-11-30T23:59:59-03:00"
+    },
+    {
+      "id": "d14229a1219cfeb2",
+      "url": "/noticias/concurso-do-ipa-abre-98-vagas-para-atuacao-em-unidades-da-capital/",
+      "valido_ate": "2026-12-14T09:22:00-03:00"
     },
     {
       "id": "da799f249c4e164b",
@@ -49,6 +69,11 @@
       "id": "fbf3b96bab87cac3",
       "url": "/cursos/curso-de-confeiteiro-no-senai-santo-amaro-comeca-em-2-de-fevereiro/",
       "valido_ate": "2027-02-02T00:00:00-03:00"
+    },
+    {
+      "id": "fd4b6a6a7cd8a409",
+      "url": "/noticias/visitas-guiadas-gratuitas-ao-cafezal-do-instituto-biologico-na-vila/",
+      "valido_ate": "2026-12-17T09:09:21-03:00"
     }
   ],
   "paginas": [
@@ -56,79 +81,98 @@
     "/agenda/",
     "/cursos/",
     "/cursos/santo-amaro/",
+    "/noticias/",
+    "/noticias/vila-mariana/",
     "/bairros/",
     "/bairro/santo-amaro/",
+    "/bairro/vila-mariana/",
+    "/noticias/evento-sobre-os-300-anos-do-cafe-na-vila/",
     "/cursos/curso-de-confeiteiro-aos-sabados-no-senai-santo-amaro-comeca-em-6-de-fev/",
+    "/noticias/bom-prato-movel-muda-de-endereco-em-cidade/",
     "/cursos/curso-de-autocad-2d-no-senai-santo-amaro/",
     "/cursos/curso-de-fabricacao-de-ovos-de-pascoa-no-senai-santo-amaro/",
     "/agenda/corpo-que-samba-leva-samba-rock-ao-ceu-tres-lagos/",
     "/agenda/baile-zouk-no-ceu-caminho-do-mar/",
+    "/noticias/bom-prato-de-capao-redondo-e-santo-amaro-funciona-no/",
     "/agenda/sarau-afrikanse-no-ceu-casa-blanca/",
+    "/noticias/concurso-do-ipa-abre-98-vagas-para-atuacao-em-unidades-da-capital/",
     "/agenda/geracao-portela-canta-clara-nunes-no-ceu-paraisopolis/",
     "/cursos/curso-de-confeiteiro-no-senai-santo-amaro-comeca-em-2-de-fevereiro/",
+    "/noticias/visitas-guiadas-gratuitas-ao-cafezal-do-instituto-biologico-na-vila/",
     "/expediente/"
   ],
   "contagens": {
     "/agenda/": 4,
     "/cursos/": 4,
     "/cursos/santo-amaro/": 4,
-    "/bairro/santo-amaro/": 4
+    "/noticias/": 5,
+    "/noticias/vila-mariana/": 3,
+    "/bairro/santo-amaro/": 4,
+    "/bairro/vila-mariana/": 3
   },
   "checks": {
-    "html": 18,
+    "html": 26,
     "links": "ok",
     "jsonld": "ok",
     "paginas_ralas": "ok",
     "og_bytes": 12778
   },
   "bytes_por_pagina": {
-    "index.html": 971455,
-    "agenda/index.html": 563989,
-    "cursos/index.html": 555582,
-    "cursos/santo-amaro/index.html": 555736,
-    "bairros/index.html": 127306,
-    "bairro/santo-amaro/index.html": 543135,
-    "cursos/curso-de-confeiteiro-aos-sabados-no-senai-santo-amaro-comeca-em-6-de-fev/index.html": 558410,
-    "cursos/curso-de-autocad-2d-no-senai-santo-amaro/index.html": 558621,
-    "cursos/curso-de-fabricacao-de-ovos-de-pascoa-no-senai-santo-amaro/index.html": 558212,
-    "agenda/corpo-que-samba-leva-samba-rock-ao-ceu-tres-lagos/index.html": 469498,
-    "agenda/baile-zouk-no-ceu-caminho-do-mar/index.html": 469688,
-    "agenda/sarau-afrikanse-no-ceu-casa-blanca/index.html": 469403,
-    "agenda/geracao-portela-canta-clara-nunes-no-ceu-paraisopolis/index.html": 238612,
-    "cursos/curso-de-confeiteiro-no-senai-santo-amaro-comeca-em-2-de-fevereiro/index.html": 558680,
-    "expediente/index.html": 127952,
-    "busca/index.html": 126869,
-    "404.html": 126289,
+    "index.html": 556893,
+    "agenda/index.html": 298956,
+    "cursos/index.html": 310269,
+    "cursos/santo-amaro/index.html": 310423,
+    "noticias/index.html": 313058,
+    "noticias/vila-mariana/index.html": 349969,
+    "bairros/index.html": 127986,
+    "bairro/santo-amaro/index.html": 218873,
+    "bairro/vila-mariana/index.html": 197321,
+    "noticias/evento-sobre-os-300-anos-do-cafe-na-vila/index.html": 342330,
+    "cursos/curso-de-confeiteiro-aos-sabados-no-senai-santo-amaro-comeca-em-6-de-fev/index.html": 313430,
+    "noticias/bom-prato-movel-muda-de-endereco-em-cidade/index.html": 219878,
+    "cursos/curso-de-autocad-2d-no-senai-santo-amaro/index.html": 313308,
+    "cursos/curso-de-fabricacao-de-ovos-de-pascoa-no-senai-santo-amaro/index.html": 317539,
+    "agenda/corpo-que-samba-leva-samba-rock-ao-ceu-tres-lagos/index.html": 288018,
+    "agenda/baile-zouk-no-ceu-caminho-do-mar/index.html": 279242,
+    "noticias/bom-prato-de-capao-redondo-e-santo-amaro-funciona-no/index.html": 270155,
+    "agenda/sarau-afrikanse-no-ceu-casa-blanca/index.html": 328121,
+    "noticias/concurso-do-ipa-abre-98-vagas-para-atuacao-em-unidades-da-capital/index.html": 238709,
+    "agenda/geracao-portela-canta-clara-nunes-no-ceu-paraisopolis/index.html": 238728,
+    "cursos/curso-de-confeiteiro-no-senai-santo-amaro-comeca-em-2-de-fevereiro/index.html": 316976,
+    "noticias/visitas-guiadas-gratuitas-ao-cafezal-do-instituto-biologico-na-vila/index.html": 352975,
+    "expediente/index.html": 128068,
+    "busca/index.html": 126985,
+    "404.html": 126405,
     "painel/index.html": 124414
   },
   "arquivos": {
     "404.html": {
-      "sha256": "97829b9d27dc80fae65f0009facdda404a12c4238d6c353b6e8e87dee4b494e2",
-      "bytes": 4655
+      "sha256": "20a115a69f7808bacec6bdcb6c15c1fb5deb5c9ccd50a287ede3606ada1c8412",
+      "bytes": 4771
     },
     "_headers": {
       "sha256": "e862d7188e7c44bf8e67408d269b16194ce779fe9867f53713a926275a60a1dd",
       "bytes": 122
     },
     "agenda/baile-zouk-no-ceu-caminho-do-mar/index.html": {
-      "sha256": "ab3f982a81034eac0a338c3ca8139292b8112ba18b2bb044ec7658dfaa99c17a",
-      "bytes": 28275
+      "sha256": "e6de00f23055a0d366ff9d841838c33d8ce94d367dd255ecc73f15423ffafd80",
+      "bytes": 28391
     },
     "agenda/corpo-que-samba-leva-samba-rock-ao-ceu-tres-lagos/index.html": {
-      "sha256": "cf8f4c1b5b1c7c1fbf356075437745c2ab6de1d19e7f276b5a09e8f776664380",
-      "bytes": 28085
+      "sha256": "9d2c52b8326d8dd8d9581ab8076b709da8241b326e06c285d8230478ec27bb9e",
+      "bytes": 28201
     },
     "agenda/geracao-portela-canta-clara-nunes-no-ceu-paraisopolis/index.html": {
-      "sha256": "2bea9381a9a4c84bbc35a0d214e01e726f0428fd6e3d5f3e2a095074a34b91c3",
-      "bytes": 22665
+      "sha256": "ce74fdf93ea308efff162ae677b38cb8622c5bc9c7eeac670b1c6d0eaacdb4f7",
+      "bytes": 22781
     },
     "agenda/index.html": {
-      "sha256": "97b223f2b319583f389e6e86c92432e68462a603a0179ea258f6cd0337e76d0d",
-      "bytes": 28263
+      "sha256": "5285cb77ac58be4370910acddefd5ce0a8dfdc1160d66cc118e357f06d5bc7e7",
+      "bytes": 28379
     },
     "agenda/sarau-afrikanse-no-ceu-casa-blanca/index.html": {
-      "sha256": "366b87d98e36d2872dced73caf5728b17710ddca644258ebcb68664579b465b4",
-      "bytes": 27990
+      "sha256": "984d24275a1a3d618117b26e9290d63dd438d21ab7c5fc4db87eb1677fe959e2",
+      "bytes": 28106
     },
     "assets/font-02194deb92d3975d.woff2": {
       "sha256": "02194deb92d3975dd30e11a3824a1f1db32b48c93654e60560cb81ce8e7b5f95",
@@ -146,6 +190,10 @@
       "sha256": "f9a06e79cd3a2a20951c0f0e28f66dd0e6d3fda73911d640a2125c8fcb78f21a",
       "bytes": 24452
     },
+    "assets/img-01bb9d02918dd661.webp": {
+      "sha256": "01bb9d02918dd66174312e9e8a2211245c94bfec680c52c87ebedd268bf320ec",
+      "bytes": 10698
+    },
     "assets/img-058bed308f3f889c.jpg": {
       "sha256": "058bed308f3f889cfa70956b1ecd6d93728d55337294e379ad21c95f5ac7f715",
       "bytes": 98198
@@ -153,6 +201,10 @@
     "assets/img-07c66a36cb385468.webp": {
       "sha256": "07c66a36cb385468df0812991af7e301a356ca7a9066b5369b96db9101a54d19",
       "bytes": 30336
+    },
+    "assets/img-08f92352f7a03d05.jpg": {
+      "sha256": "08f92352f7a03d0588b5aaade66aafb7ed8cf3b395bf816b2bf480b651a6e1f8",
+      "bytes": 42578
     },
     "assets/img-13a15fc904547634.jpg": {
       "sha256": "13a15fc904547634374efbc36f9e0ba97906d65d7f6e42da9cd7087d2f5a6a7b",
@@ -190,6 +242,18 @@
       "sha256": "29d1321c0b1bf72f5ef1e510f226286d055b87122edf59c333722636e6f7fc5e",
       "bytes": 59324
     },
+    "assets/img-30391c59c9856854.jpg": {
+      "sha256": "30391c59c9856854c50dc51fd063c66265e970947729d5f2a67683983e6face4",
+      "bytes": 10458
+    },
+    "assets/img-346803a3890a5883.webp": {
+      "sha256": "346803a3890a58833277e7e185ab713fd9ad1d3b748ac671c495d028bc64a8ab",
+      "bytes": 154210
+    },
+    "assets/img-3c572f972d60660c.webp": {
+      "sha256": "3c572f972d60660c85884eb341a32b59e6c603b98b4746a3ed7f7500f20ceeb8",
+      "bytes": 41298
+    },
     "assets/img-3e9195d1e40186cd.jpg": {
       "sha256": "3e9195d1e40186cd4c92ccfba88fdbea3a201e7e1dea44ee1f50a32e6453a093",
       "bytes": 53317
@@ -210,6 +274,10 @@
       "sha256": "553c5c3dc5ad4d983e67aa5bea941fb4dd4aa08e383f97761a0bd73fdefc297e",
       "bytes": 60742
     },
+    "assets/img-56a5689a0379159a.jpg": {
+      "sha256": "56a5689a0379159a7a2db825159353ef52685ca59546bab08dcad1edd60a331d",
+      "bytes": 84478
+    },
     "assets/img-60646baf304a0759.jpg": {
       "sha256": "60646baf304a07590bdede2ea61bdb8dbbdc01ebbec5ba6752d4ca1f124ef0da",
       "bytes": 21310
@@ -221,6 +289,10 @@
     "assets/img-615cec5427efcb7e.webp": {
       "sha256": "615cec5427efcb7e75cb853528289a116688caf39a45e0194dd0f9d821c90e3f",
       "bytes": 41662
+    },
+    "assets/img-62cc0ef980865a96.jpg": {
+      "sha256": "62cc0ef980865a96501ae7e597e01b5a5ee51f7d0f807fda7292f1eac4bad283",
+      "bytes": 22538
     },
     "assets/img-6498b94b5a843888.jpg": {
       "sha256": "6498b94b5a843888bba673bd12aa2ff51dcb9d397221f570e13656276169df5b",
@@ -234,6 +306,10 @@
       "sha256": "6caa2340a34cee9f0b037f7169dc8e45f8a189c0b76bb2ad78bffe257059eeb4",
       "bytes": 98562
     },
+    "assets/img-6f055639aa4d5668.jpg": {
+      "sha256": "6f055639aa4d56683c2d99409db63780e25eca33945f9a1b2b5be4a287be802a",
+      "bytes": 88607
+    },
     "assets/img-741f21d93da157e9.jpg": {
       "sha256": "741f21d93da157e9b033771ffbde0ed98891604f2594ee550b870a7e28e5ab64",
       "bytes": 84171
@@ -242,9 +318,17 @@
       "sha256": "74b016cf6eae27176ceef2e8b26af3662bf6baa344001de4fbf97fa7ab22dde8",
       "bytes": 36226
     },
+    "assets/img-74e0bf8fb99f08b3.jpg": {
+      "sha256": "74e0bf8fb99f08b38a2c860e02cba7320e7da14b19304481cb7eb93e8cd5f2b2",
+      "bytes": 164474
+    },
     "assets/img-76b45d033bd66303.webp": {
       "sha256": "76b45d033bd66303389df5eb9374247b220ca4609331025845848a12107711d8",
       "bytes": 48672
+    },
+    "assets/img-78b805e5c79a497e.webp": {
+      "sha256": "78b805e5c79a497e262457a0f79e7466a92ba33e85f1c1ed154be7f555d47f35",
+      "bytes": 16958
     },
     "assets/img-78c844a0a0824281.webp": {
       "sha256": "78c844a0a0824281b9e28032a4982e1a89353ff7c148ea0782f3af9b32f2b0f8",
@@ -258,9 +342,21 @@
       "sha256": "86ac8cc197856904b42d8a6f8074b372a6ad0f41525360801a285d4fc983455b",
       "bytes": 96382
     },
+    "assets/img-8b28fad31c09e203.jpg": {
+      "sha256": "8b28fad31c09e2032cfb13b24898b7bc9931de432586d605ab07c76ab4c3eef0",
+      "bytes": 156693
+    },
+    "assets/img-8b8d843c302dcdfa.jpg": {
+      "sha256": "8b8d843c302dcdfa5c6316b581f828e88f0dedf8a81509f2ac63c202efda7d4f",
+      "bytes": 15706
+    },
     "assets/img-8ba5d71011842496.jpg": {
       "sha256": "8ba5d71011842496b2b0efd85a36016ff93d93f6c2f3bef56e523b06668404df",
       "bytes": 21200
+    },
+    "assets/img-8cdef674987b061a.webp": {
+      "sha256": "8cdef674987b061ad988e3192542c685cb4d24263fb681800acaf9ded6f75fe0",
+      "bytes": 86622
     },
     "assets/img-8d388cf37ce92e6d.webp": {
       "sha256": "8d388cf37ce92e6da0a5385fa110c4a0e269b727fc87f552ca82a0747ea5481c",
@@ -274,6 +370,14 @@
       "sha256": "90c6b783cc635415f958ee7ae27d9364505e3e4f1d1a4fa4524b34ba4dcd494b",
       "bytes": 13290
     },
+    "assets/img-92c4b747a7c52c7a.webp": {
+      "sha256": "92c4b747a7c52c7a28de7ae8814d53c81fa695fc7d852690b26a883ccc217144",
+      "bytes": 126056
+    },
+    "assets/img-95188d8f3cf23d04.webp": {
+      "sha256": "95188d8f3cf23d0413a91b3bb1a4dbe7b7a5d195b358e1ada82a45dac1df27f9",
+      "bytes": 25472
+    },
     "assets/img-96fc985c77742a60.webp": {
       "sha256": "96fc985c77742a603e0a472908762622c48a4882d082ff69ae4a9cbb98659af7",
       "bytes": 103214
@@ -282,9 +386,29 @@
       "sha256": "97fbba029c455e441a2a86135e7cfcc27d95f61c9677d9b49ca11bb61c408f29",
       "bytes": 56400
     },
+    "assets/img-99041d2de4a51abd.webp": {
+      "sha256": "99041d2de4a51abdb00d27ddff37866f99171c8f2cde89213fd2dcb91a01c968",
+      "bytes": 48010
+    },
+    "assets/img-993a2a93e8dc6a9c.webp": {
+      "sha256": "993a2a93e8dc6a9cdaf0bb5e1150e45a588329db760080d82260ad9172b89c17",
+      "bytes": 26530
+    },
     "assets/img-9fa45abf4c44f0d1.jpg": {
       "sha256": "9fa45abf4c44f0d1086bdc01aedea8f19b257a019639704aaf1c506c9f443771",
       "bytes": 104899
+    },
+    "assets/img-9fbc8168be431814.jpg": {
+      "sha256": "9fbc8168be431814cc970714ac6b820fb6b4a2a0994fa19ac4886feb1d249f21",
+      "bytes": 35990
+    },
+    "assets/img-a664d0075b2c2236.jpg": {
+      "sha256": "a664d0075b2c22368827f5da1225eac92b07b8e7e7307eefd76a79072e105072",
+      "bytes": 24440
+    },
+    "assets/img-a7cb7e0c626acedb.jpg": {
+      "sha256": "a7cb7e0c626acedbeefd1a582714507a6652e4b1c4f70ce4ab1a03291ac35aca",
+      "bytes": 66084
     },
     "assets/img-aad9e5ada443b213.webp": {
       "sha256": "aad9e5ada443b2133a0982d129867acb259ff95b6c5798bf78d60c0fb596fac4",
@@ -293,6 +417,10 @@
     "assets/img-b6d5038e8854aa9c.webp": {
       "sha256": "b6d5038e8854aa9c4c3ebe5a1b04685e56b4cd85c13c330fce05664ed14e44e0",
       "bytes": 14830
+    },
+    "assets/img-b8cb5004439091fb.webp": {
+      "sha256": "b8cb5004439091fb5eb07731e36fc4b0eed2285b64c793285ccfce52f3dfa373",
+      "bytes": 25356
     },
     "assets/img-bc093e998a55a52d.jpg": {
       "sha256": "bc093e998a55a52d370d3640d466b824eb3547fba2d525b96a96d5f4a87ebc03",
@@ -306,9 +434,29 @@
       "sha256": "bfd6b9666c26a01861b395167ab877c4fc74be59463105e26615a9805e082f61",
       "bytes": 19249
     },
+    "assets/img-c061ee653dd6c41a.jpg": {
+      "sha256": "c061ee653dd6c41a81cc57b308de09dd14253aecb62753cac6079b6df94b0676",
+      "bytes": 25988
+    },
+    "assets/img-c069550b4e8ab3fa.webp": {
+      "sha256": "c069550b4e8ab3fac24b9e7b35c5b2f397a8d790be74fcb59a58ab099576f2fe",
+      "bytes": 6082
+    },
+    "assets/img-c81b2d54888d4733.webp": {
+      "sha256": "c81b2d54888d4733c09a7cfb9bc410de588e99322122f85e3666245f9b5af66e",
+      "bytes": 13238
+    },
     "assets/img-c92cd64afb30bc13.webp": {
       "sha256": "c92cd64afb30bc136181722ce03e1226ff63bd43bf062da65fca6ce1c70a37a4",
       "bytes": 16808
+    },
+    "assets/img-c94fd4797473994b.jpg": {
+      "sha256": "c94fd4797473994b989ced73399582f460532c38fcf6c7819d5b22db863251b1",
+      "bytes": 75523
+    },
+    "assets/img-d2e1494e680af835.webp": {
+      "sha256": "d2e1494e680af835b24b08d8485919f2d45b2ce0459c8deb649f6e52100a6340",
+      "bytes": 84972
     },
     "assets/img-d4474c5ac3986dff.webp": {
       "sha256": "d4474c5ac3986dffaf83ef6f22ec7e6dd43b9b57bcab44191b004675365c357b",
@@ -318,6 +466,14 @@
       "sha256": "d5a83d147061d8ee2f8a3a6384528ed94b33dae2d922b17fa1565f1ce3c83c5f",
       "bytes": 54767
     },
+    "assets/img-d5f5acceb35f5c32.jpg": {
+      "sha256": "d5f5acceb35f5c324ce0184456ba81a9cd2a25fbc8dc0b4da699044c07799e8f",
+      "bytes": 26840
+    },
+    "assets/img-db6a998c73024c4d.jpg": {
+      "sha256": "db6a998c73024c4d9e47880a4339a8474de2a1f30bc82589fa4d94b73d343069",
+      "bytes": 125219
+    },
     "assets/img-e06dfd0f3018a2f5.webp": {
       "sha256": "e06dfd0f3018a2f5e1e822b0226459af3438216d63dfc6ed7cd2bd0a0656ed9c",
       "bytes": 69254
@@ -325,6 +481,14 @@
     "assets/img-e18093dbd92c67e5.jpg": {
       "sha256": "e18093dbd92c67e5eb03ccb00af3cfa7c4b45d743f72c4c648713e87d3abc60e",
       "bytes": 55469
+    },
+    "assets/img-e313688c49abe30b.webp": {
+      "sha256": "e313688c49abe30b0fb707ada279b9fe44d03acaa3243ffdc1125880bcc49086",
+      "bytes": 18104
+    },
+    "assets/img-f1389ed711b7f54c.webp": {
+      "sha256": "f1389ed711b7f54c221dba515b3adc9a90ec24020423af4156e06a5bc398c72b",
+      "bytes": 80484
     },
     "assets/img-f808ccd24f1d18ac.jpg": {
       "sha256": "f808ccd24f1d18ace6e5dba522afe73d79555cf2dc7ddbc72a2a50b445068aca",
@@ -342,9 +506,17 @@
       "sha256": "a25ff16ad0aef1701ed64711b5bad8faf0de71ee00d072813fbf71863e105e43",
       "bytes": 12778
     },
+    "assets/og-item-0afc319cc4ea1a8e-ba72a0d6b0b1dff5.png": {
+      "sha256": "ba72a0d6b0b1dff50f21550516c3ecd1107ccbd4f79cf85b75f4dc46da0f8ed4",
+      "bytes": 114563
+    },
     "assets/og-item-61864db703db6b78-c35ee29707f5ea17.png": {
       "sha256": "c35ee29707f5ea176fce95fc7ee9b46db358a2a9a621d6bfc50b098a717239d2",
       "bytes": 84266
+    },
+    "assets/og-item-6511f4b033c94ad7-8971fd341555d3f2.png": {
+      "sha256": "8971fd341555d3f2eb12bb88331ae4909b1c89f91f9d4510fe3d4bd95a34c766",
+      "bytes": 55690
     },
     "assets/og-item-7097cbc2627fa1eb-830a795e1f396c54.png": {
       "sha256": "830a795e1f396c546d58794503d0841e38a1b7766e8dca2d9dc19d43f61a7c5d",
@@ -362,9 +534,17 @@
       "sha256": "b8f5f108136465ada6248b59d950472a0d8dcd25ad6e0bf1b8c78c129005bfb2",
       "bytes": 56942
     },
+    "assets/og-item-94f86f6229c8fa99-b41c043be798a88e.png": {
+      "sha256": "b41c043be798a88ec8da5882cd70b54c2f55690e74f824da2f2a447975548efb",
+      "bytes": 102480
+    },
     "assets/og-item-c480ccc54f5199e8-5a9c6dbb87cc2ff2.png": {
       "sha256": "5a9c6dbb87cc2ff2096184959c8e5358a353f51a6b37c20dcc105fe1f83fe861",
       "bytes": 97784
+    },
+    "assets/og-item-d14229a1219cfeb2-7c24540826c887ab.png": {
+      "sha256": "7c24540826c887ab544a39e265d67b987621f97210546f996061b3cbe86f20d8",
+      "bytes": 51191
     },
     "assets/og-item-da799f249c4e164b-5dcb9760590bb01b.png": {
       "sha256": "5dcb9760590bb01b8504c23ef98fcfb7880552c924bc1cc07a2374d9c68fec01",
@@ -374,61 +554,69 @@
       "sha256": "c894c20a8c289e5abf5d7a57f1784a79384bc67d3aaf99ce94ae05e15f156746",
       "bytes": 120156
     },
+    "assets/og-item-fd4b6a6a7cd8a409-9ea3d5097c1bda6e.png": {
+      "sha256": "9ea3d5097c1bda6e939ff4327efc494e80c8be7edb2bb5468cad4105cfa71fe8",
+      "bytes": 75566
+    },
+    "assets/site-b2191b717d3fae4e.css": {
+      "sha256": "b2191b717d3fae4e7a0edeca3c701953c9576518807b5f55dd797974efcb6258",
+      "bytes": 27377
+    },
     "assets/site-be09f843fbae24a7.js": {
       "sha256": "be09f843fbae24a7b3f08acdfa32786903bbb52929788679d81c460a97bf09fc",
       "bytes": 4337
     },
-    "assets/site-e1818c474ab21526.css": {
-      "sha256": "e1818c474ab21526d4e518a11eab69032a89c14815b6741a46060a46cd523b83",
-      "bytes": 27377
-    },
     "bairro/santo-amaro/index.html": {
-      "sha256": "9b9a95561dee15b41cb6023ab3ab132555415d859244556c79c25dc07e8627c2",
-      "bytes": 16395
+      "sha256": "7107f2e0c2255e5a769a18da86bfdc2a9d3c263741af33f5727952ecb1ae6f23",
+      "bytes": 16511
+    },
+    "bairro/vila-mariana/index.html": {
+      "sha256": "4756cde15b70a3f5a39ebecd48b568ced858ff492250a9aff57e3aa901f6e9f0",
+      "bytes": 13949
     },
     "bairros/index.html": {
-      "sha256": "ebe13bc9ddb188ca46225176bb558bbf82d7ad16587c0dc396e0930256c97cf8",
-      "bytes": 5672
+      "sha256": "26f4ff68ad70f45388a04492efaa1f1daf8a4d3328e93c87bc80f312f7536914",
+      "bytes": 6352
     },
     "busca/index.html": {
-      "sha256": "d28d69934afd584c5f6c53aecefe60a9b4339d8114e79d0744c670a0850c7209",
-      "bytes": 5235
+      "sha256": "fd6f379e9e6c0f5785dc0475967e5e618d7fc62bf8df05494aa878615d74f065",
+      "bytes": 5351
     },
     "busca/index.json": {
-      "sha256": "9169b1f437e26df22cfe19ccd64c808086753b4d18b947c732575df57a66e910",
-      "bytes": 2431
+      "sha256": "cb4f1ff710163a21f5eafaddfd61b4d1a2eec26a4fb8916cae9b0dabfc8261f0",
+      "bytes": 4085
     },
     "cursos/curso-de-autocad-2d-no-senai-santo-amaro/index.html": {
-      "sha256": "f2f0c1aefe2a08bb567fafc57233305aa5cb29217b3500f79d4f17b0666fcc2d",
-      "bytes": 31881
+      "sha256": "2587d3bc4bd49cd7b133653d1bd4f3b29126e612b4c12d26a7cd1586a32a417e",
+      "bytes": 31997
     },
     "cursos/curso-de-confeiteiro-aos-sabados-no-senai-santo-amaro-comeca-em-6-de-fev/index.html": {
-      "sha256": "b709f71749dbb45c52030eb9e3148bd2555813c3fc15535507d072b782caa100",
-      "bytes": 31670
+      "sha256": "5edb22370d43943c7d09a1d2f8247185cc96fe6d3dfb39c63a3d1520015b9df6",
+      "bytes": 31786
     },
     "cursos/curso-de-confeiteiro-no-senai-santo-amaro-comeca-em-2-de-fevereiro/index.html": {
-      "sha256": "6286e69ed4fd2df0686b8eb102156627cc2b5140466662a9a4be6d9c2b8dca2c",
-      "bytes": 31940
+      "sha256": "b1171cbad170af3304cb0c632a6e197c8f24819d96b4a80a94c872e1e9ded30a",
+      "bytes": 32056
     },
     "cursos/curso-de-fabricacao-de-ovos-de-pascoa-no-senai-santo-amaro/index.html": {
-      "sha256": "28674af724f99d6ad8a2cb18ebc7c88297bd2d7c392893a2ec87b48ae59e59a4",
-      "bytes": 31472
+      "sha256": "1f2247b82b82bcbce922459d76ee808815b2bdc094688dc4ddda221483f5c9a8",
+      "bytes": 31588
     },
     "cursos/index.html": {
-      "sha256": "640cfd5eeaa7cbf5a93327d30d27c7304a98ebb69fdf564e8c08d4583959b5ad",
-      "bytes": 28842
+      "sha256": "069393d0d42f76ddef5dde04764a2791a6107ef4fbc7e11b2b31312ef07888e5",
+      "bytes": 28958
     },
     "cursos/santo-amaro/index.html": {
-      "sha256": "d4738beffc3fb210ae17270f5b1f4cc0987be9c24d2cbcaabbaea6e8cdfff60f",
-      "bytes": 28996
+      "sha256": "53c662a19d42425f3fd81f59ad9899d16edbb345b2925f86ad1009dfe904088c",
+      "bytes": 29112
     },
     "expediente/index.html": {
-      "sha256": "2a18bbc2ccf366a01a420d20658e525c65068465e518ec97fc0aa8a635a92780",
-      "bytes": 6318
+      "sha256": "180e72907082fb65f3c7fcd30672078a400bcd5286fb9a9ba8dd46ea392953e8",
+      "bytes": 6434
     },
     "index.html": {
-      "sha256": "4eaf5ac3959bd778428c1590a3356cc81e82d5b54e7c75b2313ba59528040cd1",
-      "bytes": 30623
+      "sha256": "0ac0d8da45fedef4076417a5e1870164d497cd4c8bb18a6fd1ac44e2f6256827",
+      "bytes": 43514
     },
     "licenses/icons.txt": {
       "sha256": "b69331bf4b9f524658f9ca25fc1c61cb558073436489f1af33b0098e50f02ef0",
@@ -443,12 +631,40 @@
       "bytes": 4314
     },
     "llms.txt": {
-      "sha256": "47e2aa9a1891714c433602d4077d2791f8cb94f188529dcfec1aeab4e510275d",
-      "bytes": 1805
+      "sha256": "9207d571a15f6abb02dc337edbaf230a79c53ac357001084934e2f25e48a09c8",
+      "bytes": 2827
+    },
+    "noticias/bom-prato-de-capao-redondo-e-santo-amaro-funciona-no/index.html": {
+      "sha256": "42153fccae8676f035cc88e50affa4900cf5520b82eb4b7e07882558ed9f03d6",
+      "bytes": 23302
+    },
+    "noticias/bom-prato-movel-muda-de-endereco-em-cidade/index.html": {
+      "sha256": "5d0afa6180571aaf9c414370f0592a17b164a677973bb2c17a795453fc7c021e",
+      "bytes": 22721
+    },
+    "noticias/concurso-do-ipa-abre-98-vagas-para-atuacao-em-unidades-da-capital/index.html": {
+      "sha256": "85a3237f6a56fa4f0361c8af97c840533514ffee265f0ef5845b026f36426b84",
+      "bytes": 29805
+    },
+    "noticias/evento-sobre-os-300-anos-do-cafe-na-vila/index.html": {
+      "sha256": "d6f42f7438ec8af6d0eb0f6a4f27f7a15e8c628ed397198d763aad290172e47e",
+      "bytes": 29105
+    },
+    "noticias/index.html": {
+      "sha256": "931680ff08e5b5cffa5a8d5dfd6b3619e06c5407160930bbe463cb50d680a67b",
+      "bytes": 31625
+    },
+    "noticias/vila-mariana/index.html": {
+      "sha256": "3372e73778abf4eb2784e20d6fa51d1a725902fe0439454e0faf5bd8f7aed913",
+      "bytes": 26563
+    },
+    "noticias/visitas-guiadas-gratuitas-ao-cafezal-do-instituto-biologico-na-vila/index.html": {
+      "sha256": "7844ffeca5b07c3b5e872208a8a8a4b9f3c866ad10324d6dcb003e2a52e1304b",
+      "bytes": 29569
     },
     "painel.json": {
-      "sha256": "0193602ef59ff28bbe9e00737782c41a1befa851e263f236de074d7baa585ef4",
-      "bytes": 4989
+      "sha256": "c699635bbf6e18e8fa87de9c8157d0380f45f697bae77695f7b06187e2652c8e",
+      "bytes": 5199
     },
     "painel/config.json": {
       "sha256": "d9fbcc570e8ce8e04d359ba0f5643f3c37db3b2a22c308b64b63fb842c6223b6",
@@ -479,7 +695,7 @@
       "bytes": 4314
     },
     "painel/index.html": {
-      "sha256": "32862ddd851e50d5c47b18ae2c8a038fc32271aeed86a20274815131804383a1",
+      "sha256": "6dde75335acecf10440ec86a086c4fa7aaf9649ccb8d0975916d63dcaa2ddde9",
       "bytes": 2780
     },
     "painel/painel.css": {
@@ -491,16 +707,16 @@
       "bytes": 5098
     },
     "painel/painel.json": {
-      "sha256": "0193602ef59ff28bbe9e00737782c41a1befa851e263f236de074d7baa585ef4",
-      "bytes": 4989
+      "sha256": "c699635bbf6e18e8fa87de9c8157d0380f45f697bae77695f7b06187e2652c8e",
+      "bytes": 5199
     },
     "robots.txt": {
       "sha256": "3fbadda644192b48a89570721ad1a670f36ff9183f61319109a03007a3cbcc42",
       "bytes": 75
     },
     "sitemap.xml": {
-      "sha256": "084827142d7261a689096035f443c219af7f0dced12c4a34e746a14415fcc1f1",
-      "bytes": 1397
+      "sha256": "6dabff7623d36702b5991584ae099228da1a946951ee86ff10a9495adb564a7f",
+      "bytes": 2164
     }
   }
 }
