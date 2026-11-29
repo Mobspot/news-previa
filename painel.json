@@ -1,11 +1,11 @@
 {
   "v": 1,
-  "gerado_em": "2026-11-29T00:04:04.452Z",
+  "gerado_em": "2026-11-29T00:45:23.157Z",
   "demonstracao": false,
   "local": true,
-  "monitor_atualizado_em": "2026-11-29T00:02:30Z",
+  "monitor_atualizado_em": "2026-11-29T00:35:39Z",
   "monitor_atrasado": false,
-  "ultima_coleta": "2026-11-28T23:20:37.000Z",
+  "ultima_coleta": "2026-11-29T00:04:00.000Z",
   "robos": [
     {
       "id": "ceu-sme",
@@ -33,7 +33,7 @@
       "nome": "Fundo Social de SP (Escolas de Qualificação)",
       "estado": "ok",
       "sinal": null,
-      "ultima_coleta": "2026-11-28T22:20:51.000Z"
+      "ultima_coleta": "2026-11-29T00:04:00.000Z"
     },
     {
       "id": "fonte-teste",
@@ -78,6 +78,12 @@
     }
   ],
   "acoes": [
+    {
+      "em": "2026-11-29T00:35:54.000Z",
+      "acao": "coletou",
+      "fonte": "CEUs da Prefeitura (SME)",
+      "quantidade": 0
+    },
     {
       "em": "2026-11-29T00:04:00.000Z",
       "acao": "coletou",
@@ -141,8 +147,8 @@
   ],
   "custo": {
     "periodo": "2026-11",
-    "total_brl": 0.1107,
+    "total_brl": 5.4425,
     "itens_publicados": 8,
-    "por_item_brl": 0.0138375
+    "por_item_brl": 0.6803125
   }
 }
