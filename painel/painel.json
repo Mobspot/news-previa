@@ -1,18 +1,18 @@
 {
   "v": 1,
-  "gerado_em": "2026-11-29T18:05:34.250Z",
+  "gerado_em": "2026-11-29T18:30:47.054Z",
   "demonstracao": false,
   "local": true,
-  "monitor_atualizado_em": "2026-11-29T17:58:30Z",
+  "monitor_atualizado_em": "2026-11-29T18:30:30Z",
   "monitor_atrasado": false,
-  "ultima_coleta": "2026-11-29T17:48:30.000Z",
+  "ultima_coleta": "2026-11-29T18:21:36.000Z",
   "robos": [
     {
       "id": "ceu-sme",
       "nome": "CEUs da Prefeitura (SME)",
       "estado": "ok",
       "sinal": null,
-      "ultima_coleta": "2026-11-29T17:26:28.000Z"
+      "ultima_coleta": "2026-11-29T18:06:21.000Z"
     },
     {
       "id": "bibliotecas-sp",
@@ -26,14 +26,14 @@
       "nome": "Senai SP",
       "estado": "ok",
       "sinal": null,
-      "ultima_coleta": "2026-11-29T17:21:28.000Z"
+      "ultima_coleta": "2026-11-29T18:05:08.000Z"
     },
     {
       "id": "fundo-social-sp",
       "nome": "Fundo Social de SP (Escolas de Qualificação)",
       "estado": "ok",
       "sinal": null,
-      "ultima_coleta": "2026-11-29T17:24:42.000Z"
+      "ultima_coleta": "2026-11-29T18:13:30.000Z"
     },
     {
       "id": "fonte-teste",
@@ -47,7 +47,7 @@
       "nome": "Agência SP (Governo do Estado)",
       "estado": "ok",
       "sinal": null,
-      "ultima_coleta": "2026-11-29T17:35:00.000Z"
+      "ultima_coleta": "2026-11-29T18:21:36.000Z"
     }
   ],
   "capturados_hoje": 8,
@@ -85,6 +85,24 @@
     }
   ],
   "acoes": [
+    {
+      "em": "2026-11-29T18:21:36.000Z",
+      "acao": "coletou",
+      "fonte": "Agência SP (Governo do Estado)",
+      "quantidade": 0
+    },
+    {
+      "em": "2026-11-29T18:13:30.000Z",
+      "acao": "coletou",
+      "fonte": "Fundo Social de SP (Escolas de Qualificação)",
+      "quantidade": 0
+    },
+    {
+      "em": "2026-11-29T18:06:21.000Z",
+      "acao": "coletou",
+      "fonte": "CEUs da Prefeitura (SME)",
+      "quantidade": 0
+    },
     {
       "em": "2026-11-29T18:05:08.000Z",
       "acao": "coletou",
@@ -186,30 +204,12 @@
       "acao": "coletou",
       "fonte": "Bibliotecas municipais (Biblioteca Viva)",
       "quantidade": 0
-    },
-    {
-      "em": "2026-11-29T09:32:17.000Z",
-      "acao": "coletou",
-      "fonte": "CEUs da Prefeitura (SME)",
-      "quantidade": 0
-    },
-    {
-      "em": "2026-11-29T09:07:09.000Z",
-      "acao": "coletou",
-      "fonte": "Página de teste da demo ao vivo",
-      "quantidade": 0
-    },
-    {
-      "em": "2026-11-29T08:08:30.000Z",
-      "acao": "coletou",
-      "fonte": "Fundo Social de SP (Escolas de Qualificação)",
-      "quantidade": 0
     }
   ],
   "custo": {
     "periodo": "2026-11",
-    "total_brl": 6.0318,
+    "total_brl": 6.9497,
     "itens_publicados": 13,
-    "por_item_brl": 0.46398461538461533
+    "por_item_brl": 0.5345923076923077
   }
 }
