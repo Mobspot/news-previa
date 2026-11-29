@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "gerado_em": "2026-11-29T18:30:47.054Z",
+  "gerado_em": "2026-11-29T18:38:29.573Z",
   "demonstracao": false,
   "local": true,
   "monitor_atualizado_em": "2026-11-29T18:30:30Z",
@@ -50,12 +50,12 @@
       "ultima_coleta": "2026-11-29T18:21:36.000Z"
     }
   ],
-  "capturados_hoje": 8,
-  "capturados_7dias": 25,
+  "capturados_hoje": 20,
+  "capturados_7dias": 37,
   "itens_no_ar": null,
-  "itens_na_previa": 13,
+  "itens_na_previa": 18,
   "programados": 0,
-  "expirando": 4,
+  "expirando": 9,
   "incidentes": [],
   "esteira": [
     {
@@ -65,7 +65,7 @@
     },
     {
       "etapa": "Coleta",
-      "quantidade": 8,
+      "quantidade": 20,
       "unidade": "itens novos hoje"
     },
     {
@@ -85,6 +85,18 @@
     }
   ],
   "acoes": [
+    {
+      "em": "2026-11-29T18:36:03.000Z",
+      "acao": "coletou",
+      "fonte": "Fábricas de Cultura (unidades da Zona Sul)",
+      "quantidade": 12
+    },
+    {
+      "em": "2026-11-29T18:35:01.000Z",
+      "acao": "coletou",
+      "fonte": "Bibliotecas municipais (Biblioteca Viva)",
+      "quantidade": 0
+    },
     {
       "em": "2026-11-29T18:21:36.000Z",
       "acao": "coletou",
@@ -192,24 +204,12 @@
       "acao": "coletou",
       "fonte": "Senai SP",
       "quantidade": 0
-    },
-    {
-      "em": "2026-11-29T11:09:09.000Z",
-      "acao": "coletou",
-      "fonte": "Página de teste da demo ao vivo",
-      "quantidade": 0
-    },
-    {
-      "em": "2026-11-29T10:50:09.000Z",
-      "acao": "coletou",
-      "fonte": "Bibliotecas municipais (Biblioteca Viva)",
-      "quantidade": 0
     }
   ],
   "custo": {
     "periodo": "2026-11",
-    "total_brl": 6.9497,
-    "itens_publicados": 13,
-    "por_item_brl": 0.5345923076923077
+    "total_brl": 7.0162,
+    "itens_publicados": 18,
+    "por_item_brl": 0.3897888888888889
   }
 }
