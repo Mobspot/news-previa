@@ -1,39 +1,39 @@
 {
   "v": 1,
-  "gerado_em": "2026-11-30T14:41:29.506Z",
+  "gerado_em": "2026-11-30T15:13:10.242Z",
   "demonstracao": false,
   "local": true,
-  "monitor_atualizado_em": "2026-11-30T14:33:30Z",
+  "monitor_atualizado_em": "2026-11-30T15:05:53Z",
   "monitor_atrasado": false,
-  "ultima_coleta": "2026-11-30T14:30:36.000Z",
+  "ultima_coleta": "2026-11-30T15:04:31.000Z",
   "robos": [
     {
       "id": "ceu-sme",
       "nome": "CEUs da Prefeitura (SME)",
       "estado": "ok",
       "sinal": null,
-      "ultima_coleta": "2026-11-30T13:56:05.000Z"
+      "ultima_coleta": "2026-11-30T14:49:15.000Z"
     },
     {
       "id": "bibliotecas-sp",
       "nome": "Bibliotecas municipais (Biblioteca Viva)",
       "estado": "ok",
       "sinal": null,
-      "ultima_coleta": "2026-11-30T13:53:30.000Z"
+      "ultima_coleta": "2026-11-30T14:35:30.000Z"
     },
     {
       "id": "senai-sp",
       "nome": "Senai SP",
       "estado": "ok",
       "sinal": null,
-      "ultima_coleta": "2026-11-30T14:19:45.000Z"
+      "ultima_coleta": "2026-11-30T14:58:31.000Z"
     },
     {
       "id": "fundo-social-sp",
       "nome": "Fundo Social de SP (Escolas de Qualificação)",
       "estado": "ok",
       "sinal": null,
-      "ultima_coleta": "2026-11-30T13:59:11.000Z"
+      "ultima_coleta": "2026-11-30T14:41:08.000Z"
     },
     {
       "id": "fonte-teste",
@@ -54,14 +54,14 @@
       "nome": "Fábricas de Cultura (unidades da Zona Sul)",
       "estado": "ok",
       "sinal": null,
-      "ultima_coleta": "2026-11-30T13:46:30.000Z"
+      "ultima_coleta": "2026-11-30T14:37:11.000Z"
     },
     {
       "id": "subprefeituras-zs",
       "nome": "Subprefeituras da Zona Sul (Prefeitura de SP)",
       "estado": "ok",
       "sinal": null,
-      "ultima_coleta": "2026-11-30T14:11:05.000Z"
+      "ultima_coleta": "2026-11-30T15:04:31.000Z"
     },
     {
       "id": "cejam",
@@ -75,14 +75,14 @@
       "nome": "CIEE (estágio e aprendiz na Zona Sul)",
       "estado": "ok",
       "sinal": null,
-      "ultima_coleta": "2026-11-30T13:51:50.000Z"
+      "ultima_coleta": "2026-11-30T14:40:31.000Z"
     },
     {
       "id": "prefeitura-sp",
       "nome": "Prefeitura de São Paulo (notícias de todas as secretarias)",
       "estado": "ok",
       "sinal": null,
-      "ultima_coleta": "2026-11-30T14:17:04.000Z"
+      "ultima_coleta": "2026-11-30T15:04:06.000Z"
     }
   ],
   "capturados_hoje": 1,
@@ -144,6 +144,13 @@
   ],
   "previa_publica": true,
   "acoes": [
+    {
+      "em": "2026-11-30T14:41:29.506Z",
+      "acao": "publicou",
+      "fonte": "Publicador do portal",
+      "quantidade": 1,
+      "agente": "Perry"
+    },
     {
       "em": "2026-11-30T14:41:29.082Z",
       "acao": "ilustrou",
@@ -276,13 +283,6 @@
       "fonte": "Redação",
       "agente": "Lois",
       "quantidade": 1
-    },
-    {
-      "em": "2026-11-30T02:07:46.052Z",
-      "acao": "ilustrou",
-      "fonte": "Imagem",
-      "agente": "Jimmy",
-      "quantidade": 1
     }
   ],
   "custo": {
@@ -310,7 +310,7 @@
       "chefe": "sam",
       "descricao": "Recebe a pauta pelo Telegram, prioriza categorias e bairros, pede ou tira matéria do ar.",
       "estado": "ligado",
-      "ultima_execucao": "2026-11-30T14:40:30.000Z",
+      "ultima_execucao": "2026-11-30T15:13:08.000Z",
       "ultimo_trabalho": "2026-11-30T00:54:24.000Z",
       "limite_min": 10,
       "feitos": [
@@ -334,7 +334,7 @@
       "chefe": "clark",
       "descricao": "Escreve cada matéria a partir do item oficial apurado, sem inventar dado.",
       "estado": "ligado",
-      "ultima_execucao": "2026-11-30T14:40:30.000Z",
+      "ultima_execucao": "2026-11-30T15:10:55.000Z",
       "ultimo_trabalho": "2026-11-30T14:40:38.000Z",
       "limite_min": 20,
       "feitos": [
@@ -362,7 +362,7 @@
       "chefe": "clark",
       "descricao": "Confere a matéria contra a fonte: primeiro por código, depois com IA. Aprova, devolve ou reprova.",
       "estado": "ligado",
-      "ultima_execucao": "2026-11-30T14:40:30.000Z",
+      "ultima_execucao": "2026-11-30T15:10:55.000Z",
       "ultimo_trabalho": "2026-11-30T14:40:46.000Z",
       "limite_min": 20,
       "feitos": [
@@ -394,7 +394,7 @@
       "chefe": "clark",
       "descricao": "Procura a foto oficial ou a foto do local com licença; ilustração só em último caso.",
       "estado": "ligado",
-      "ultima_execucao": "2026-11-30T14:40:30.000Z",
+      "ultima_execucao": "2026-11-30T15:10:55.000Z",
       "ultimo_trabalho": "2026-11-30T14:41:29.000Z",
       "limite_min": 20,
       "feitos": [
@@ -422,25 +422,25 @@
       "chefe": "clark",
       "descricao": "Roda a linha de produção item a item, monta o site, gera a prévia e publica.",
       "estado": "ligado",
-      "ultima_execucao": "2026-11-30T14:40:30.000Z",
-      "ultimo_trabalho": "2026-11-30T14:30:30.000Z",
+      "ultima_execucao": "2026-11-30T15:10:55.000Z",
+      "ultimo_trabalho": "2026-11-30T14:41:29.000Z",
       "limite_min": 20,
       "feitos": [
         {
           "rotulo": "voltas da linha",
-          "n": 514
+          "n": 527
         },
         {
           "rotulo": "edições com mudança",
-          "n": 15
+          "n": 16
         },
         {
           "rotulo": "entraram no ar",
-          "n": 52
+          "n": 53
         },
         {
           "rotulo": "no ar agora",
-          "n": 50
+          "n": 51
         }
       ],
       "custo": {
@@ -458,8 +458,8 @@
       "chefe": "clark",
       "descricao": "Confere fontes, linha de produção e o próprio sistema a cada poucos minutos; abre o conserto quando algo quebra.",
       "estado": "ligado",
-      "ultima_execucao": "2026-11-30T14:33:30.000Z",
-      "ultimo_trabalho": "2026-11-30T14:33:30.000Z",
+      "ultima_execucao": "2026-11-30T15:05:53.000Z",
+      "ultimo_trabalho": "2026-11-30T15:05:53.000Z",
       "limite_min": 25,
       "feitos": [
         {
@@ -492,13 +492,13 @@
       "fonte_id": "ceu-sme",
       "categoria": "agenda",
       "estado": "ligado",
-      "ultima_execucao": "2026-11-30T13:56:05.000Z",
-      "ultimo_trabalho": "2026-11-30T13:56:05.000Z",
+      "ultima_execucao": "2026-11-30T14:49:15.000Z",
+      "ultimo_trabalho": "2026-11-30T14:49:15.000Z",
       "limite_min": 85,
       "feitos": [
         {
           "rotulo": "coletas",
-          "n": 37
+          "n": 38
         },
         {
           "rotulo": "itens novos",
@@ -594,13 +594,13 @@
       "fonte_id": "senai-sp",
       "categoria": "cursos",
       "estado": "ligado",
-      "ultima_execucao": "2026-11-30T14:19:45.000Z",
-      "ultimo_trabalho": "2026-11-30T14:19:45.000Z",
+      "ultima_execucao": "2026-11-30T14:58:31.000Z",
+      "ultimo_trabalho": "2026-11-30T14:58:31.000Z",
       "limite_min": 85,
       "feitos": [
         {
           "rotulo": "coletas",
-          "n": 31
+          "n": 32
         },
         {
           "rotulo": "itens novos",
@@ -662,13 +662,13 @@
       "fonte_id": "cejam",
       "categoria": "vagas",
       "estado": "ligado",
-      "ultima_execucao": "2026-11-30T14:23:42.000Z",
-      "ultimo_trabalho": "2026-11-30T14:23:42.000Z",
+      "ultima_execucao": "2026-11-30T15:07:30.000Z",
+      "ultimo_trabalho": "2026-11-30T15:07:30.000Z",
       "limite_min": 85,
       "feitos": [
         {
           "rotulo": "coletas",
-          "n": 19
+          "n": 20
         },
         {
           "rotulo": "itens novos",
@@ -730,13 +730,13 @@
       "fonte_id": "subprefeituras-zs",
       "categoria": "servicos",
       "estado": "ligado",
-      "ultima_execucao": "2026-11-30T14:11:05.000Z",
-      "ultimo_trabalho": "2026-11-30T14:11:05.000Z",
+      "ultima_execucao": "2026-11-30T15:04:31.000Z",
+      "ultimo_trabalho": "2026-11-30T15:04:31.000Z",
       "limite_min": 85,
       "feitos": [
         {
           "rotulo": "coletas",
-          "n": 25
+          "n": 26
         },
         {
           "rotulo": "itens novos",
@@ -764,13 +764,13 @@
       "fonte_id": "prefeitura-sp",
       "categoria": "servicos",
       "estado": "ligado",
-      "ultima_execucao": "2026-11-30T14:17:04.000Z",
-      "ultimo_trabalho": "2026-11-30T14:17:04.000Z",
+      "ultima_execucao": "2026-11-30T15:04:06.000Z",
+      "ultimo_trabalho": "2026-11-30T15:04:06.000Z",
       "limite_min": 85,
       "feitos": [
         {
           "rotulo": "coletas",
-          "n": 18
+          "n": 19
         },
         {
           "rotulo": "itens novos",
@@ -798,13 +798,13 @@
       "fonte_id": "agencia-sp",
       "categoria": "noticias",
       "estado": "ligado",
-      "ultima_execucao": "2026-11-30T14:30:36.000Z",
-      "ultimo_trabalho": "2026-11-30T14:30:36.000Z",
+      "ultima_execucao": "2026-11-30T15:10:54.000Z",
+      "ultimo_trabalho": "2026-11-30T15:10:54.000Z",
       "limite_min": 85,
       "feitos": [
         {
           "rotulo": "coletas",
-          "n": 28
+          "n": 29
         },
         {
           "rotulo": "itens novos",
@@ -833,13 +833,13 @@
       "fonte_id": "fonte-teste",
       "categoria": "agenda",
       "estado": "ligado",
-      "ultima_execucao": "2026-11-30T13:06:47.000Z",
-      "ultimo_trabalho": "2026-11-30T13:06:47.000Z",
+      "ultima_execucao": "2026-11-30T15:13:09.000Z",
+      "ultimo_trabalho": "2026-11-30T15:13:09.000Z",
       "limite_min": 150,
       "feitos": [
         {
           "rotulo": "coletas",
-          "n": 21
+          "n": 22
         },
         {
           "rotulo": "itens novos",
@@ -869,6 +869,6 @@
     "brl": 8.0381,
     "chamadas": 420
   },
-  "agentes_gerado_em": "2026-11-30T14:41:29.000Z",
+  "agentes_gerado_em": "2026-11-30T15:13:09.000Z",
   "cambio_brl_por_usd": 5.4
 }
