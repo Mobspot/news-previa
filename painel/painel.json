@@ -1,11 +1,11 @@
 {
   "v": 1,
-  "gerado_em": "2026-11-30T02:06:09.413Z",
+  "gerado_em": "2026-11-30T02:15:39.195Z",
   "demonstracao": false,
   "local": true,
-  "monitor_atualizado_em": "2026-11-30T02:05:33Z",
+  "monitor_atualizado_em": "2026-11-30T02:15:33Z",
   "monitor_atrasado": false,
-  "ultima_coleta": "2026-11-30T01:59:45.000Z",
+  "ultima_coleta": "2026-11-30T02:09:01.000Z",
   "robos": [
     {
       "id": "ceu-sme",
@@ -19,7 +19,7 @@
       "nome": "Bibliotecas municipais (Biblioteca Viva)",
       "estado": "ok",
       "sinal": null,
-      "ultima_coleta": "2026-11-30T01:20:30.000Z"
+      "ultima_coleta": "2026-11-30T02:09:01.000Z"
     },
     {
       "id": "senai-sp",
@@ -33,7 +33,7 @@
       "nome": "Fundo Social de SP (Escolas de Qualificação)",
       "estado": "ok",
       "sinal": null,
-      "ultima_coleta": "2026-11-30T01:18:30.000Z"
+      "ultima_coleta": "2026-11-30T02:09:01.000Z"
     },
     {
       "id": "fonte-teste",
@@ -54,7 +54,7 @@
       "nome": "Fábricas de Cultura (unidades da Zona Sul)",
       "estado": "ok",
       "sinal": null,
-      "ultima_coleta": "2026-11-30T01:20:43.000Z"
+      "ultima_coleta": "2026-11-30T02:09:01.000Z"
     },
     {
       "id": "subprefeituras-zs",
@@ -88,9 +88,9 @@
   "capturados_hoje": 63,
   "capturados_7dias": 80,
   "itens_no_ar": null,
-  "itens_na_previa": 48,
+  "itens_na_previa": 52,
   "programados": 0,
-  "expirando": 24,
+  "expirando": 28,
   "incidentes": [],
   "esteira": [
     {
@@ -120,6 +120,24 @@
     }
   ],
   "acoes": [
+    {
+      "em": "2026-11-30T02:09:01.000Z",
+      "acao": "coletou",
+      "fonte": "Bibliotecas municipais (Biblioteca Viva)",
+      "quantidade": 0
+    },
+    {
+      "em": "2026-11-30T02:09:01.000Z",
+      "acao": "coletou",
+      "fonte": "Fundo Social de SP (Escolas de Qualificação)",
+      "quantidade": 0
+    },
+    {
+      "em": "2026-11-30T02:09:01.000Z",
+      "acao": "coletou",
+      "fonte": "Fábricas de Cultura (unidades da Zona Sul)",
+      "quantidade": 0
+    },
     {
       "em": "2026-11-30T01:59:45.000Z",
       "acao": "coletou",
@@ -221,30 +239,12 @@
       "acao": "coletou",
       "fonte": "Fábricas de Cultura (unidades da Zona Sul)",
       "quantidade": 0
-    },
-    {
-      "em": "2026-11-30T01:20:30.000Z",
-      "acao": "coletou",
-      "fonte": "Bibliotecas municipais (Biblioteca Viva)",
-      "quantidade": 0
-    },
-    {
-      "em": "2026-11-30T01:18:30.000Z",
-      "acao": "coletou",
-      "fonte": "Fundo Social de SP (Escolas de Qualificação)",
-      "quantidade": 0
-    },
-    {
-      "em": "2026-11-30T01:12:03.000Z",
-      "acao": "coletou",
-      "fonte": "CEUs da Prefeitura (SME)",
-      "quantidade": 0
     }
   ],
   "custo": {
     "periodo": "2026-11",
-    "total_brl": 7.8555,
-    "itens_publicados": 48,
-    "por_item_brl": 0.16365625
+    "total_brl": 7.986,
+    "itens_publicados": 52,
+    "por_item_brl": 0.15357692307692308
   }
 }
