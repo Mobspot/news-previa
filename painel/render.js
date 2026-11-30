@@ -90,13 +90,13 @@ function card(a,now,robo){
   const feitos=(a.feitos??[]).map(x=>`<div><dt>${esc(x.rotulo)}</dt><dd>${int(x.n)}</dd></div>`).join('');
   if(!ativo(a))return `<article class="agent agent-next"><header><h3>${esc(a.nome)}</h3>${seal(a)}</header><p class="role">${esc(a.papel)}</p>${pill(a,now)}${a.descricao?`<p class="desc">${esc(a.descricao)}</p>`:''}<p class="when">Ainda não roda: entra no ar com a etapa de ${a.grupo==='social'?'redes sociais':'entrada por e-mail'}.</p></article>`;
   const custo=a.tipo==='ia'?`<p class="cost-line"><b>${brl(a.custo?.brl)}</b> · ${usd(a.custo?.usd)} · ${plural(a.custo?.chamadas??0,'chamada de IA','chamadas de IA')}</p>`:'<p class="cost-line">Custo de IA: <b>zero</b> (automação sem IA)</p>';
-  const when=a.grupo==='apuracao'?`Última coleta: ${short(a.ultima_execucao)}`:a.id==='clark'?`Última conversa: ${short(a.ultimo_trabalho)}`:`Último trabalho: ${short(a.ultimo_trabalho??a.ultima_execucao)}`;
+  const when=a.grupo==='apuracao'?`Última coleta: ${short(a.ultima_execucao)}`:a.id==='clark'?`Última conversa: ${short(a.ultimo_trabalho)}`:a.grupo==='social'?(a.ultimo_post?`Último post: <a href="${esc(a.ultimo_post.url)}" rel="noopener">${esc(a.ultimo_post.titulo)}</a> · ${short(a.ultimo_post.em)}`:`Última leitura dos directs: ${short(a.ultima_execucao)} · nenhum post ainda`):`Último trabalho: ${short(a.ultimo_trabalho??a.ultima_execucao)}`;
   const watch=a.sinal?`<p class="signal">Sinal do vigia: ${esc(SIGNAL[a.sinal]??a.sinal)}</p>`:robo&&robo.estado==='quebrado'?'<p class="signal">Precisa de atenção</p>':'';
   return `<article class="agent${a.grupo==='apuracao'?' agent-crew':''}${a.teste?' agent-test':''}"><header><h3>${esc(a.nome)}</h3>${seal(a)}</header><p class="role">${esc(a.papel)}${a.teste?' · em teste':''}</p>${a.fonte?`<p class="covers">Cobre: ${esc(a.fonte)}</p>`:''}${pill(a,now)}${a.descricao?`<p class="desc">${esc(a.descricao)}</p>`:''}<p class="when">${when}</p>${watch}${feitos?`<dl class="done">${feitos}</dl>`:''}${custo}</article>`;
 }
 
 function cards(p,team,now){
-  const staff=team.filter(a=>a.grupo==='chefia'||a.grupo==='redacao'),crew=team.filter(a=>a.grupo==='apuracao'),next=team.filter(a=>!ativo(a));
+  const staff=team.filter(a=>a.grupo==='chefia'||a.grupo==='redacao'||(ativo(a)&&(a.grupo==='social'||a.grupo==='entrada'))),crew=team.filter(a=>a.grupo==='apuracao'),next=team.filter(a=>!ativo(a));
   const robo=id=>p.robos.find(r=>r.id===id);
   // fonte monitorada que ainda não ganhou agente no cadastro continua aparecendo (com o nome da fonte)
   const orphans=p.robos.filter(r=>!crew.some(a=>a.fonte_id===r.id)).map(r=>({id:r.id,nome:r.nome,papel:'Apuração',grupo:'apuracao',tipo:'automacao',estado:r.estado==='ok'?'ligado':r.estado==='aguardando'?'pausado':'atrasado',ultima_execucao:r.ultima_coleta,sinal:r.sinal,limite_min:24*60}));
@@ -111,15 +111,15 @@ function roles(p,team,now){
   const fs=Array.isArray(p.funcoes)?p.funcoes:[];if(!fs.length)return '';
   const by=id=>team.find(a=>a.id===id),crew=team.filter(a=>a.grupo==='apuracao'&&!a.teste);
   const who=a=>`<li><b>${esc(a.nome)}</b><span>${esc(a.papel)}</span>${pill(a,now,true)}</li>`;
-  return `<section class="block" id="funcoes" aria-labelledby="roles-title"><div class="section-title"><h2 id="roles-title">Mapa por função</h2><span>Quem fazia cada parte e quem faz agora</span></div><div class="roles">${fs.map(f=>{const list=f.agentes.map(by).filter(Boolean);return `<article class="role-card"><h3>${esc(f.nome)}</h3>${f.antes?`<p class="role-before"><small>Antes</small>${esc(f.antes)}</p>`:''}<p class="role-now"><small>Agora</small></p><ul>${list.map(who).join('')}${f.apuracao&&crew.length?`<li><b>Equipe de apuração</b><span>${plural(crew.length,'agente','agentes')}, uma fonte cada</span></li>`:''}</ul></article>`;}).join('')}</div></section>`;
+  return `<section class="block" id="funcoes" aria-labelledby="roles-title"><div class="section-title"><h2 id="roles-title">Mapa por função</h2><span>Quem fazia cada parte e quem faz agora</span></div><div class="roles">${fs.map(f=>{const list=f.agentes.map(by).filter(Boolean);return `<article class="role-card"><h3>${esc(f.nome)}</h3>${f.antes?`<p class="role-before"><small>Antes</small>${esc(f.antes)}</p>`:''}<p class="role-now"><small>Agora</small></p><ul>${list.map(who).join('')}${(f.tarefas??[]).map(x=>{const a=by(x.agente);return a?`<li><b>${esc(a.nome)}</b><span>${esc(x.nome)}</span>${pill({...a,estado:x.estado,motivo:null},now,true)}</li>`:'';}).join('')}${f.apuracao&&crew.length?`<li><b>Equipe de apuração</b><span>${plural(crew.length,'agente','agentes')}, uma fonte cada</span></li>`:''}</ul></article>`;}).join('')}</div></section>`;
 }
 // Reprovadas pelo Lex (30/11, recado do Sidney 15h24): prova de que existe conferência. Só data, fonte, título curto e
 // o motivo em frase simples (lib/panel.mjs#motivoSimples); nunca o texto interno da revisão.
 const CAT={agenda:'Agenda',cursos:'Cursos',vagas:'Vagas',servicos:'Serviços',noticias:'Notícias',mobilidade:'Mobilidade'};
 function rejections(p){
   const r=p.reprovadas;if(!r||!Array.isArray(r.itens))return '';
-  const rows=r.itens.map(x=>`<li><time datetime="${esc(x.em)}">${short(x.em)}</time><div><strong>${esc(x.titulo??x.fonte)}</strong><small>${esc(x.fonte)}${CAT[x.categoria]?` · ${CAT[x.categoria]}`:''}</small><p>${esc(x.motivo)}</p></div></li>`).join('');
-  return `<section class="block" id="reprovadas" aria-labelledby="rej-title"><div class="section-title"><h2 id="rej-title">Reprovadas pelo Lex</h2><span>Na dúvida, não publica · ${plural(r.total,'matéria barrada','matérias barradas')}${r.total>r.itens.length?` · ${r.itens.length} mais recentes`:''}</span></div>${rows?`<ol class="rejections">${rows}</ol>`:'<p class="empty">Nenhuma matéria reprovada até agora.</p>'}</section>`;
+  const rows=r.itens.map(x=>`<li><time datetime="${esc(x.em)}">${short(x.em)}</time><div><strong>${esc(x.titulo??x.fonte)}</strong><small>${x.post?'Post nas redes · ':''}${esc(x.fonte)}${CAT[x.categoria]?` · ${CAT[x.categoria]}`:''}</small><p>${esc(x.motivo)}</p></div></li>`).join('');
+  return `<section class="block" id="reprovadas" aria-labelledby="rej-title"><div class="section-title"><h2 id="rej-title">Reprovadas pelo Lex</h2><span>Na dúvida, não publica · ${plural(r.total,r.itens.some(x=>x.post)?'item barrado':'matéria barrada',r.itens.some(x=>x.post)?'itens barrados':'matérias barradas')}${r.total>r.itens.length?` · ${r.itens.length} mais recentes`:''}</span></div>${rows?`<ol class="rejections">${rows}</ol>`:'<p class="empty">Nenhuma matéria reprovada até agora.</p>'}</section>`;
 }
 function controls(p){
   const cs=Array.isArray(p.controles)?p.controles:[];if(!cs.length)return '';
