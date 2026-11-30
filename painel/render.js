@@ -14,7 +14,8 @@ const brl=n=>!Number.isFinite(n)?'—':n>0&&n<0.01?'menos de R$ 0,01':new Intl.N
 const usd=n=>!Number.isFinite(n)?'—':'US$ '+new Intl.NumberFormat('pt-BR',{minimumFractionDigits:2,maximumFractionDigits:4}).format(n);
 const plural=(n,um,varios)=>`${int(n)} ${n===1?um:varios}`;
 const SIGNAL={erro:'erro',lixo:'item inválido',silencio:'silêncio',nao_rodou:'não rodou'};
-const ESTADO={ligado:'Ligado',atrasado:'Atrasado',desligado:'Desligado',pausado:'Pausado'};
+const ESTADO={ligado:'Ligado',atrasado:'Atrasado',desligado:'Desligado',pausado:'Pausado',implantacao:'Em implantação'};
+const ativo=a=>a.estado!=='implantacao';
 const shortSource=s=>String(s??'').replace(/\s*\(.*\)\s*$/,'');
 
 // "ligado" no JSON vira "atrasado" se a última execução passou do intervalo esperado até agora (o JSON pode ter minutos)
@@ -22,7 +23,7 @@ export function stateNow(a,now){
   if(a.estado==='ligado'&&valid(a.ultima_execucao)&&now-Date.parse(a.ultima_execucao)>((a.limite_min??20)+5)*60000)return 'atrasado';
   return ESTADO[a.estado]?a.estado:'desligado';
 }
-const pill=(a,now)=>{const s=stateNow(a,now);return `<span class="st st-${s}"><i aria-hidden="true"></i>${ESTADO[s]}${a.motivo&&s!=='ligado'?` <small>· ${esc(a.motivo)}</small>`:''}</span>`;};
+const pill=(a,now,curto=false)=>{const s=stateNow(a,now);return `<span class="st st-${s}"><i aria-hidden="true"></i>${ESTADO[s]}${a.motivo&&s!=='ligado'&&!curto?` <small>· ${esc(a.motivo)}</small>`:''}</span>`;};
 const seal=a=>a.tipo==='ia'?'<span class="seal seal-ia" title="Usa inteligência artificial (com teto de gasto)">IA</span>':'<span class="seal" title="Automação sem IA: custo de IA zero">sem IA</span>';
 
 export function statusText(p,{live=false}={}){
@@ -36,7 +37,7 @@ export function statusText(p,{live=false}={}){
 }
 
 function metrics(p,team,now){
-  const crew=team.filter(a=>a.grupo!=='supervisao'),on=crew.filter(a=>stateNow(a,now)==='ligado').length;
+  const crew=team.filter(a=>a.grupo!=='supervisao'&&ativo(a)),on=crew.filter(a=>stateNow(a,now)==='ligado').length;
   const rows=[];
   if(crew.length)rows.push([`${on}<small> de ${crew.length}</small>`,'Agentes ligados agora']);
   rows.push([esc(p.robos.length),'Fontes monitoradas'],[esc(p.capturados_hoje??'—'),'Coletados hoje'],[esc(p.capturados_7dias??'—'),'Coletados em 7 dias'],
@@ -46,7 +47,7 @@ function metrics(p,team,now){
 
 function node(a,now,{compact=false}={}){
   if(a.grupo==='supervisao')return `<div class="node node-sup"><b>${esc(a.nome)}</b><span>${esc(a.papel)}</span><span class="node-note">Fora da redação</span></div>`;
-  if(compact)return `<div class="chip${a.teste?' chip-test':''}"><b>${esc(a.nome)}</b><span>${esc(shortSource(a.fonte)||a.papel)}${a.teste?' · em teste':''}</span>${pill(a,now)}</div>`;
+  if(compact)return `<div class="chip${a.teste?' chip-test':''}"><b>${esc(a.nome)}</b><span>${esc(shortSource(a.fonte)||a.papel)}${a.teste?' · em teste':''}</span>${pill(a,now,!ativo(a))}</div>`;
   return `<div class="node${a.grupo==='chefia'?' node-chief':''}"><b>${esc(a.nome)} ${seal(a)}</b><span>${esc(a.papel)}</span>${pill(a,now)}</div>`;
 }
 
@@ -58,8 +59,10 @@ function org(team,now){
   const crewNode=crew.length?`<li class="org-crew"><div class="node node-team"><b>Equipe de apuração</b><span>${plural(real.length,'agente, uma fonte cada','agentes, uma fonte cada')}${test.length?` + ${test.length} em teste`:''}</span></div><ul class="crew">${crew.map(a=>`<li>${node(a,now,{compact:true})}</li>`).join('')}</ul></li>`:'';
   const level2=`<ul class="org-l2">${crewNode}${staff.map(a=>`<li>${node(a,now)}</li>`).join('')}</ul>`;
   const chiefLi=`<li>${node(chief,now)}${level2}</li>`;
-  return `<section class="block" aria-labelledby="org-title"><div class="section-title"><h2 id="org-title">Quem é quem</h2><span>${plural(team.filter(a=>a.grupo!=='supervisao').length,'agente','agentes')} na redação · ${team.filter(a=>a.tipo==='ia'&&a.grupo!=='supervisao').length} com IA</span></div>
-<ul class="org">${sam?`<li>${node(sam,now)}<ul class="org-l1">${chiefLi}</ul></li>`:chiefLi}</ul>
+  const next=team.filter(a=>!ativo(a));
+  const nextRow=next.length?`<div class="org-next"><p class="org-next-title"><b>Chegando na redação</b><span>${plural(next.length,'agente em implantação','agentes em implantação')} · respondem ao ${esc(chief.nome)}</span></p><ul class="crew">${next.map(a=>`<li>${node(a,now,{compact:true})}</li>`).join('')}</ul></div>`:'';
+  return `<section class="block" aria-labelledby="org-title"><div class="section-title"><h2 id="org-title">Quem é quem</h2><span>${plural(team.filter(a=>a.grupo!=='supervisao'&&ativo(a)).length,'agente','agentes')} na redação · ${team.filter(a=>a.tipo==='ia'&&a.grupo!=='supervisao'&&ativo(a)).length} com IA${next.length?` · ${next.length} chegando`:''}</span></div>
+<ul class="org">${sam?`<li>${node(sam,now)}<ul class="org-l1">${chiefLi}</ul></li>`:chiefLi}</ul>${nextRow}
 <p class="legend"><span class="seal seal-ia">IA</span> usa inteligência artificial, com teto de gasto · <span class="seal">sem IA</span> automação, custo de IA zero · <span class="st st-ligado"><i></i>Ligado</span> agendado e rodou no intervalo esperado · <span class="st st-atrasado"><i></i>Atrasado</span> agendado, mas passou do intervalo · <span class="st st-pausado"><i></i>Pausado</span> / <span class="st st-desligado"><i></i>Desligado</span></p></section>`;
 }
 
@@ -69,8 +72,8 @@ function ecosystem(p,team){
   const names=ids=>ids.map(by).filter(Boolean).map(a=>esc(a.nome)).join(', ');
   const num=(n,label)=>count(n)?`<strong>${int(n)}</strong><small>${label}</small>`:'';
   const steps=[
-   ['Fonte','Sites oficiais',`Prefeitura, Governo do Estado, CEUs, Senai, CIEE e outras fontes públicas da Zona Sul.`,num(p.robos.length,'fontes monitoradas')],
-   ['Apuração',crew.length?`${crew.length} agentes`:'Equipe de apuração',`${crew.length?crew.map(a=>esc(a.nome)).join(', ')+'. ':''}Visitam a fonte de 40 em 40 minutos e só guardam item da Zona Sul, com data e validade.`,num(p.capturados_7dias,'itens novos em 7 dias')],
+   ['Fonte','Sites oficiais',`Prefeitura, Governo do Estado, CEUs, Senai, CIEE, Metrô, concessionárias de trilhos e outras fontes públicas da Zona Sul.`,num(p.robos.length,'fontes monitoradas')],
+   ['Apuração',crew.length?`${crew.length} agentes`:'Equipe de apuração',`${crew.length?crew.map(a=>esc(a.nome)).join(', ')+'. ':''}Visitam a fonte de 40 em 40 minutos (mobilidade, a cada 12) e só guardam item da Zona Sul, com data e validade.`,num(p.capturados_7dias,'itens novos em 7 dias')],
    ['Redação',names(['lois'])||'Redação','Escreve a matéria só com o que a fonte oficial diz.',num(f('lois',0),'textos escritos')],
    ['Revisão',names(['lex'])||'Revisão','Confere cada dado contra a fonte. Aprova, devolve uma vez ou reprova.',num(f('lex',0),'aprovadas')+(count(f('lex',2))?`<small> · ${int(f('lex',2))} reprovadas</small>`:'')],
    ['Imagem',names(['jimmy'])||'Imagem','Foto oficial ou foto do local com licença e crédito; ilustração só em último caso.',num(f('jimmy',0),'imagens aplicadas')],
@@ -85,6 +88,7 @@ function ecosystem(p,team){
 
 function card(a,now,robo){
   const feitos=(a.feitos??[]).map(x=>`<div><dt>${esc(x.rotulo)}</dt><dd>${int(x.n)}</dd></div>`).join('');
+  if(!ativo(a))return `<article class="agent agent-next"><header><h3>${esc(a.nome)}</h3>${seal(a)}</header><p class="role">${esc(a.papel)}</p>${pill(a,now)}${a.descricao?`<p class="desc">${esc(a.descricao)}</p>`:''}<p class="when">Ainda não roda: entra no ar com a etapa de ${a.grupo==='social'?'redes sociais':'entrada por e-mail'}.</p></article>`;
   const custo=a.tipo==='ia'?`<p class="cost-line"><b>${brl(a.custo?.brl)}</b> · ${usd(a.custo?.usd)} · ${plural(a.custo?.chamadas??0,'chamada de IA','chamadas de IA')}</p>`:'<p class="cost-line">Custo de IA: <b>zero</b> (automação sem IA)</p>';
   const when=a.grupo==='apuracao'?`Última coleta: ${short(a.ultima_execucao)}`:a.id==='clark'?`Última conversa: ${short(a.ultimo_trabalho)}`:`Último trabalho: ${short(a.ultimo_trabalho??a.ultima_execucao)}`;
   const watch=a.sinal?`<p class="signal">Sinal do vigia: ${esc(SIGNAL[a.sinal]??a.sinal)}</p>`:robo&&robo.estado==='quebrado'?'<p class="signal">Precisa de atenção</p>':'';
@@ -92,13 +96,26 @@ function card(a,now,robo){
 }
 
 function cards(p,team,now){
-  const staff=team.filter(a=>a.grupo==='chefia'||a.grupo==='redacao'),crew=team.filter(a=>a.grupo==='apuracao');
+  const staff=team.filter(a=>a.grupo==='chefia'||a.grupo==='redacao'),crew=team.filter(a=>a.grupo==='apuracao'),next=team.filter(a=>!ativo(a));
   const robo=id=>p.robos.find(r=>r.id===id);
   // fonte monitorada que ainda não ganhou agente no cadastro continua aparecendo (com o nome da fonte)
   const orphans=p.robos.filter(r=>!crew.some(a=>a.fonte_id===r.id)).map(r=>({id:r.id,nome:r.nome,papel:'Apuração',grupo:'apuracao',tipo:'automacao',estado:r.estado==='ok'?'ligado':r.estado==='aguardando'?'pausado':'atrasado',ultima_execucao:r.ultima_coleta,sinal:r.sinal,limite_min:24*60}));
   const all=[...crew,...orphans];
   return `${staff.length?`<section class="block" aria-labelledby="staff-title"><div class="section-title"><h2 id="staff-title">A redação, agente por agente</h2><span>Estado agora, o que já fez e quanto custou</span></div><div class="agents">${staff.map(a=>card(a,now)).join('')}</div></section>`:''}
+${next.length?`<section class="block" id="implantacao" aria-labelledby="next-title"><div class="section-title"><h2 id="next-title">Chegando na redação</h2><span>Papel definido · entram no ar na próxima etapa</span></div><div class="agents">${next.map(a=>card(a,now)).join('')}</div></section>`:''}
 <section class="block" id="apuracao" aria-labelledby="crew-title"><div class="section-title"><h2 id="crew-title">Equipe de apuração</h2><span>Um agente por fonte oficial · estado do vigia e última coleta</span></div>${all.length?`<div class="agents agents-crew">${all.map(a=>card(a,now,robo(a.fonte_id??a.id))).join('')}</div>`:'<p class="empty">Nenhuma fonte monitorada ainda.</p>'}</section>`;
+}
+
+// Mapa por função (30/11, sugestão aceita no recado do Sidney): quem fazia cada parte da operação e que agente faz agora.
+function roles(p,team,now){
+  const fs=Array.isArray(p.funcoes)?p.funcoes:[];if(!fs.length)return '';
+  const by=id=>team.find(a=>a.id===id),crew=team.filter(a=>a.grupo==='apuracao'&&!a.teste);
+  const who=a=>`<li><b>${esc(a.nome)}</b><span>${esc(a.papel)}</span>${pill(a,now,true)}</li>`;
+  return `<section class="block" id="funcoes" aria-labelledby="roles-title"><div class="section-title"><h2 id="roles-title">Mapa por função</h2><span>Quem fazia cada parte e quem faz agora</span></div><div class="roles">${fs.map(f=>{const list=f.agentes.map(by).filter(Boolean);return `<article class="role-card"><h3>${esc(f.nome)}</h3>${f.antes?`<p class="role-before"><small>Antes</small>${esc(f.antes)}</p>`:''}<p class="role-now"><small>Agora</small></p><ul>${list.map(who).join('')}${f.apuracao&&crew.length?`<li><b>Equipe de apuração</b><span>${plural(crew.length,'agente','agentes')}, uma fonte cada</span></li>`:''}</ul></article>`;}).join('')}</div></section>`;
+}
+function controls(p){
+  const cs=Array.isArray(p.controles)?p.controles:[];if(!cs.length)return '';
+  return `<section class="block" id="controles" aria-labelledby="ctl-title"><div class="section-title"><h2 id="ctl-title">Controle da entrada de pautas</h2><span>Espaço reservado · entra com a etapa do e-mail</span></div><div class="controls">${cs.map(c=>`<article class="control"><h3>${esc(c.nome)}</h3><span class="st st-${ESTADO[c.estado]?c.estado:'implantacao'}"><i aria-hidden="true"></i>${ESTADO[c.estado]??ESTADO.implantacao}</span>${c.descricao?`<p>${esc(c.descricao)}</p>`:''}</article>`).join('')}</div></section>`;
 }
 
 function pipeline(p){
@@ -130,12 +147,12 @@ function incidents(p){
 }
 
 function ranking(p){
-  const list=(Array.isArray(p.ranking)?p.ranking:[]).filter(x=>/^\/(agenda|cursos|vagas|servicos|noticias)\/[a-z0-9-]+\/$/.test(x.url));
+  const list=(Array.isArray(p.ranking)?p.ranking:[]).filter(x=>/^\/(agenda|cursos|vagas|servicos|noticias|mobilidade)\/[a-z0-9-]+\/$/.test(x.url));
   return `<section class="block" id="ranking" aria-labelledby="rank-title"><div class="section-title"><h2 id="rank-title">O que o bairro está lendo</h2><span>Matérias mais abertas</span></div>${list.length?`<ol class="rank">${list.map(x=>`<li><a href="https://news.mobspot.com.br${esc(x.url)}">${esc(x.titulo)} · ${int(x.cliques)} cliques</a></li>`).join('')}</ol>`:'<p class="empty">Ainda sem medição de leitura: a prévia não tem contador de visitas. Quando tiver, as matérias mais abertas aparecem aqui.</p>'}</section>`;
 }
 
 export function renderPanel(p,now=Date.parse(p.gerado_em)){
   const team=Array.isArray(p.agentes)?p.agentes:[];
-  return [metrics(p,team,now),org(team,now),ecosystem(p,team),cards(p,team,now),pipeline(p),costs(p,team),`<div class="two">${timeline(p)}<div>${incidents(p)}${ranking(p)}</div></div>`].join('\n');
+  return [metrics(p,team,now),org(team,now),roles(p,team,now),ecosystem(p,team),controls(p),cards(p,team,now),pipeline(p),costs(p,team),`<div class="two">${timeline(p)}<div>${incidents(p)}${ranking(p)}</div></div>`].join('\n');
 }
 export const validPanel=p=>p&&p.v===1&&Array.isArray(p.robos)&&Array.isArray(p.incidentes);
