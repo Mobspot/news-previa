@@ -29,7 +29,7 @@ const seal=a=>a.tipo==='ia'?'<span class="seal seal-ia" title="Usa inteligência
 export function statusText(p,{live=false}={}){
   const parts=[];
   if(p.demonstracao)parts.push('Demonstração: números sintéticos.');
-  else if(p.previa_publica)parts.push('Prévia pública (fora do Google), com dados reais da operação.');
+  else if(p.previa_publica)parts.push('Dados reais da operação, gerados pela própria linha de produção.');
   else if(p.local)parts.push('Prévia local: não comprova conteúdo no ar.');
   parts.push(`${live?'Atualizado em':'Retrato de'} ${dt(p.gerado_em)}.`);
   if(p.monitor_atrasado&&!p.demonstracao)parts.push('Vigia sem batimento recente; verifique a operação.');
@@ -113,9 +113,17 @@ function roles(p,team,now){
   const who=a=>`<li><b>${esc(a.nome)}</b><span>${esc(a.papel)}</span>${pill(a,now,true)}</li>`;
   return `<section class="block" id="funcoes" aria-labelledby="roles-title"><div class="section-title"><h2 id="roles-title">Mapa por função</h2><span>Quem fazia cada parte e quem faz agora</span></div><div class="roles">${fs.map(f=>{const list=f.agentes.map(by).filter(Boolean);return `<article class="role-card"><h3>${esc(f.nome)}</h3>${f.antes?`<p class="role-before"><small>Antes</small>${esc(f.antes)}</p>`:''}<p class="role-now"><small>Agora</small></p><ul>${list.map(who).join('')}${f.apuracao&&crew.length?`<li><b>Equipe de apuração</b><span>${plural(crew.length,'agente','agentes')}, uma fonte cada</span></li>`:''}</ul></article>`;}).join('')}</div></section>`;
 }
+// Reprovadas pelo Lex (30/11, recado do Sidney 15h24): prova de que existe conferência. Só data, fonte, título curto e
+// o motivo em frase simples (lib/panel.mjs#motivoSimples); nunca o texto interno da revisão.
+const CAT={agenda:'Agenda',cursos:'Cursos',vagas:'Vagas',servicos:'Serviços',noticias:'Notícias',mobilidade:'Mobilidade'};
+function rejections(p){
+  const r=p.reprovadas;if(!r||!Array.isArray(r.itens))return '';
+  const rows=r.itens.map(x=>`<li><time datetime="${esc(x.em)}">${short(x.em)}</time><div><strong>${esc(x.titulo??x.fonte)}</strong><small>${esc(x.fonte)}${CAT[x.categoria]?` · ${CAT[x.categoria]}`:''}</small><p>${esc(x.motivo)}</p></div></li>`).join('');
+  return `<section class="block" id="reprovadas" aria-labelledby="rej-title"><div class="section-title"><h2 id="rej-title">Reprovadas pelo Lex</h2><span>Na dúvida, não publica · ${plural(r.total,'matéria barrada','matérias barradas')}${r.total>r.itens.length?` · ${r.itens.length} mais recentes`:''}</span></div>${rows?`<ol class="rejections">${rows}</ol>`:'<p class="empty">Nenhuma matéria reprovada até agora.</p>'}</section>`;
+}
 function controls(p){
   const cs=Array.isArray(p.controles)?p.controles:[];if(!cs.length)return '';
-  return `<section class="block" id="controles" aria-labelledby="ctl-title"><div class="section-title"><h2 id="ctl-title">Controle da entrada de pautas</h2><span>Espaço reservado · entra com a etapa do e-mail</span></div><div class="controls">${cs.map(c=>`<article class="control"><h3>${esc(c.nome)}</h3><span class="st st-${ESTADO[c.estado]?c.estado:'implantacao'}"><i aria-hidden="true"></i>${ESTADO[c.estado]??ESTADO.implantacao}</span>${c.descricao?`<p>${esc(c.descricao)}</p>`:''}</article>`).join('')}</div></section>`;
+  return `<section class="block" id="controles" aria-labelledby="ctl-title"><div class="section-title"><h2 id="ctl-title">Controle da entrada de pautas</h2><span>Espaço reservado · a chave fica no Telegram do Clark ou em área com login, nunca nesta página</span></div><div class="controls">${cs.map(c=>`<article class="control"><h3>${esc(c.nome)}</h3><span class="st st-${ESTADO[c.estado]?c.estado:'implantacao'}"><i aria-hidden="true"></i>${ESTADO[c.estado]??ESTADO.implantacao}</span>${c.descricao?`<p>${esc(c.descricao)}</p>`:''}</article>`).join('')}</div></section>`;
 }
 
 function pipeline(p){
@@ -148,11 +156,11 @@ function incidents(p){
 
 function ranking(p){
   const list=(Array.isArray(p.ranking)?p.ranking:[]).filter(x=>/^\/(agenda|cursos|vagas|servicos|noticias|mobilidade)\/[a-z0-9-]+\/$/.test(x.url));
-  return `<section class="block" id="ranking" aria-labelledby="rank-title"><div class="section-title"><h2 id="rank-title">O que o bairro está lendo</h2><span>Matérias mais abertas</span></div>${list.length?`<ol class="rank">${list.map(x=>`<li><a href="https://news.mobspot.com.br${esc(x.url)}">${esc(x.titulo)} · ${int(x.cliques)} cliques</a></li>`).join('')}</ol>`:'<p class="empty">Ainda sem medição de leitura: a prévia não tem contador de visitas. Quando tiver, as matérias mais abertas aparecem aqui.</p>'}</section>`;
+  return `<section class="block" id="ranking" aria-labelledby="rank-title"><div class="section-title"><h2 id="rank-title">O que o bairro está lendo</h2><span>Matérias mais abertas</span></div>${list.length?`<ol class="rank">${list.map(x=>`<li><a href="https://news.mobspot.com.br${esc(x.url)}">${esc(x.titulo)} · ${int(x.cliques)} cliques</a></li>`).join('')}</ol>`:'<p class="empty">Ainda sem medição de leitura: o portal não tem contador de visitas. Quando tiver, as matérias mais abertas aparecem aqui.</p>'}</section>`;
 }
 
 export function renderPanel(p,now=Date.parse(p.gerado_em)){
   const team=Array.isArray(p.agentes)?p.agentes:[];
-  return [metrics(p,team,now),org(team,now),roles(p,team,now),ecosystem(p,team),controls(p),cards(p,team,now),pipeline(p),costs(p,team),`<div class="two">${timeline(p)}<div>${incidents(p)}${ranking(p)}</div></div>`].join('\n');
+  return [metrics(p,team,now),org(team,now),roles(p,team,now),ecosystem(p,team),controls(p),cards(p,team,now),pipeline(p),costs(p,team),`<div class="two">${timeline(p)}<div>${incidents(p)}${ranking(p)}</div></div>`,rejections(p)].join('\n');
 }
 export const validPanel=p=>p&&p.v===1&&Array.isArray(p.robos)&&Array.isArray(p.incidentes);
