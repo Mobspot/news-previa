@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "gerado_em": "2026-12-01T22:05:41Z",
+  "gerado_em": "2026-12-01T22:40:26Z",
   "intervalo_s": 5,
   "agentes": [
     {
@@ -15,14 +15,14 @@
       "nome": "Lois",
       "estado": "ligado",
       "acao": "Lois escreveu um texto",
-      "em": "2026-12-01T18:27:01Z"
+      "em": "2026-12-01T22:36:43Z"
     },
     {
       "id": "lex",
       "nome": "Lex",
       "estado": "ligado",
       "acao": "Lex aprovou uma matéria",
-      "em": "2026-12-01T18:27:11Z"
+      "em": "2026-12-01T22:36:49Z"
     },
     {
       "id": "jimmy",
@@ -35,8 +35,8 @@
       "id": "perry",
       "nome": "Perry",
       "estado": "ligado",
-      "acao": "Perry postou no Instagram e no Facebook",
-      "em": "2026-12-01T21:32:49Z"
+      "acao": "Perry montou o site (sem mudança)",
+      "em": "2026-12-01T22:04:31Z"
     },
     {
       "id": "krypto",
@@ -50,21 +50,21 @@
       "nome": "Lana",
       "estado": "ligado",
       "acao": "Lana conferiu CEUs da Prefeitura (SME): nada novo",
-      "em": "2026-12-01T21:22:05Z"
+      "em": "2026-12-01T22:11:14Z"
     },
     {
       "id": "kara",
       "nome": "Kara",
       "estado": "ligado",
       "acao": "Kara conferiu Fábricas de Cultura (unidades da Zona Sul): nada novo",
-      "em": "2026-12-01T21:40:27Z"
+      "em": "2026-12-01T22:27:00Z"
     },
     {
       "id": "lucy",
       "nome": "Lucy",
       "estado": "ligado",
       "acao": "Lucy conferiu Bibliotecas municipais (Biblioteca Viva): nada novo",
-      "em": "2026-12-01T21:36:30Z"
+      "em": "2026-12-01T22:24:46Z"
     },
     {
       "id": "jonathan",
@@ -91,43 +91,43 @@
       "id": "ron",
       "nome": "Ron",
       "estado": "ligado",
-      "acao": "Ron conferiu CIEE (estágio e aprendiz na Zona Sul): nada novo",
-      "em": "2026-12-01T21:52:30Z"
+      "acao": "Ron conferiu CIEE (estágio e aprendiz na Zona Sul): 2 novos",
+      "em": "2026-12-01T22:36:35Z"
     },
     {
       "id": "pete",
       "nome": "Pete",
       "estado": "ligado",
       "acao": "Pete conferiu Subprefeituras da Zona Sul (Prefeitura de SP): nada novo",
-      "em": "2026-12-01T21:37:10Z"
+      "em": "2026-12-01T22:27:05Z"
     },
     {
       "id": "cat",
       "nome": "Cat",
       "estado": "ligado",
       "acao": "Cat conferiu Prefeitura de São Paulo (notícias de todas as secretarias): nada novo",
-      "em": "2026-12-01T21:30:48Z"
+      "em": "2026-12-01T22:25:07Z"
     },
     {
       "id": "chloe",
       "nome": "Chloe",
       "estado": "ligado",
       "acao": "Chloe conferiu Agência SP (Governo do Estado): nada novo",
-      "em": "2026-12-01T21:22:02Z"
+      "em": "2026-12-01T22:15:36Z"
     },
     {
       "id": "irons",
       "nome": "Irons",
       "estado": "ligado",
       "acao": "Irons conferiu Metrô de São Paulo (Direto do Metrô e avisos): nada novo",
-      "em": "2026-12-01T22:04:30Z"
+      "em": "2026-12-01T22:30:50Z"
     },
     {
       "id": "natasha",
       "nome": "Natasha",
       "estado": "ligado",
       "acao": "Natasha conferiu Motiva Trilhos (ViaQuatro e ViaMobilidade): nada novo",
-      "em": "2026-12-01T21:56:30Z"
+      "em": "2026-12-01T22:35:30Z"
     },
     {
       "id": "nia",
@@ -138,6 +138,21 @@
     }
   ],
   "eventos": [
+    {
+      "em": "2026-12-01T22:36:49Z",
+      "agente": "lex",
+      "texto": "Lex aprovou uma matéria"
+    },
+    {
+      "em": "2026-12-01T22:36:43Z",
+      "agente": "lois",
+      "texto": "Lois escreveu um texto"
+    },
+    {
+      "em": "2026-12-01T22:36:35Z",
+      "agente": "ron",
+      "texto": "Ron conferiu CIEE (estágio e aprendiz na Zona Sul): 2 novos"
+    },
     {
       "em": "2026-12-01T21:32:49Z",
       "agente": "perry",
@@ -172,36 +187,21 @@
       "em": "2026-12-01T18:27:49Z",
       "agente": "jimmy",
       "texto": "Jimmy recusou uma foto oficial (fora do padrão)"
-    },
-    {
-      "em": "2026-12-01T18:27:11Z",
-      "agente": "lex",
-      "texto": "Lex aprovou uma matéria"
-    },
-    {
-      "em": "2026-12-01T18:27:01Z",
-      "agente": "lois",
-      "texto": "Lois escreveu um texto"
-    },
-    {
-      "em": "2026-12-01T18:26:49Z",
-      "agente": "lex",
-      "texto": "Lex reprovou uma matéria"
     }
   ],
   "hoje": {
-    "coletas": 403,
-    "itens_novos": 55,
-    "textos": 72,
-    "aprovadas": 45,
+    "coletas": 415,
+    "itens_novos": 57,
+    "textos": 73,
+    "aprovadas": 46,
     "devolvidas": 17,
     "reprovadas": 10,
     "publicadas": 45,
     "expiradas": 0,
     "quebras": 1,
     "posts_redes": 2,
-    "custo_ia_usd": 0.1688,
-    "custo_ia_brl": 0.91,
+    "custo_ia_usd": 0.1697,
+    "custo_ia_brl": 0.92,
     "no_ar": 96
   },
   "ia": {
@@ -270,7 +270,7 @@
       "anuncios": {},
       "siga_instagram": 0
     },
-    "atualizado_em": "2026-12-01T22:04:56Z",
+    "atualizado_em": "2026-12-01T22:39:56Z",
     "estado": "ok",
     "ativos_agora": 0
   },
@@ -278,7 +278,7 @@
     "estado": "ok",
     "usuario": "planetazonasul",
     "seguidores": 7,
-    "seguindo": 3,
+    "seguindo": 4,
     "posts": 3,
     "curtidas": 5,
     "comentarios": 0,
@@ -306,6 +306,6 @@
       "estado": "aguardando_permissao",
       "codigo": 10
     },
-    "atualizado_em": "2026-12-01T21:51:56Z"
+    "atualizado_em": "2026-12-01T22:36:56Z"
   }
 }
