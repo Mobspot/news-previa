@@ -156,7 +156,7 @@ function incidents(p){
 
 function ranking(p){
   const list=(Array.isArray(p.ranking)?p.ranking:[]).filter(x=>/^\/(agenda|cursos|vagas|servicos|noticias|mobilidade)\/[a-z0-9-]+\/$/.test(x.url));
-  return `<section class="block" id="ranking" aria-labelledby="rank-title"><div class="section-title"><h2 id="rank-title">O que o bairro está lendo</h2><span>Matérias mais abertas</span></div>${list.length?`<ol class="rank">${list.map(x=>`<li><a href="https://news.mobspot.com.br${esc(x.url)}">${esc(x.titulo)} · ${int(x.cliques)} cliques</a></li>`).join('')}</ol>`:'<p class="empty">Ainda sem medição de leitura: o portal não tem contador de visitas. Quando tiver, as matérias mais abertas aparecem aqui.</p>'}</section>`;
+  return `<section class="block" id="ranking" aria-labelledby="rank-title"><div class="section-title"><h2 id="rank-title">O que o bairro está lendo</h2><span>Matérias mais abertas</span></div>${list.length?`<ol class="rank">${list.map(x=>`<li><a href="https://news.mobspot.com.br${esc(x.url)}">${esc(x.titulo)} · ${int(x.cliques)} cliques</a></li>`).join('')}</ol>`:'<p class="empty">As páginas mais lidas estão no bloco Audiência, no topo deste painel (contador próprio, sem cookie).</p>'}</section>`;
 }
 
 // Regra do Sidney (30/11 23h22): todo link para fora do portal abre em outra aba, com rel noopener (sponsored/nofollow ficam).
