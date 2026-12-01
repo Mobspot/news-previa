@@ -159,8 +159,22 @@ function ranking(p){
   return `<section class="block" id="ranking" aria-labelledby="rank-title"><div class="section-title"><h2 id="rank-title">O que o bairro está lendo</h2><span>Matérias mais abertas</span></div>${list.length?`<ol class="rank">${list.map(x=>`<li><a href="https://news.mobspot.com.br${esc(x.url)}">${esc(x.titulo)} · ${int(x.cliques)} cliques</a></li>`).join('')}</ol>`:'<p class="empty">Ainda sem medição de leitura: o portal não tem contador de visitas. Quando tiver, as matérias mais abertas aparecem aqui.</p>'}</section>`;
 }
 
+// Regra do Sidney (30/11 23h22): todo link para fora do portal abre em outra aba, com rel noopener (sponsored/nofollow ficam).
+// Usado no build (todas as páginas .html) e aqui no painel, que também redesenha no navegador.
+export function externos(html,host='news.mobspot.com.br'){
+  return String(html).replace(/<a\b([^>]*)>/gi,(tag,attrs)=>{
+    const h=/\shref="(https?:\/\/[^"]*)"/i.exec(attrs);if(!h)return tag;
+    let u;try{u=new URL(h[1].replace(/&amp;/g,'&'));}catch{return tag;}
+    if(u.hostname===host)return tag;
+    let a=/\starget=/i.test(attrs)?attrs.replace(/\starget=("[^"]*"|'[^']*'|[^\s>]+)/i,' target="_blank"'):attrs+' target="_blank"';
+    const r=/\srel="([^"]*)"/i.exec(a);
+    if(r){const rel=r[1].split(/\s+/).filter(Boolean);if(!rel.includes('noopener'))rel.push('noopener');a=a.replace(r[0],` rel="${rel.join(' ')}"`);}else a+=' rel="noopener"';
+    return `<a${a}>`;
+  });
+}
+
 export function renderPanel(p,now=Date.parse(p.gerado_em)){
   const team=Array.isArray(p.agentes)?p.agentes:[];
-  return [metrics(p,team,now),org(team,now),roles(p,team,now),ecosystem(p,team),controls(p),cards(p,team,now),pipeline(p),costs(p,team),`<div class="two">${timeline(p)}<div>${incidents(p)}${ranking(p)}</div></div>`,rejections(p)].join('\n');
+  return externos([metrics(p,team,now),org(team,now),roles(p,team,now),ecosystem(p,team),controls(p),cards(p,team,now),pipeline(p),costs(p,team),`<div class="two">${timeline(p)}<div>${incidents(p)}${ranking(p)}</div></div>`,rejections(p)].join('\n'));
 }
 export const validPanel=p=>p&&p.v===1&&Array.isArray(p.robos)&&Array.isArray(p.incidentes);
