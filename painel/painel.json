@@ -1,9 +1,9 @@
 {
   "v": 1,
-  "gerado_em": "2026-12-01T18:45:46.123Z",
+  "gerado_em": "2026-12-01T18:55:31.984Z",
   "demonstracao": false,
   "local": true,
-  "monitor_atualizado_em": "2026-12-01T18:37:30Z",
+  "monitor_atualizado_em": "2026-12-01T18:47:31Z",
   "monitor_atrasado": false,
   "ultima_coleta": "2026-12-01T18:37:30.000Z",
   "robos": [
@@ -316,9 +316,9 @@
   ],
   "custo": {
     "periodo": "2026-12",
-    "total_brl": 0.8864,
+    "total_brl": 0.9004,
     "itens_publicados": 46,
-    "por_item_brl": 0.019269565217391305
+    "por_item_brl": 0.01957391304347826
   },
   "agentes": [
     {
@@ -339,7 +339,7 @@
       "chefe": "sam",
       "descricao": "Recebe a pauta pelo Telegram, prioriza categorias e bairros, pede ou tira matéria do ar.",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-01T18:44:30.000Z",
+      "ultima_execucao": "2026-12-01T18:55:30.000Z",
       "ultimo_trabalho": "2026-12-01T17:47:07.000Z",
       "limite_min": 10,
       "feitos": [
@@ -363,7 +363,7 @@
       "chefe": "clark",
       "descricao": "Escreve cada matéria a partir do item oficial apurado, sem inventar dado.",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-01T18:40:32.000Z",
+      "ultima_execucao": "2026-12-01T18:52:32.000Z",
       "ultimo_trabalho": "2026-12-01T18:27:01.000Z",
       "limite_min": 20,
       "feitos": [
@@ -391,7 +391,7 @@
       "chefe": "clark",
       "descricao": "Confere a matéria contra a fonte: primeiro por código, depois com IA. Aprova, devolve ou reprova.",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-01T18:40:32.000Z",
+      "ultima_execucao": "2026-12-01T18:52:32.000Z",
       "ultimo_trabalho": "2026-12-01T18:27:11.000Z",
       "limite_min": 20,
       "feitos": [
@@ -423,8 +423,8 @@
       "chefe": "clark",
       "descricao": "Procura a foto oficial ou a foto do local com licença; ilustração só em último caso.",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-01T18:40:32.000Z",
-      "ultimo_trabalho": "2026-12-01T18:29:18.000Z",
+      "ultima_execucao": "2026-12-01T18:52:32.000Z",
+      "ultimo_trabalho": "2026-12-01T18:52:26.000Z",
       "limite_min": 20,
       "feitos": [
         {
@@ -433,13 +433,13 @@
         },
         {
           "rotulo": "recusadas na conferência",
-          "n": 85
+          "n": 86
         }
       ],
       "custo": {
-        "usd": 1.452587,
-        "brl": 7.844,
-        "chamadas": 194
+        "usd": 1.45518,
+        "brl": 7.858,
+        "chamadas": 195
       }
     },
     {
@@ -451,13 +451,13 @@
       "chefe": "clark",
       "descricao": "Roda a linha de produção item a item, monta o site e publica.",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-01T18:40:32.000Z",
-      "ultimo_trabalho": "2026-12-01T18:35:02.000Z",
+      "ultima_execucao": "2026-12-01T18:52:32.000Z",
+      "ultimo_trabalho": "2026-12-01T18:45:46.000Z",
       "limite_min": 20,
       "feitos": [
         {
           "rotulo": "voltas da linha",
-          "n": 1297
+          "n": 1303
         },
         {
           "rotulo": "edições com mudança",
@@ -487,8 +487,8 @@
       "chefe": "clark",
       "descricao": "Confere fontes, linha de produção e o próprio sistema a cada poucos minutos; abre o conserto quando algo quebra.",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-01T18:37:30.000Z",
-      "ultimo_trabalho": "2026-12-01T18:37:30.000Z",
+      "ultima_execucao": "2026-12-01T18:47:31.000Z",
+      "ultimo_trabalho": "2026-12-01T18:47:31.000Z",
       "limite_min": 25,
       "feitos": [
         {
@@ -623,13 +623,13 @@
       "fonte_id": "senai-sp",
       "categoria": "cursos",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-01T18:05:32.000Z",
-      "ultimo_trabalho": "2026-12-01T18:05:32.000Z",
+      "ultima_execucao": "2026-12-01T18:48:47.000Z",
+      "ultimo_trabalho": "2026-12-01T18:48:47.000Z",
       "limite_min": 85,
       "feitos": [
         {
           "rotulo": "coletas",
-          "n": 67
+          "n": 68
         },
         {
           "rotulo": "itens novos",
@@ -657,13 +657,13 @@
       "fonte_id": "fundo-social-sp",
       "categoria": "cursos",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-01T18:02:21.000Z",
-      "ultimo_trabalho": "2026-12-01T18:02:21.000Z",
+      "ultima_execucao": "2026-12-01T18:47:47.000Z",
+      "ultimo_trabalho": "2026-12-01T18:47:47.000Z",
       "limite_min": 85,
       "feitos": [
         {
           "rotulo": "coletas",
-          "n": 69
+          "n": 70
         },
         {
           "rotulo": "itens novos",
@@ -862,13 +862,13 @@
       "fonte_id": "metro-sp",
       "categoria": "mobilidade",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-01T18:34:39.000Z",
-      "ultimo_trabalho": "2026-12-01T18:34:39.000Z",
+      "ultima_execucao": "2026-12-01T18:47:34.000Z",
+      "ultimo_trabalho": "2026-12-01T18:47:34.000Z",
       "limite_min": 42,
       "feitos": [
         {
           "rotulo": "coletas",
-          "n": 110
+          "n": 111
         },
         {
           "rotulo": "itens novos",
@@ -897,13 +897,13 @@
       "fonte_id": "motiva-trilhos",
       "categoria": "mobilidade",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-01T18:37:30.000Z",
-      "ultimo_trabalho": "2026-12-01T18:37:30.000Z",
+      "ultima_execucao": "2026-12-01T18:51:34.000Z",
+      "ultimo_trabalho": "2026-12-01T18:51:34.000Z",
       "limite_min": 42,
       "feitos": [
         {
           "rotulo": "coletas",
-          "n": 110
+          "n": 111
         },
         {
           "rotulo": "itens novos",
@@ -928,7 +928,7 @@
       "tipo": "ia",
       "chefe": "clark",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-01T18:45:38.000Z",
+      "ultima_execucao": "2026-12-01T18:53:32.000Z",
       "ultimo_trabalho": "2026-12-01T14:32:12.000Z",
       "limite_min": 25,
       "feitos": [
@@ -963,17 +963,17 @@
   ],
   "ia": {
     "ligada": true,
-    "hoje_usd": 0.164141,
+    "hoje_usd": 0.166734,
     "teto_dia_usd": 5,
-    "mes_usd": 0.164141,
+    "mes_usd": 0.166734,
     "teto_mes_usd": 60
   },
   "custo_total": {
-    "usd": 1.678738,
-    "brl": 9.0652,
-    "chamadas": 633
+    "usd": 1.681331,
+    "brl": 9.0792,
+    "chamadas": 634
   },
-  "agentes_gerado_em": "2026-12-01T18:45:45.000Z",
+  "agentes_gerado_em": "2026-12-01T18:55:31.000Z",
   "cambio_brl_por_usd": 5.4,
   "funcoes": [
     {
@@ -1051,7 +1051,7 @@
     }
   ],
   "mobilidade": {
-    "atualizado_em": "2026-12-01T18:34:30.000Z",
+    "atualizado_em": "2026-12-01T18:47:30.000Z",
     "linhas": [
       {
         "numero": "1",
@@ -1061,7 +1061,7 @@
         "cor": "#0455A1",
         "nivel": "normal",
         "operador": "Metrô de São Paulo",
-        "lida_em": "2026-12-01T18:34:30.000Z"
+        "lida_em": "2026-12-01T18:47:30.000Z"
       },
       {
         "numero": "2",
@@ -1071,7 +1071,7 @@
         "cor": "#007E5E",
         "nivel": "normal",
         "operador": "Metrô de São Paulo",
-        "lida_em": "2026-12-01T18:34:30.000Z"
+        "lida_em": "2026-12-01T18:47:30.000Z"
       },
       {
         "numero": "4",
@@ -1081,7 +1081,7 @@
         "cor": "#FCC540",
         "nivel": "normal",
         "operador": "ViaQuatro (Motiva)",
-        "lida_em": "2026-12-01T18:37:30.000Z"
+        "lida_em": "2026-12-01T18:51:30.000Z"
       },
       {
         "numero": "5",
@@ -1091,7 +1091,7 @@
         "cor": "#9B3894",
         "nivel": "normal",
         "operador": "ViaMobilidade (Motiva)",
-        "lida_em": "2026-12-01T18:37:30.000Z"
+        "lida_em": "2026-12-01T18:51:30.000Z"
       },
       {
         "numero": "9",
@@ -1101,7 +1101,7 @@
         "cor": "#01A9A7",
         "nivel": "normal",
         "operador": "ViaMobilidade (Motiva)",
-        "lida_em": "2026-12-01T18:37:30.000Z"
+        "lida_em": "2026-12-01T18:51:30.000Z"
       },
       {
         "numero": "17",
@@ -1111,7 +1111,7 @@
         "cor": "#D58405",
         "nivel": "especial",
         "operador": "Metrô de São Paulo",
-        "lida_em": "2026-12-01T18:34:30.000Z"
+        "lida_em": "2026-12-01T18:47:30.000Z"
       }
     ],
     "alertas": 0
