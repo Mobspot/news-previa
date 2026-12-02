@@ -1,11 +1,11 @@
 {
   "v": 1,
-  "gerado_em": "2026-12-02T03:10:06.231Z",
+  "gerado_em": "2026-12-02T03:20:39.168Z",
   "demonstracao": false,
   "local": true,
-  "monitor_atualizado_em": "2026-12-02T03:02:30Z",
+  "monitor_atualizado_em": "2026-12-02T03:12:30Z",
   "monitor_atrasado": false,
-  "ultima_coleta": "2026-12-02T02:57:36.000Z",
+  "ultima_coleta": "2026-12-02T03:12:30.000Z",
   "robos": [
     {
       "id": "ceu-sme",
@@ -19,7 +19,7 @@
       "nome": "Bibliotecas municipais (Biblioteca Viva)",
       "estado": "ok",
       "sinal": null,
-      "ultima_coleta": "2026-12-02T02:22:30.000Z"
+      "ultima_coleta": "2026-12-02T03:12:30.000Z"
     },
     {
       "id": "senai-sp",
@@ -75,29 +75,29 @@
       "nome": "Prefeitura de São Paulo (notícias de todas as secretarias)",
       "estado": "ok",
       "sinal": null,
-      "ultima_coleta": "2026-12-02T02:25:12.000Z"
+      "ultima_coleta": "2026-12-02T03:10:06.000Z"
     },
     {
       "id": "metro-sp",
       "nome": "Metrô de São Paulo (Direto do Metrô e avisos)",
       "estado": "ok",
       "sinal": null,
-      "ultima_coleta": "2026-12-02T02:57:06.000Z"
+      "ultima_coleta": "2026-12-02T03:10:33.000Z"
     },
     {
       "id": "motiva-trilhos",
       "nome": "Motiva Trilhos (ViaQuatro e ViaMobilidade)",
       "estado": "ok",
       "sinal": null,
-      "ultima_coleta": "2026-12-02T02:50:27.000Z"
+      "ultima_coleta": "2026-12-02T03:04:30.000Z"
     }
   ],
   "capturados_hoje": 1,
   "capturados_7dias": 144,
   "itens_no_ar": null,
-  "itens_na_previa": 96,
+  "itens_na_previa": 97,
   "programados": 0,
-  "expirando": 34,
+  "expirando": 35,
   "incidentes": [
     {
       "id": "ciclo-20261201T224530Z",
@@ -178,12 +178,33 @@
     },
     {
       "etapa": "No ar",
-      "quantidade": 96,
+      "quantidade": 97,
       "unidade": "itens no ar"
     }
   ],
   "previa_publica": true,
   "acoes": [
+    {
+      "em": "2026-12-02T03:12:41.845Z",
+      "acao": "aprovou",
+      "fonte": "Revisão",
+      "agente": "Lex",
+      "quantidade": 1
+    },
+    {
+      "em": "2026-12-02T03:12:37.772Z",
+      "acao": "redigiu",
+      "fonte": "Redação",
+      "agente": "Lois",
+      "quantidade": 1
+    },
+    {
+      "em": "2026-12-02T03:10:06.231Z",
+      "acao": "expirou",
+      "fonte": "Publicador do portal",
+      "quantidade": 3,
+      "agente": "Perry"
+    },
     {
       "em": "2026-12-02T03:10:06.000Z",
       "acao": "coletou",
@@ -300,34 +321,13 @@
       "fonte": "Revisão",
       "agente": "Lex",
       "quantidade": 1
-    },
-    {
-      "em": "2026-12-01T18:27:01.155Z",
-      "acao": "redigiu",
-      "fonte": "Redação",
-      "agente": "Lois",
-      "quantidade": 1
-    },
-    {
-      "em": "2026-12-01T18:26:49.046Z",
-      "acao": "reprovou",
-      "fonte": "Revisão",
-      "agente": "Lex",
-      "quantidade": 1
-    },
-    {
-      "em": "2026-12-01T18:26:39.489Z",
-      "acao": "redigiu",
-      "fonte": "Redação",
-      "agente": "Lois",
-      "quantidade": 1
     }
   ],
   "custo": {
     "periodo": "2026-12",
-    "total_brl": 0.9948,
-    "itens_publicados": 49,
-    "por_item_brl": 0.02030204081632653
+    "total_brl": 1,
+    "itens_publicados": 50,
+    "por_item_brl": 0.02
   },
   "agentes": [
     {
@@ -348,7 +348,7 @@
       "chefe": "sam",
       "descricao": "Recebe a pauta pelo Telegram, prioriza categorias e bairros, pede ou tira matéria do ar.",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-02T03:09:30.000Z",
+      "ultima_execucao": "2026-12-02T03:20:37.000Z",
       "ultimo_trabalho": "2026-12-01T17:47:07.000Z",
       "limite_min": 10,
       "feitos": [
@@ -372,13 +372,13 @@
       "chefe": "clark",
       "descricao": "Escreve cada matéria a partir do item oficial apurado, sem inventar dado.",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-02T03:05:32.000Z",
-      "ultimo_trabalho": "2026-12-01T22:45:39.000Z",
+      "ultima_execucao": "2026-12-02T03:17:17.000Z",
+      "ultimo_trabalho": "2026-12-02T03:12:37.000Z",
       "limite_min": 20,
       "feitos": [
         {
           "rotulo": "textos escritos",
-          "n": 245
+          "n": 246
         },
         {
           "rotulo": "descartados por regra",
@@ -386,9 +386,9 @@
         }
       ],
       "custo": {
-        "usd": 0.153967,
-        "brl": 0.8314,
-        "chamadas": 248
+        "usd": 0.154577,
+        "brl": 0.8347,
+        "chamadas": 249
       }
     },
     {
@@ -400,13 +400,13 @@
       "chefe": "clark",
       "descricao": "Confere a matéria contra a fonte: primeiro por código, depois com IA. Aprova, devolve ou reprova.",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-02T03:05:32.000Z",
-      "ultimo_trabalho": "2026-12-01T22:45:44.000Z",
+      "ultima_execucao": "2026-12-02T03:17:17.000Z",
+      "ultimo_trabalho": "2026-12-02T03:12:41.000Z",
       "limite_min": 20,
       "feitos": [
         {
           "rotulo": "aprovadas",
-          "n": 108
+          "n": 109
         },
         {
           "rotulo": "devolvidas para reescrita",
@@ -418,9 +418,9 @@
         }
       ],
       "custo": {
-        "usd": 0.071985,
-        "brl": 0.3887,
-        "chamadas": 184
+        "usd": 0.07235,
+        "brl": 0.3907,
+        "chamadas": 185
       }
     },
     {
@@ -432,7 +432,7 @@
       "chefe": "clark",
       "descricao": "Procura a foto oficial ou a foto do local com licença; ilustração só em último caso.",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-02T03:05:32.000Z",
+      "ultima_execucao": "2026-12-02T03:17:17.000Z",
       "ultimo_trabalho": "2026-12-02T02:25:50.000Z",
       "limite_min": 20,
       "feitos": [
@@ -460,17 +460,17 @@
       "chefe": "clark",
       "descricao": "Roda a linha de produção item a item, monta o site e publica.",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-02T03:05:32.000Z",
-      "ultimo_trabalho": "2026-12-02T02:57:38.000Z",
+      "ultima_execucao": "2026-12-02T03:17:17.000Z",
+      "ultimo_trabalho": "2026-12-02T03:10:06.000Z",
       "limite_min": 20,
       "feitos": [
         {
           "rotulo": "voltas da linha",
-          "n": 1547
+          "n": 1552
         },
         {
           "rotulo": "edições com mudança",
-          "n": 39
+          "n": 40
         },
         {
           "rotulo": "entraram no ar",
@@ -478,7 +478,7 @@
         },
         {
           "rotulo": "no ar agora",
-          "n": 99
+          "n": 96
         }
       ],
       "custo": {
@@ -496,8 +496,8 @@
       "chefe": "clark",
       "descricao": "Confere fontes, linha de produção e o próprio sistema a cada poucos minutos; abre o conserto quando algo quebra.",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-02T03:02:30.000Z",
-      "ultimo_trabalho": "2026-12-02T03:02:30.000Z",
+      "ultima_execucao": "2026-12-02T03:12:30.000Z",
+      "ultimo_trabalho": "2026-12-02T03:12:30.000Z",
       "limite_min": 25,
       "feitos": [
         {
@@ -598,13 +598,13 @@
       "fonte_id": "bibliotecas-sp",
       "categoria": "agenda",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-02T02:22:30.000Z",
-      "ultimo_trabalho": "2026-12-02T02:22:30.000Z",
+      "ultima_execucao": "2026-12-02T03:12:30.000Z",
+      "ultimo_trabalho": "2026-12-02T03:12:30.000Z",
       "limite_min": 85,
       "feitos": [
         {
           "rotulo": "coletas",
-          "n": 67
+          "n": 68
         },
         {
           "rotulo": "itens novos",
@@ -768,13 +768,13 @@
       "fonte_id": "subprefeituras-zs",
       "categoria": "servicos",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-02T02:30:16.000Z",
-      "ultimo_trabalho": "2026-12-02T02:30:16.000Z",
+      "ultima_execucao": "2026-12-02T03:16:05.000Z",
+      "ultimo_trabalho": "2026-12-02T03:16:05.000Z",
       "limite_min": 85,
       "feitos": [
         {
           "rotulo": "coletas",
-          "n": 70
+          "n": 71
         },
         {
           "rotulo": "itens novos",
@@ -802,21 +802,21 @@
       "fonte_id": "prefeitura-sp",
       "categoria": "servicos",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-02T02:25:12.000Z",
-      "ultimo_trabalho": "2026-12-02T02:25:12.000Z",
+      "ultima_execucao": "2026-12-02T03:10:06.000Z",
+      "ultimo_trabalho": "2026-12-02T03:10:06.000Z",
       "limite_min": 85,
       "feitos": [
         {
           "rotulo": "coletas",
-          "n": 62
+          "n": 63
         },
         {
           "rotulo": "itens novos",
-          "n": 19
+          "n": 20
         },
         {
           "rotulo": "novos hoje",
-          "n": 0
+          "n": 1
         }
       ],
       "custo": {
@@ -871,13 +871,13 @@
       "fonte_id": "metro-sp",
       "categoria": "mobilidade",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-02T02:57:06.000Z",
-      "ultimo_trabalho": "2026-12-02T02:57:06.000Z",
+      "ultima_execucao": "2026-12-02T03:10:33.000Z",
+      "ultimo_trabalho": "2026-12-02T03:10:33.000Z",
       "limite_min": 42,
       "feitos": [
         {
           "rotulo": "coletas",
-          "n": 148
+          "n": 149
         },
         {
           "rotulo": "itens novos",
@@ -906,13 +906,13 @@
       "fonte_id": "motiva-trilhos",
       "categoria": "mobilidade",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-02T03:04:30.000Z",
-      "ultimo_trabalho": "2026-12-02T03:04:30.000Z",
+      "ultima_execucao": "2026-12-02T03:17:16.000Z",
+      "ultimo_trabalho": "2026-12-02T03:17:16.000Z",
       "limite_min": 42,
       "feitos": [
         {
           "rotulo": "coletas",
-          "n": 148
+          "n": 149
         },
         {
           "rotulo": "itens novos",
@@ -937,7 +937,7 @@
       "tipo": "ia",
       "chefe": "clark",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-02T03:05:34.000Z",
+      "ultima_execucao": "2026-12-02T03:13:33.000Z",
       "ultimo_trabalho": "2026-12-01T21:32:49.000Z",
       "limite_min": 25,
       "feitos": [
@@ -972,17 +972,17 @@
   ],
   "ia": {
     "ligada": true,
-    "hoje_usd": 0,
+    "hoje_usd": 0.000975,
     "teto_dia_usd": 5,
-    "mes_usd": 0.184219,
+    "mes_usd": 0.185194,
     "teto_mes_usd": 60
   },
   "custo_total": {
-    "usd": 1.698816,
-    "brl": 9.1736,
-    "chamadas": 646
+    "usd": 1.699791,
+    "brl": 9.1789,
+    "chamadas": 648
   },
-  "agentes_gerado_em": "2026-12-02T03:10:05.000Z",
+  "agentes_gerado_em": "2026-12-02T03:20:38.000Z",
   "cambio_brl_por_usd": 5.4,
   "funcoes": [
     {
@@ -1060,27 +1060,27 @@
     }
   ],
   "mobilidade": {
-    "atualizado_em": "2026-12-02T02:57:06.000Z",
+    "atualizado_em": "2026-12-02T03:10:28.000Z",
     "linhas": [
       {
         "numero": "1",
         "nome": "Azul",
-        "status": "Operação Normal",
+        "status": "Operação Encerrada",
         "descricao": "Situação Normal",
         "cor": "#0455A1",
-        "nivel": "normal",
+        "nivel": "encerrada",
         "operador": "Metrô de São Paulo",
-        "lida_em": "2026-12-02T02:57:06.000Z"
+        "lida_em": "2026-12-02T03:10:28.000Z"
       },
       {
         "numero": "2",
         "nome": "Verde",
-        "status": "Operação Normal",
+        "status": "Operação Encerrada",
         "descricao": "Situação Normal",
         "cor": "#007E5E",
-        "nivel": "normal",
+        "nivel": "encerrada",
         "operador": "Metrô de São Paulo",
-        "lida_em": "2026-12-02T02:57:06.000Z"
+        "lida_em": "2026-12-02T03:10:28.000Z"
       },
       {
         "numero": "4",
@@ -1090,7 +1090,7 @@
         "cor": "#FCC540",
         "nivel": "encerrada",
         "operador": "ViaQuatro (Motiva)",
-        "lida_em": "2026-12-02T03:04:30.000Z"
+        "lida_em": "2026-12-02T03:17:16.000Z"
       },
       {
         "numero": "5",
@@ -1100,7 +1100,7 @@
         "cor": "#9B3894",
         "nivel": "encerrada",
         "operador": "ViaMobilidade (Motiva)",
-        "lida_em": "2026-12-02T03:04:30.000Z"
+        "lida_em": "2026-12-02T03:17:16.000Z"
       },
       {
         "numero": "9",
@@ -1110,7 +1110,7 @@
         "cor": "#01A9A7",
         "nivel": "encerrada",
         "operador": "ViaMobilidade (Motiva)",
-        "lida_em": "2026-12-02T03:04:30.000Z"
+        "lida_em": "2026-12-02T03:17:16.000Z"
       },
       {
         "numero": "17",
@@ -1120,7 +1120,7 @@
         "cor": "#D58405",
         "nivel": "encerrada",
         "operador": "Metrô de São Paulo",
-        "lida_em": "2026-12-02T02:57:06.000Z"
+        "lida_em": "2026-12-02T03:10:28.000Z"
       }
     ],
     "alertas": 0

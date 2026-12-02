@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "gerado_em": "2026-12-02T03:11:11Z",
+  "gerado_em": "2026-12-02T03:21:46Z",
   "intervalo_s": 5,
   "agentes": [
     {
@@ -15,14 +15,14 @@
       "nome": "Lois",
       "estado": "ligado",
       "acao": "Lois escreveu um texto",
-      "em": "2026-12-01T22:45:39Z"
+      "em": "2026-12-02T03:12:37Z"
     },
     {
       "id": "lex",
       "nome": "Lex",
       "estado": "ligado",
       "acao": "Lex aprovou uma matéria",
-      "em": "2026-12-01T22:45:44Z"
+      "em": "2026-12-02T03:12:41Z"
     },
     {
       "id": "jimmy",
@@ -35,8 +35,8 @@
       "id": "perry",
       "nome": "Perry",
       "estado": "ligado",
-      "acao": "Perry montou o site (sem mudança)",
-      "em": "2026-12-02T02:57:38Z"
+      "acao": "Perry tirou 3 do ar",
+      "em": "2026-12-02T03:10:06Z"
     },
     {
       "id": "krypto",
@@ -64,7 +64,7 @@
       "nome": "Lucy",
       "estado": "ligado",
       "acao": "Lucy conferiu Bibliotecas municipais (Biblioteca Viva): nada novo",
-      "em": "2026-12-02T02:22:30Z"
+      "em": "2026-12-02T03:12:30Z"
     },
     {
       "id": "jonathan",
@@ -99,7 +99,7 @@
       "nome": "Pete",
       "estado": "ligado",
       "acao": "Pete conferiu Subprefeituras da Zona Sul (Prefeitura de SP): nada novo",
-      "em": "2026-12-02T02:30:16Z"
+      "em": "2026-12-02T03:16:05Z"
     },
     {
       "id": "cat",
@@ -127,7 +127,7 @@
       "nome": "Natasha",
       "estado": "ligado",
       "acao": "Natasha conferiu Motiva Trilhos (ViaQuatro e ViaMobilidade): nada novo",
-      "em": "2026-12-02T03:04:30Z"
+      "em": "2026-12-02T03:17:16Z"
     },
     {
       "id": "nia",
@@ -138,6 +138,21 @@
     }
   ],
   "eventos": [
+    {
+      "em": "2026-12-02T03:12:41Z",
+      "agente": "lex",
+      "texto": "Lex aprovou uma matéria"
+    },
+    {
+      "em": "2026-12-02T03:12:37Z",
+      "agente": "lois",
+      "texto": "Lois escreveu um texto"
+    },
+    {
+      "em": "2026-12-02T03:10:06Z",
+      "agente": "perry",
+      "texto": "Perry tirou 3 do ar"
+    },
     {
       "em": "2026-12-02T03:10:06Z",
       "agente": "cat",
@@ -172,37 +187,22 @@
       "em": "2026-12-01T22:43:59Z",
       "agente": "jimmy",
       "texto": "Jimmy pôs a imagem de uma matéria"
-    },
-    {
-      "em": "2026-12-01T22:42:58Z",
-      "agente": "jimmy",
-      "texto": "Jimmy recusou uma foto oficial (fora do padrão)"
-    },
-    {
-      "em": "2026-12-01T22:42:43Z",
-      "agente": "jimmy",
-      "texto": "Jimmy pôs a imagem de uma matéria"
-    },
-    {
-      "em": "2026-12-01T22:42:22Z",
-      "agente": "steve",
-      "texto": "Steve conferiu CEJAM (processos seletivos na Zona Sul): 1 novo"
     }
   ],
   "hoje": {
-    "coletas": 3,
+    "coletas": 6,
     "itens_novos": 1,
-    "textos": 0,
-    "aprovadas": 0,
+    "textos": 1,
+    "aprovadas": 1,
     "devolvidas": 0,
     "reprovadas": 0,
     "publicadas": 0,
     "expiradas": 0,
     "quebras": 0,
     "posts_redes": 0,
-    "custo_ia_usd": 0,
-    "custo_ia_brl": 0,
-    "no_ar": 99
+    "custo_ia_usd": 0.001,
+    "custo_ia_brl": 0.01,
+    "no_ar": 96
   },
   "ia": {
     "ligada": true,
@@ -270,7 +270,7 @@
       "anuncios": {},
       "siga_instagram": 0
     },
-    "atualizado_em": "2026-12-02T03:10:56Z",
+    "atualizado_em": "2026-12-02T03:20:56Z",
     "estado": "ok",
     "ativos_agora": 0
   },
