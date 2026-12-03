@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "gerado_em": "2026-12-03T20:15:46Z",
+  "gerado_em": "2026-12-03T20:45:56Z",
   "intervalo_s": 5,
   "agentes": [
     {
@@ -28,15 +28,15 @@
       "id": "jimmy",
       "nome": "Jimmy",
       "estado": "ligado",
-      "acao": "Jimmy pôs a imagem de uma matéria",
-      "em": "2026-12-03T20:11:07Z"
+      "acao": "Jimmy recusou uma foto oficial (fora do padrão)",
+      "em": "2026-12-03T20:44:39Z"
     },
     {
       "id": "perry",
       "nome": "Perry",
       "estado": "ligado",
-      "acao": "Perry montou o site (sem mudança)",
-      "em": "2026-12-03T20:05:31Z"
+      "acao": "Perry publicou 2 matérias",
+      "em": "2026-12-03T20:14:31Z"
     },
     {
       "id": "krypto",
@@ -50,21 +50,21 @@
       "nome": "Lana",
       "estado": "ligado",
       "acao": "Lana conferiu CEUs da Prefeitura (SME): nada novo",
-      "em": "2026-12-03T19:57:16Z"
+      "em": "2026-12-03T20:44:06Z"
     },
     {
       "id": "kara",
       "nome": "Kara",
       "estado": "ligado",
       "acao": "Kara conferiu Fábricas de Cultura (unidades da Zona Sul): nada novo",
-      "em": "2026-12-03T19:42:30Z"
+      "em": "2026-12-03T20:31:43Z"
     },
     {
       "id": "lucy",
       "nome": "Lucy",
       "estado": "ligado",
       "acao": "Lucy conferiu Bibliotecas municipais (Biblioteca Viva): nada novo",
-      "em": "2026-12-03T19:33:30Z"
+      "em": "2026-12-03T20:19:30Z"
     },
     {
       "id": "jonathan",
@@ -85,7 +85,7 @@
       "nome": "Steve",
       "estado": "ligado",
       "acao": "Steve conferiu CEJAM (processos seletivos na Zona Sul): nada novo",
-      "em": "2026-12-03T19:35:31Z"
+      "em": "2026-12-03T20:25:19Z"
     },
     {
       "id": "ron",
@@ -99,14 +99,14 @@
       "nome": "Pete",
       "estado": "ligado",
       "acao": "Pete conferiu Subprefeituras da Zona Sul (Prefeitura de SP): nada novo",
-      "em": "2026-12-03T20:01:00Z"
+      "em": "2026-12-03T20:43:24Z"
     },
     {
       "id": "cat",
       "nome": "Cat",
       "estado": "ligado",
-      "acao": "Cat conferiu Prefeitura de São Paulo (notícias de todas as secretarias): 1 novo",
-      "em": "2026-12-03T19:29:15Z"
+      "acao": "Cat conferiu Prefeitura de São Paulo (notícias de todas as secretarias): nada novo",
+      "em": "2026-12-03T20:21:04Z"
     },
     {
       "id": "chloe",
@@ -120,14 +120,14 @@
       "nome": "Irons",
       "estado": "ligado",
       "acao": "Irons conferiu Metrô de São Paulo (Direto do Metrô e avisos): nada novo",
-      "em": "2026-12-03T20:08:35Z"
+      "em": "2026-12-03T20:34:36Z"
     },
     {
       "id": "natasha",
       "nome": "Natasha",
       "estado": "ligado",
       "acao": "Natasha conferiu Motiva Trilhos (ViaQuatro e ViaMobilidade): nada novo",
-      "em": "2026-12-03T20:14:30Z"
+      "em": "2026-12-03T20:42:30Z"
     },
     {
       "id": "nia",
@@ -138,6 +138,21 @@
     }
   ],
   "eventos": [
+    {
+      "em": "2026-12-03T20:44:39Z",
+      "agente": "jimmy",
+      "texto": "Jimmy recusou uma foto oficial (fora do padrão)"
+    },
+    {
+      "em": "2026-12-03T20:44:21Z",
+      "agente": "jimmy",
+      "texto": "Jimmy recusou uma foto oficial (fora do padrão)"
+    },
+    {
+      "em": "2026-12-03T20:14:31Z",
+      "agente": "perry",
+      "texto": "Perry publicou 2 matérias"
+    },
     {
       "em": "2026-12-03T20:11:07Z",
       "agente": "jimmy",
@@ -172,37 +187,22 @@
       "em": "2026-12-03T20:09:40Z",
       "agente": "jimmy",
       "texto": "Jimmy recusou uma foto oficial (fora do padrão)"
-    },
-    {
-      "em": "2026-12-03T20:09:10Z",
-      "agente": "jimmy",
-      "texto": "Jimmy recusou uma foto oficial (fora do padrão)"
-    },
-    {
-      "em": "2026-12-03T20:08:45Z",
-      "agente": "lex",
-      "texto": "Lex aprovou uma matéria"
-    },
-    {
-      "em": "2026-12-03T20:08:39Z",
-      "agente": "lois",
-      "texto": "Lois escreveu um texto"
     }
   ],
   "hoje": {
-    "coletas": 372,
+    "coletas": 382,
     "itens_novos": 11,
     "textos": 14,
     "aprovadas": 9,
     "devolvidas": 3,
     "reprovadas": 2,
-    "publicadas": 7,
+    "publicadas": 9,
     "expiradas": 0,
     "quebras": 0,
     "posts_redes": 2,
-    "custo_ia_usd": 0.0797,
-    "custo_ia_brl": 0.43,
-    "no_ar": 105
+    "custo_ia_usd": 0.0846,
+    "custo_ia_brl": 0.46,
+    "no_ar": 107
   },
   "ia": {
     "ligada": true,
@@ -270,7 +270,7 @@
       "anuncios": {},
       "siga_instagram": 0
     },
-    "atualizado_em": "2026-12-03T20:15:21Z",
+    "atualizado_em": "2026-12-03T20:45:21Z",
     "estado": "ok",
     "ativos_agora": 0
   },
@@ -312,6 +312,6 @@
       "estado": "aguardando_permissao",
       "codigo": 10
     },
-    "atualizado_em": "2026-12-03T20:15:21Z"
+    "atualizado_em": "2026-12-03T20:45:21Z"
   }
 }
