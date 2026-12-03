@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "gerado_em": "2026-12-03T03:32:28Z",
+  "gerado_em": "2026-12-03T04:04:13Z",
   "intervalo_s": 5,
   "agentes": [
     {
@@ -35,8 +35,8 @@
       "id": "perry",
       "nome": "Perry",
       "estado": "ligado",
-      "acao": "Perry tirou 3 do ar",
-      "em": "2026-12-03T03:09:31Z"
+      "acao": "Perry publicou 1 matéria",
+      "em": "2026-12-03T03:31:19Z"
     },
     {
       "id": "krypto",
@@ -50,42 +50,42 @@
       "nome": "Lana",
       "estado": "ligado",
       "acao": "Lana conferiu CEUs da Prefeitura (SME): nada novo",
-      "em": "2026-12-03T03:17:54Z"
+      "em": "2026-12-03T04:04:06Z"
     },
     {
       "id": "kara",
       "nome": "Kara",
       "estado": "ligado",
       "acao": "Kara conferiu Fábricas de Cultura (unidades da Zona Sul): nada novo",
-      "em": "2026-12-03T02:49:30Z"
+      "em": "2026-12-03T03:36:43Z"
     },
     {
       "id": "lucy",
       "nome": "Lucy",
       "estado": "ligado",
       "acao": "Lucy conferiu Bibliotecas municipais (Biblioteca Viva): nada novo",
-      "em": "2026-12-03T02:56:40Z"
+      "em": "2026-12-03T03:44:30Z"
     },
     {
       "id": "jonathan",
       "nome": "Jonathan",
       "estado": "ligado",
       "acao": "Jonathan conferiu Senai SP: nada novo",
-      "em": "2026-12-03T02:59:32Z"
+      "em": "2026-12-03T03:46:40Z"
     },
     {
       "id": "martha",
       "nome": "Martha",
       "estado": "ligado",
       "acao": "Martha conferiu Fundo Social de SP (Escolas de Qualificação): nada novo",
-      "em": "2026-12-03T03:12:33Z"
+      "em": "2026-12-03T03:57:30Z"
     },
     {
       "id": "steve",
       "nome": "Steve",
       "estado": "ligado",
       "acao": "Steve conferiu CEJAM (processos seletivos na Zona Sul): nada novo",
-      "em": "2026-12-03T03:09:30Z"
+      "em": "2026-12-03T03:55:19Z"
     },
     {
       "id": "ron",
@@ -99,7 +99,7 @@
       "nome": "Pete",
       "estado": "ligado",
       "acao": "Pete conferiu Subprefeituras da Zona Sul (Prefeitura de SP): nada novo",
-      "em": "2026-12-03T02:44:05Z"
+      "em": "2026-12-03T03:35:05Z"
     },
     {
       "id": "cat",
@@ -120,14 +120,14 @@
       "nome": "Irons",
       "estado": "ligado",
       "acao": "Irons conferiu Metrô de São Paulo (Direto do Metrô e avisos): nada novo",
-      "em": "2026-12-03T03:22:44Z"
+      "em": "2026-12-03T04:03:00Z"
     },
     {
       "id": "natasha",
       "nome": "Natasha",
       "estado": "ligado",
       "acao": "Natasha conferiu Motiva Trilhos (ViaQuatro e ViaMobilidade): nada novo",
-      "em": "2026-12-03T03:30:32Z"
+      "em": "2026-12-03T03:56:09Z"
     },
     {
       "id": "nia",
@@ -138,6 +138,11 @@
     }
   ],
   "eventos": [
+    {
+      "em": "2026-12-03T03:31:19Z",
+      "agente": "perry",
+      "texto": "Perry publicou 1 matéria"
+    },
     {
       "em": "2026-12-03T03:31:13Z",
       "agente": "lex",
@@ -182,27 +187,22 @@
       "em": "2026-12-03T00:51:52Z",
       "agente": "steve",
       "texto": "Steve conferiu CEJAM (processos seletivos na Zona Sul): 1 novo"
-    },
-    {
-      "em": "2026-12-03T00:08:30Z",
-      "agente": "krypto",
-      "texto": "Krypto: Metrô de São Paulo (Direto do Metrô e avisos) voltou ao normal"
     }
   ],
   "hoje": {
-    "coletas": 11,
+    "coletas": 23,
     "itens_novos": 1,
     "textos": 1,
     "aprovadas": 1,
     "devolvidas": 0,
     "reprovadas": 0,
-    "publicadas": 0,
+    "publicadas": 1,
     "expiradas": 0,
     "quebras": 0,
     "posts_redes": 0,
     "custo_ia_usd": 0.0011,
     "custo_ia_brl": 0.01,
-    "no_ar": 99
+    "no_ar": 100
   },
   "ia": {
     "ligada": true,
@@ -270,7 +270,7 @@
       "anuncios": {},
       "siga_instagram": 0
     },
-    "atualizado_em": "2026-12-03T03:32:18Z",
+    "atualizado_em": "2026-12-03T04:03:18Z",
     "estado": "ok",
     "ativos_agora": 0
   },
@@ -306,6 +306,6 @@
       "estado": "aguardando_permissao",
       "codigo": 10
     },
-    "atualizado_em": "2026-12-03T03:30:18Z"
+    "atualizado_em": "2026-12-03T04:00:18Z"
   }
 }
