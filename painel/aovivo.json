@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "gerado_em": "2026-12-03T16:11:44Z",
+  "gerado_em": "2026-12-03T16:20:44Z",
   "intervalo_s": 5,
   "agentes": [
     {
@@ -15,14 +15,14 @@
       "nome": "Lois",
       "estado": "ligado",
       "acao": "Lois escreveu um texto",
-      "em": "2026-12-03T15:33:55Z"
+      "em": "2026-12-03T16:16:59Z"
     },
     {
       "id": "lex",
       "nome": "Lex",
       "estado": "ligado",
-      "acao": "Lex aprovou uma matéria",
-      "em": "2026-12-03T15:33:59Z"
+      "acao": "Lex reprovou uma matéria",
+      "em": "2026-12-03T16:17:00Z"
     },
     {
       "id": "jimmy",
@@ -35,8 +35,8 @@
       "id": "perry",
       "nome": "Perry",
       "estado": "ligado",
-      "acao": "Perry publicou 2 matérias",
-      "em": "2026-12-03T15:38:39Z"
+      "acao": "Perry montou o site (sem mudança)",
+      "em": "2026-12-03T16:10:33Z"
     },
     {
       "id": "krypto",
@@ -78,7 +78,7 @@
       "nome": "Martha",
       "estado": "ligado",
       "acao": "Martha conferiu Fundo Social de SP (Escolas de Qualificação): nada novo",
-      "em": "2026-12-03T15:29:12Z"
+      "em": "2026-12-03T16:14:30Z"
     },
     {
       "id": "steve",
@@ -92,14 +92,14 @@
       "nome": "Ron",
       "estado": "ligado",
       "acao": "Ron conferiu CIEE (estágio e aprendiz na Zona Sul): nada novo",
-      "em": "2026-12-03T15:23:51Z"
+      "em": "2026-12-03T16:19:30Z"
     },
     {
       "id": "pete",
       "nome": "Pete",
       "estado": "ligado",
       "acao": "Pete conferiu Subprefeituras da Zona Sul (Prefeitura de SP): 1 novo",
-      "em": "2026-12-03T15:32:08Z"
+      "em": "2026-12-03T16:16:44Z"
     },
     {
       "id": "cat",
@@ -120,14 +120,14 @@
       "nome": "Irons",
       "estado": "ligado",
       "acao": "Irons conferiu Metrô de São Paulo (Direto do Metrô e avisos): nada novo",
-      "em": "2026-12-03T16:05:37Z"
+      "em": "2026-12-03T16:19:38Z"
     },
     {
       "id": "natasha",
       "nome": "Natasha",
       "estado": "ligado",
       "acao": "Natasha conferiu Motiva Trilhos (ViaQuatro e ViaMobilidade): nada novo",
-      "em": "2026-12-03T16:02:30Z"
+      "em": "2026-12-03T16:15:17Z"
     },
     {
       "id": "nia",
@@ -138,6 +138,31 @@
     }
   ],
   "eventos": [
+    {
+      "em": "2026-12-03T16:17:00Z",
+      "agente": "lex",
+      "texto": "Lex reprovou uma matéria"
+    },
+    {
+      "em": "2026-12-03T16:16:59Z",
+      "agente": "lois",
+      "texto": "Lois escreveu um texto"
+    },
+    {
+      "em": "2026-12-03T16:16:52Z",
+      "agente": "lex",
+      "texto": "Lex devolveu um texto para reescrita"
+    },
+    {
+      "em": "2026-12-03T16:16:51Z",
+      "agente": "lois",
+      "texto": "Lois escreveu um texto"
+    },
+    {
+      "em": "2026-12-03T16:16:44Z",
+      "agente": "pete",
+      "texto": "Pete conferiu Subprefeituras da Zona Sul (Prefeitura de SP): 1 novo"
+    },
     {
       "em": "2026-12-03T15:38:39Z",
       "agente": "perry",
@@ -162,45 +187,20 @@
       "em": "2026-12-03T15:33:55Z",
       "agente": "lois",
       "texto": "Lois escreveu um texto"
-    },
-    {
-      "em": "2026-12-03T15:33:45Z",
-      "agente": "lex",
-      "texto": "Lex devolveu um texto para reescrita"
-    },
-    {
-      "em": "2026-12-03T15:33:38Z",
-      "agente": "lois",
-      "texto": "Lois escreveu um texto"
-    },
-    {
-      "em": "2026-12-03T15:32:32Z",
-      "agente": "jimmy",
-      "texto": "Jimmy pôs a imagem de uma matéria"
-    },
-    {
-      "em": "2026-12-03T15:32:08Z",
-      "agente": "lex",
-      "texto": "Lex aprovou uma matéria"
-    },
-    {
-      "em": "2026-12-03T15:32:08Z",
-      "agente": "pete",
-      "texto": "Pete conferiu Subprefeituras da Zona Sul (Prefeitura de SP): 1 novo"
     }
   ],
   "hoje": {
-    "coletas": 283,
-    "itens_novos": 4,
-    "textos": 6,
+    "coletas": 288,
+    "itens_novos": 5,
+    "textos": 8,
     "aprovadas": 4,
-    "devolvidas": 2,
-    "reprovadas": 0,
+    "devolvidas": 3,
+    "reprovadas": 1,
     "publicadas": 4,
     "expiradas": 0,
     "quebras": 0,
     "posts_redes": 2,
-    "custo_ia_usd": 0.0216,
+    "custo_ia_usd": 0.0229,
     "custo_ia_brl": 0.12,
     "no_ar": 102
   },
@@ -270,7 +270,7 @@
       "anuncios": {},
       "siga_instagram": 0
     },
-    "atualizado_em": "2026-12-03T16:11:19Z",
+    "atualizado_em": "2026-12-03T16:20:19Z",
     "estado": "ok",
     "ativos_agora": 0
   },
@@ -312,6 +312,6 @@
       "estado": "aguardando_permissao",
       "codigo": 10
     },
-    "atualizado_em": "2026-12-03T16:00:19Z"
+    "atualizado_em": "2026-12-03T16:15:19Z"
   }
 }
