@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "gerado_em": "2026-12-03T20:06:46Z",
+  "gerado_em": "2026-12-03T20:15:46Z",
   "intervalo_s": 5,
   "agentes": [
     {
@@ -15,28 +15,28 @@
       "nome": "Lois",
       "estado": "ligado",
       "acao": "Lois escreveu um texto",
-      "em": "2026-12-03T19:29:23Z"
+      "em": "2026-12-03T20:09:48Z"
     },
     {
       "id": "lex",
       "nome": "Lex",
       "estado": "ligado",
       "acao": "Lex aprovou uma matéria",
-      "em": "2026-12-03T19:29:26Z"
+      "em": "2026-12-03T20:09:55Z"
     },
     {
       "id": "jimmy",
       "nome": "Jimmy",
       "estado": "ligado",
-      "acao": "Jimmy recusou uma foto oficial (fora do padrão)",
-      "em": "2026-12-03T18:32:59Z"
+      "acao": "Jimmy pôs a imagem de uma matéria",
+      "em": "2026-12-03T20:11:07Z"
     },
     {
       "id": "perry",
       "nome": "Perry",
       "estado": "ligado",
-      "acao": "Perry publicou 1 matéria",
-      "em": "2026-12-03T19:29:30Z"
+      "acao": "Perry montou o site (sem mudança)",
+      "em": "2026-12-03T20:05:31Z"
     },
     {
       "id": "krypto",
@@ -78,7 +78,7 @@
       "nome": "Martha",
       "estado": "ligado",
       "acao": "Martha conferiu Fundo Social de SP (Escolas de Qualificação): nada novo",
-      "em": "2026-12-03T19:22:30Z"
+      "em": "2026-12-03T20:08:31Z"
     },
     {
       "id": "steve",
@@ -120,14 +120,14 @@
       "nome": "Irons",
       "estado": "ligado",
       "acao": "Irons conferiu Metrô de São Paulo (Direto do Metrô e avisos): nada novo",
-      "em": "2026-12-03T19:54:43Z"
+      "em": "2026-12-03T20:08:35Z"
     },
     {
       "id": "natasha",
       "nome": "Natasha",
       "estado": "ligado",
       "acao": "Natasha conferiu Motiva Trilhos (ViaQuatro e ViaMobilidade): nada novo",
-      "em": "2026-12-03T20:00:24Z"
+      "em": "2026-12-03T20:14:30Z"
     },
     {
       "id": "nia",
@@ -139,69 +139,69 @@
   ],
   "eventos": [
     {
-      "em": "2026-12-03T20:05:32Z",
-      "agente": "ron",
-      "texto": "Ron conferiu CIEE (estágio e aprendiz na Zona Sul): 2 novos"
+      "em": "2026-12-03T20:11:07Z",
+      "agente": "jimmy",
+      "texto": "Jimmy pôs a imagem de uma matéria"
     },
     {
-      "em": "2026-12-03T19:29:30Z",
-      "agente": "perry",
-      "texto": "Perry publicou 1 matéria"
+      "em": "2026-12-03T20:10:52Z",
+      "agente": "jimmy",
+      "texto": "Jimmy recusou uma foto oficial (fora do padrão)"
     },
     {
-      "em": "2026-12-03T19:29:26Z",
+      "em": "2026-12-03T20:10:29Z",
+      "agente": "jimmy",
+      "texto": "Jimmy pôs a imagem de uma matéria"
+    },
+    {
+      "em": "2026-12-03T20:10:13Z",
+      "agente": "jimmy",
+      "texto": "Jimmy recusou uma foto oficial (fora do padrão)"
+    },
+    {
+      "em": "2026-12-03T20:09:55Z",
       "agente": "lex",
       "texto": "Lex aprovou uma matéria"
     },
     {
-      "em": "2026-12-03T19:29:23Z",
+      "em": "2026-12-03T20:09:48Z",
       "agente": "lois",
       "texto": "Lois escreveu um texto"
     },
     {
-      "em": "2026-12-03T19:29:15Z",
-      "agente": "cat",
-      "texto": "Cat conferiu Prefeitura de São Paulo (notícias de todas as secretarias): 1 novo"
-    },
-    {
-      "em": "2026-12-03T18:32:59Z",
+      "em": "2026-12-03T20:09:40Z",
       "agente": "jimmy",
       "texto": "Jimmy recusou uma foto oficial (fora do padrão)"
     },
     {
-      "em": "2026-12-03T18:32:37Z",
+      "em": "2026-12-03T20:09:10Z",
       "agente": "jimmy",
       "texto": "Jimmy recusou uma foto oficial (fora do padrão)"
     },
     {
-      "em": "2026-12-03T18:13:09Z",
-      "agente": "jimmy",
-      "texto": "Jimmy recusou uma foto oficial (fora do padrão)"
+      "em": "2026-12-03T20:08:45Z",
+      "agente": "lex",
+      "texto": "Lex aprovou uma matéria"
     },
     {
-      "em": "2026-12-03T18:09:40Z",
-      "agente": "perry",
-      "texto": "Perry publicou 1 matéria"
-    },
-    {
-      "em": "2026-12-03T18:09:39Z",
-      "agente": "jimmy",
-      "texto": "Jimmy recusou uma foto oficial (fora do padrão)"
+      "em": "2026-12-03T20:08:39Z",
+      "agente": "lois",
+      "texto": "Lois escreveu um texto"
     }
   ],
   "hoje": {
-    "coletas": 369,
+    "coletas": 372,
     "itens_novos": 11,
-    "textos": 12,
-    "aprovadas": 7,
+    "textos": 14,
+    "aprovadas": 9,
     "devolvidas": 3,
     "reprovadas": 2,
     "publicadas": 7,
     "expiradas": 0,
     "quebras": 0,
     "posts_redes": 2,
-    "custo_ia_usd": 0.0608,
-    "custo_ia_brl": 0.33,
+    "custo_ia_usd": 0.0797,
+    "custo_ia_brl": 0.43,
     "no_ar": 105
   },
   "ia": {
@@ -270,7 +270,7 @@
       "anuncios": {},
       "siga_instagram": 0
     },
-    "atualizado_em": "2026-12-03T20:06:21Z",
+    "atualizado_em": "2026-12-03T20:15:21Z",
     "estado": "ok",
     "ativos_agora": 0
   },
@@ -312,6 +312,6 @@
       "estado": "aguardando_permissao",
       "codigo": 10
     },
-    "atualizado_em": "2026-12-03T20:00:21Z"
+    "atualizado_em": "2026-12-03T20:15:21Z"
   }
 }
