@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "gerado_em": "2026-12-04T13:01:47Z",
+  "gerado_em": "2026-12-04T13:34:22Z",
   "intervalo_s": 5,
   "agentes": [
     {
@@ -36,42 +36,42 @@
       "nome": "Perry",
       "estado": "ligado",
       "acao": "Perry montou o site (sem mudança)",
-      "em": "2026-12-04T12:27:38Z"
+      "em": "2026-12-04T13:00:34Z"
     },
     {
       "id": "krypto",
       "nome": "Krypto",
       "estado": "ligado",
       "acao": "Krypto: Metrô de São Paulo (Direto do Metrô e avisos) voltou ao normal",
-      "em": "2026-12-04T00:21:44Z"
+      "em": "2026-12-04T13:25:44Z"
     },
     {
       "id": "lana",
       "nome": "Lana",
       "estado": "ligado",
       "acao": "Lana conferiu CEUs da Prefeitura (SME): nada novo",
-      "em": "2026-12-04T12:30:22Z"
+      "em": "2026-12-04T13:20:07Z"
     },
     {
       "id": "kara",
       "nome": "Kara",
       "estado": "ligado",
       "acao": "Kara conferiu Fábricas de Cultura (unidades da Zona Sul): nada novo",
-      "em": "2026-12-04T12:18:30Z"
+      "em": "2026-12-04T13:06:43Z"
     },
     {
       "id": "lucy",
       "nome": "Lucy",
       "estado": "ligado",
       "acao": "Lucy conferiu Bibliotecas municipais (Biblioteca Viva): nada novo",
-      "em": "2026-12-04T12:53:30Z"
+      "em": "2026-12-04T13:33:54Z"
     },
     {
       "id": "jonathan",
       "nome": "Jonathan",
       "estado": "ligado",
       "acao": "Jonathan conferiu Senai SP: nada novo",
-      "em": "2026-12-04T12:43:43Z"
+      "em": "2026-12-04T13:21:31Z"
     },
     {
       "id": "martha",
@@ -85,21 +85,21 @@
       "nome": "Steve",
       "estado": "ligado",
       "acao": "Steve conferiu CEJAM (processos seletivos na Zona Sul): nada novo",
-      "em": "2026-12-04T12:16:09Z"
+      "em": "2026-12-04T13:01:59Z"
     },
     {
       "id": "ron",
       "nome": "Ron",
       "estado": "ligado",
       "acao": "Ron conferiu CIEE (estágio e aprendiz na Zona Sul): nada novo",
-      "em": "2026-12-04T12:25:34Z"
+      "em": "2026-12-04T13:18:30Z"
     },
     {
       "id": "pete",
       "nome": "Pete",
       "estado": "ligado",
       "acao": "Pete conferiu Subprefeituras da Zona Sul (Prefeitura de SP): nada novo",
-      "em": "2026-12-04T12:42:37Z"
+      "em": "2026-12-04T13:33:05Z"
     },
     {
       "id": "cat",
@@ -113,21 +113,21 @@
       "nome": "Chloe",
       "estado": "ligado",
       "acao": "Chloe conferiu Agência SP (Governo do Estado): nada novo",
-      "em": "2026-12-04T12:27:36Z"
+      "em": "2026-12-04T13:19:25Z"
     },
     {
       "id": "irons",
       "nome": "Irons",
       "estado": "ligado",
       "acao": "Irons conferiu Metrô de São Paulo (Direto do Metrô e avisos): nada novo",
-      "em": "2026-12-04T12:55:23Z"
+      "em": "2026-12-04T13:26:24Z"
     },
     {
       "id": "natasha",
       "nome": "Natasha",
       "estado": "ligado",
       "acao": "Natasha conferiu Motiva Trilhos (ViaQuatro e ViaMobilidade): nada novo",
-      "em": "2026-12-04T12:49:30Z"
+      "em": "2026-12-04T13:30:30Z"
     },
     {
       "id": "nia",
@@ -138,6 +138,21 @@
     }
   ],
   "eventos": [
+    {
+      "em": "2026-12-04T13:25:44Z",
+      "agente": "krypto",
+      "texto": "Krypto: Metrô de São Paulo (Direto do Metrô e avisos) voltou ao normal"
+    },
+    {
+      "em": "2026-12-04T13:15:30Z",
+      "agente": "krypto",
+      "texto": "Krypto abriu um conserto: Metrô de São Paulo (Direto do Metrô e avisos)"
+    },
+    {
+      "em": "2026-12-04T13:08:30Z",
+      "agente": "irons",
+      "texto": "Irons não conseguiu ler Metrô de São Paulo (Direto do Metrô e avisos)"
+    },
     {
       "em": "2026-12-04T03:00:31Z",
       "agente": "perry",
@@ -172,25 +187,10 @@
       "em": "2026-12-03T23:25:50Z",
       "agente": "jimmy",
       "texto": "Jimmy pôs a imagem de uma matéria"
-    },
-    {
-      "em": "2026-12-03T23:25:36Z",
-      "agente": "jimmy",
-      "texto": "Jimmy recusou uma foto oficial (fora do padrão)"
-    },
-    {
-      "em": "2026-12-03T23:25:08Z",
-      "agente": "lex",
-      "texto": "Lex aprovou uma matéria"
-    },
-    {
-      "em": "2026-12-03T23:25:01Z",
-      "agente": "lois",
-      "texto": "Lois escreveu um texto"
     }
   ],
   "hoje": {
-    "coletas": 217,
+    "coletas": 230,
     "itens_novos": 0,
     "textos": 0,
     "aprovadas": 0,
@@ -198,7 +198,7 @@
     "reprovadas": 0,
     "publicadas": 0,
     "expiradas": 0,
-    "quebras": 0,
+    "quebras": 1,
     "posts_redes": 0,
     "custo_ia_usd": 0,
     "custo_ia_brl": 0,
@@ -285,7 +285,7 @@
       "anuncios": {},
       "siga_instagram": 0
     },
-    "atualizado_em": "2026-12-04T13:00:57Z",
+    "atualizado_em": "2026-12-04T13:33:57Z",
     "estado": "ok",
     "ativos_agora": 0
   },
@@ -327,6 +327,6 @@
       "estado": "aguardando_permissao",
       "codigo": 10
     },
-    "atualizado_em": "2026-12-04T12:50:57Z"
+    "atualizado_em": "2026-12-04T13:20:57Z"
   }
 }
