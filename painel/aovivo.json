@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "gerado_em": "2026-12-04T03:01:46Z",
+  "gerado_em": "2026-12-04T03:11:46Z",
   "intervalo_s": 5,
   "agentes": [
     {
@@ -35,8 +35,8 @@
       "id": "perry",
       "nome": "Perry",
       "estado": "ligado",
-      "acao": "Perry montou o site (sem mudança)",
-      "em": "2026-12-04T02:33:35Z"
+      "acao": "Perry tirou 5 do ar",
+      "em": "2026-12-04T03:00:31Z"
     },
     {
       "id": "krypto",
@@ -71,7 +71,7 @@
       "nome": "Jonathan",
       "estado": "ligado",
       "acao": "Jonathan conferiu Senai SP: nada novo",
-      "em": "2026-12-04T02:22:22Z"
+      "em": "2026-12-04T03:04:32Z"
     },
     {
       "id": "martha",
@@ -85,14 +85,14 @@
       "nome": "Steve",
       "estado": "ligado",
       "acao": "Steve conferiu CEJAM (processos seletivos na Zona Sul): nada novo",
-      "em": "2026-12-04T02:22:29Z"
+      "em": "2026-12-04T03:10:30Z"
     },
     {
       "id": "ron",
       "nome": "Ron",
       "estado": "ligado",
       "acao": "Ron conferiu CIEE (estágio e aprendiz na Zona Sul): nada novo",
-      "em": "2026-12-04T02:29:40Z"
+      "em": "2026-12-04T03:10:38Z"
     },
     {
       "id": "pete",
@@ -113,7 +113,7 @@
       "nome": "Chloe",
       "estado": "ligado",
       "acao": "Chloe conferiu Agência SP (Governo do Estado): nada novo",
-      "em": "2026-12-04T02:20:32Z"
+      "em": "2026-12-04T03:05:34Z"
     },
     {
       "id": "irons",
@@ -127,7 +127,7 @@
       "nome": "Natasha",
       "estado": "ligado",
       "acao": "Natasha conferiu Motiva Trilhos (ViaQuatro e ViaMobilidade): nada novo",
-      "em": "2026-12-04T02:55:20Z"
+      "em": "2026-12-04T03:08:30Z"
     },
     {
       "id": "nia",
@@ -138,6 +138,11 @@
     }
   ],
   "eventos": [
+    {
+      "em": "2026-12-04T03:00:31Z",
+      "agente": "perry",
+      "texto": "Perry tirou 5 do ar"
+    },
     {
       "em": "2026-12-04T02:27:23Z",
       "agente": "jimmy",
@@ -182,15 +187,10 @@
       "em": "2026-12-03T23:25:01Z",
       "agente": "lois",
       "texto": "Lois escreveu um texto"
-    },
-    {
-      "em": "2026-12-03T23:24:55Z",
-      "agente": "lex",
-      "texto": "Lex devolveu um texto para reescrita"
     }
   ],
   "hoje": {
-    "coletas": 0,
+    "coletas": 5,
     "itens_novos": 0,
     "textos": 0,
     "aprovadas": 0,
@@ -202,7 +202,7 @@
     "posts_redes": 0,
     "custo_ia_usd": 0,
     "custo_ia_brl": 0,
-    "no_ar": 108
+    "no_ar": 103
   },
   "ia": {
     "ligada": true,
@@ -285,7 +285,7 @@
       "anuncios": {},
       "siga_instagram": 0
     },
-    "atualizado_em": "2026-12-04T03:01:21Z",
+    "atualizado_em": "2026-12-04T03:11:21Z",
     "estado": "ok",
     "ativos_agora": 0
   },
