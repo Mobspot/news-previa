@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "gerado_em": "2026-12-04T21:41:52Z",
+  "gerado_em": "2026-12-04T22:11:37Z",
   "intervalo_s": 5,
   "agentes": [
     {
@@ -21,8 +21,8 @@
       "id": "lex",
       "nome": "Lex",
       "estado": "ligado",
-      "acao": "Lex aprovou uma matéria",
-      "em": "2026-12-04T20:40:09Z"
+      "acao": "Lex aprovou um post",
+      "em": "2026-12-04T22:00:13Z"
     },
     {
       "id": "jimmy",
@@ -35,8 +35,8 @@
       "id": "perry",
       "nome": "Perry",
       "estado": "ligado",
-      "acao": "Perry montou o site (sem mudança)",
-      "em": "2026-12-04T21:07:41Z"
+      "acao": "Perry postou no Instagram e no Facebook",
+      "em": "2026-12-04T22:01:22Z"
     },
     {
       "id": "krypto",
@@ -71,7 +71,7 @@
       "nome": "Jonathan",
       "estado": "ligado",
       "acao": "Jonathan conferiu Senai SP: nada novo",
-      "em": "2026-12-04T21:03:32Z"
+      "em": "2026-12-04T22:00:00Z"
     },
     {
       "id": "martha",
@@ -85,7 +85,7 @@
       "nome": "Steve",
       "estado": "ligado",
       "acao": "Steve conferiu CEJAM (processos seletivos na Zona Sul): nada novo",
-      "em": "2026-12-04T20:55:30Z"
+      "em": "2026-12-04T21:44:31Z"
     },
     {
       "id": "ron",
@@ -99,7 +99,7 @@
       "nome": "Pete",
       "estado": "ligado",
       "acao": "Pete conferiu Subprefeituras da Zona Sul (Prefeitura de SP): nada novo",
-      "em": "2026-12-04T21:15:53Z"
+      "em": "2026-12-04T22:01:34Z"
     },
     {
       "id": "cat",
@@ -113,31 +113,46 @@
       "nome": "Chloe",
       "estado": "ligado",
       "acao": "Chloe conferiu Agência SP (Governo do Estado): nada novo",
-      "em": "2026-12-04T20:57:13Z"
+      "em": "2026-12-04T21:48:36Z"
     },
     {
       "id": "irons",
       "nome": "Irons",
       "estado": "ligado",
       "acao": "Irons conferiu Metrô de São Paulo (Direto do Metrô e avisos): nada novo",
-      "em": "2026-12-04T21:34:30Z"
+      "em": "2026-12-04T22:00:50Z"
     },
     {
       "id": "natasha",
       "nome": "Natasha",
       "estado": "ligado",
       "acao": "Natasha conferiu Motiva Trilhos (ViaQuatro e ViaMobilidade): nada novo",
-      "em": "2026-12-04T21:31:30Z"
+      "em": "2026-12-04T22:10:22Z"
     },
     {
       "id": "nia",
       "nome": "Nia",
       "estado": "ligado",
       "acao": "Nia montou um post",
-      "em": "2026-12-04T15:00:26Z"
+      "em": "2026-12-04T22:00:13Z"
     }
   ],
   "eventos": [
+    {
+      "em": "2026-12-04T22:01:22Z",
+      "agente": "perry",
+      "texto": "Perry postou no Instagram e no Facebook"
+    },
+    {
+      "em": "2026-12-04T22:00:13Z",
+      "agente": "lex",
+      "texto": "Lex aprovou um post"
+    },
+    {
+      "em": "2026-12-04T22:00:13Z",
+      "agente": "nia",
+      "texto": "Nia montou um post"
+    },
     {
       "em": "2026-12-04T21:07:36Z",
       "agente": "jimmy",
@@ -172,25 +187,10 @@
       "em": "2026-12-04T20:39:55Z",
       "agente": "lex",
       "texto": "Lex devolveu um texto para reescrita"
-    },
-    {
-      "em": "2026-12-04T20:39:48Z",
-      "agente": "lois",
-      "texto": "Lois escreveu um texto"
-    },
-    {
-      "em": "2026-12-04T20:39:41Z",
-      "agente": "kara",
-      "texto": "Kara conferiu Fábricas de Cultura (unidades da Zona Sul): 1 novo"
-    },
-    {
-      "em": "2026-12-04T20:27:10Z",
-      "agente": "perry",
-      "texto": "Perry tirou 1 do ar"
     }
   ],
   "hoje": {
-    "coletas": 402,
+    "coletas": 411,
     "itens_novos": 9,
     "textos": 16,
     "aprovadas": 7,
@@ -199,9 +199,9 @@
     "publicadas": 7,
     "expiradas": 0,
     "quebras": 2,
-    "posts_redes": 1,
-    "custo_ia_usd": 0.0635,
-    "custo_ia_brl": 0.34,
+    "posts_redes": 2,
+    "custo_ia_usd": 0.0639,
+    "custo_ia_brl": 0.35,
     "no_ar": 109
   },
   "ia": {
@@ -210,16 +210,16 @@
   },
   "audiencia": {
     "hoje": {
-      "visitas": 2,
-      "pessoas": 2,
-      "paginas_vistas": 2,
+      "visitas": 6,
+      "pessoas": 6,
+      "paginas_vistas": 6,
       "tempo_medio_s": 0,
       "rejeicao_pct": 100
     },
     "d7": {
-      "visitas": 3,
-      "pessoas": 3,
-      "paginas_vistas": 3,
+      "visitas": 7,
+      "pessoas": 7,
+      "paginas_vistas": 7,
       "tempo_medio_s": 0,
       "rejeicao_pct": 100
     },
@@ -256,11 +256,15 @@
       },
       {
         "dia": "2026-12-04",
-        "paginas": 2,
-        "visitas": 2
+        "paginas": 6,
+        "visitas": 6
       }
     ],
     "paginas": [
+      {
+        "x": "/vagas/estagio-em-biologia-no-fundo-municipal-de-saude-no/",
+        "n": 4
+      },
       {
         "x": "/agenda/contacao-de-historias-na-fabrica-de-cultura-capao/",
         "n": 2
@@ -272,15 +276,15 @@
     ],
     "paises": [
       {
-        "x": "BR",
-        "n": 1
+        "x": "US",
+        "n": 4
       },
       {
         "x": "SE",
-        "n": 1
+        "n": 2
       },
       {
-        "x": "US",
+        "x": "BR",
         "n": 1
       }
     ],
@@ -288,29 +292,29 @@
     "cidades": [],
     "dispositivos": [
       {
-        "x": "mobile",
-        "n": 2
+        "x": "desktop",
+        "n": 4
       },
       {
-        "x": "desktop",
-        "n": 1
+        "x": "mobile",
+        "n": 3
       }
     ],
     "referencias": [
       {
         "x": "facebook.com",
-        "n": 1
+        "n": 4
       },
       {
         "x": "m.facebook.com",
-        "n": 1
+        "n": 2
       }
     ],
     "cliques": {
       "anuncios": {},
       "siga_instagram": 0
     },
-    "atualizado_em": "2026-12-04T21:40:57Z",
+    "atualizado_em": "2026-12-04T22:10:57Z",
     "estado": "ok",
     "ativos_agora": 0
   },
@@ -319,10 +323,16 @@
     "usuario": "planetazonasul",
     "seguidores": 8,
     "seguindo": 13,
-    "posts": 7,
+    "posts": 8,
     "curtidas": 5,
     "comentarios": 0,
     "ultimos": [
+      {
+        "em": "2026-12-04T22:01:13+0000",
+        "curtidas": 0,
+        "comentarios": 0,
+        "link": "https://www.instagram.com/p/DgiupPlmUzz/"
+      },
       {
         "em": "2026-12-04T15:02:11+0000",
         "curtidas": 0,
@@ -340,18 +350,12 @@
         "curtidas": 0,
         "comentarios": 0,
         "link": "https://www.instagram.com/p/DgfS6L5Fpsp/"
-      },
-      {
-        "em": "2026-12-03T13:58:32+0000",
-        "curtidas": 0,
-        "comentarios": 0,
-        "link": "https://www.instagram.com/p/DgfSm7vDKEh/"
       }
     ],
     "insights": {
       "estado": "aguardando_permissao",
       "codigo": 10
     },
-    "atualizado_em": "2026-12-04T21:35:57Z"
+    "atualizado_em": "2026-12-04T22:05:57Z"
   }
 }
