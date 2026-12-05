@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "gerado_em": "2026-12-05T18:31:44Z",
+  "gerado_em": "2026-12-05T18:42:14Z",
   "intervalo_s": 5,
   "agentes": [
     {
@@ -29,14 +29,14 @@
       "nome": "Jimmy",
       "estado": "ligado",
       "acao": "Jimmy recusou uma foto oficial (fora do padrão)",
-      "em": "2026-12-05T18:20:56Z"
+      "em": "2026-12-05T18:40:48Z"
     },
     {
       "id": "perry",
       "nome": "Perry",
       "estado": "ligado",
-      "acao": "Perry publicou 1 matéria",
-      "em": "2026-12-05T18:20:59Z"
+      "acao": "Perry montou o site (sem mudança)",
+      "em": "2026-12-05T18:30:28Z"
     },
     {
       "id": "krypto",
@@ -120,7 +120,7 @@
       "nome": "Irons",
       "estado": "ligado",
       "acao": "Irons conferiu Metrô de São Paulo (Direto do Metrô e avisos): nada novo",
-      "em": "2026-12-05T18:28:37Z"
+      "em": "2026-12-05T18:41:13Z"
     },
     {
       "id": "natasha",
@@ -138,6 +138,11 @@
     }
   ],
   "eventos": [
+    {
+      "em": "2026-12-05T18:40:48Z",
+      "agente": "jimmy",
+      "texto": "Jimmy recusou uma foto oficial (fora do padrão)"
+    },
     {
       "em": "2026-12-05T18:20:59Z",
       "agente": "perry",
@@ -182,15 +187,10 @@
       "em": "2026-12-05T18:01:37Z",
       "agente": "jimmy",
       "texto": "Jimmy recusou uma foto oficial (fora do padrão)"
-    },
-    {
-      "em": "2026-12-05T18:01:19Z",
-      "agente": "jimmy",
-      "texto": "Jimmy recusou uma foto oficial (fora do padrão)"
     }
   ],
   "hoje": {
-    "coletas": 340,
+    "coletas": 341,
     "itens_novos": 5,
     "textos": 6,
     "aprovadas": 5,
@@ -200,8 +200,8 @@
     "expiradas": 0,
     "quebras": 0,
     "posts_redes": 1,
-    "custo_ia_usd": 0.0323,
-    "custo_ia_brl": 0.17,
+    "custo_ia_usd": 0.0351,
+    "custo_ia_brl": 0.19,
     "no_ar": 109
   },
   "ia": {
@@ -334,7 +334,7 @@
       "anuncios": {},
       "siga_instagram": 0
     },
-    "atualizado_em": "2026-12-05T18:30:59Z",
+    "atualizado_em": "2026-12-05T18:41:59Z",
     "estado": "ok",
     "ativos_agora": 0
   },
@@ -376,6 +376,6 @@
       "estado": "aguardando_permissao",
       "codigo": 10
     },
-    "atualizado_em": "2026-12-05T18:20:59Z"
+    "atualizado_em": "2026-12-05T18:35:59Z"
   }
 }
