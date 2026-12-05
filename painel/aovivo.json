@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "gerado_em": "2026-12-05T12:57:23Z",
+  "gerado_em": "2026-12-05T13:08:48Z",
   "intervalo_s": 5,
   "agentes": [
     {
@@ -21,8 +21,8 @@
       "id": "lex",
       "nome": "Lex",
       "estado": "ligado",
-      "acao": "Lex reconferiu a ficha de uma matéria",
-      "em": "2026-12-05T12:56:09Z"
+      "acao": "Lex aprovou um post",
+      "em": "2026-12-05T13:00:20Z"
     },
     {
       "id": "jimmy",
@@ -35,8 +35,8 @@
       "id": "perry",
       "nome": "Perry",
       "estado": "ligado",
-      "acao": "Perry montou o site (sem mudança)",
-      "em": "2026-12-05T12:42:36Z"
+      "acao": "Perry postou no Instagram e no Facebook",
+      "em": "2026-12-05T13:01:13Z"
     },
     {
       "id": "krypto",
@@ -50,7 +50,7 @@
       "nome": "Lana",
       "estado": "ligado",
       "acao": "Lana conferiu CEUs da Prefeitura (SME): nada novo",
-      "em": "2026-12-05T12:11:06Z"
+      "em": "2026-12-05T12:58:41Z"
     },
     {
       "id": "kara",
@@ -64,14 +64,14 @@
       "nome": "Lucy",
       "estado": "ligado",
       "acao": "Lucy conferiu Bibliotecas municipais (Biblioteca Viva): nada novo",
-      "em": "2026-12-05T12:23:30Z"
+      "em": "2026-12-05T13:05:28Z"
     },
     {
       "id": "jonathan",
       "nome": "Jonathan",
       "estado": "ligado",
       "acao": "Jonathan conferiu Senai SP: nada novo",
-      "em": "2026-12-05T12:15:42Z"
+      "em": "2026-12-05T12:59:32Z"
     },
     {
       "id": "martha",
@@ -85,7 +85,7 @@
       "nome": "Steve",
       "estado": "ligado",
       "acao": "Steve conferiu CEJAM (processos seletivos na Zona Sul): nada novo",
-      "em": "2026-12-05T12:17:16Z"
+      "em": "2026-12-05T13:03:30Z"
     },
     {
       "id": "ron",
@@ -127,17 +127,32 @@
       "nome": "Natasha",
       "estado": "ligado",
       "acao": "Natasha conferiu Motiva Trilhos (ViaQuatro e ViaMobilidade): nada novo",
-      "em": "2026-12-05T12:54:30Z"
+      "em": "2026-12-05T13:07:30Z"
     },
     {
       "id": "nia",
       "nome": "Nia",
       "estado": "ligado",
       "acao": "Nia montou um post",
-      "em": "2026-12-04T22:00:13Z"
+      "em": "2026-12-05T13:00:20Z"
     }
   ],
   "eventos": [
+    {
+      "em": "2026-12-05T13:01:13Z",
+      "agente": "perry",
+      "texto": "Perry postou no Instagram e no Facebook"
+    },
+    {
+      "em": "2026-12-05T13:00:20Z",
+      "agente": "lex",
+      "texto": "Lex aprovou um post"
+    },
+    {
+      "em": "2026-12-05T13:00:20Z",
+      "agente": "nia",
+      "texto": "Nia montou um post"
+    },
     {
       "em": "2026-12-05T11:20:29Z",
       "agente": "perry",
@@ -172,25 +187,10 @@
       "em": "2026-12-05T09:45:21Z",
       "agente": "perry",
       "texto": "Perry tirou 1 do ar"
-    },
-    {
-      "em": "2026-12-05T09:21:48Z",
-      "agente": "perry",
-      "texto": "Perry publicou 1 matéria"
-    },
-    {
-      "em": "2026-12-05T09:21:47Z",
-      "agente": "lex",
-      "texto": "Lex aprovou uma matéria"
-    },
-    {
-      "em": "2026-12-05T09:21:42Z",
-      "agente": "lois",
-      "texto": "Lois escreveu um texto"
     }
   ],
   "hoje": {
-    "coletas": 216,
+    "coletas": 221,
     "itens_novos": 3,
     "textos": 4,
     "aprovadas": 3,
@@ -199,8 +199,8 @@
     "publicadas": 3,
     "expiradas": 0,
     "quebras": 0,
-    "posts_redes": 0,
-    "custo_ia_usd": 0.0087,
+    "posts_redes": 1,
+    "custo_ia_usd": 0.0092,
     "custo_ia_brl": 0.05,
     "no_ar": 107
   },
@@ -210,16 +210,16 @@
   },
   "audiencia": {
     "hoje": {
-      "visitas": 0,
-      "pessoas": 0,
-      "paginas_vistas": 0,
+      "visitas": 4,
+      "pessoas": 4,
+      "paginas_vistas": 4,
       "tempo_medio_s": 0,
-      "rejeicao_pct": 0
+      "rejeicao_pct": 100
     },
     "d7": {
-      "visitas": 7,
-      "pessoas": 7,
-      "paginas_vistas": 7,
+      "visitas": 11,
+      "pessoas": 11,
+      "paginas_vistas": 11,
       "tempo_medio_s": 0,
       "rejeicao_pct": 100
     },
@@ -256,11 +256,15 @@
       },
       {
         "dia": "2026-12-05",
-        "paginas": 0,
-        "visitas": 0
+        "paginas": 4,
+        "visitas": 4
       }
     ],
     "paginas": [
+      {
+        "x": "/agenda/mostra-entre-saberes-e-territorios-na-fabrica-de-cultura-jardim-sao/",
+        "n": 4
+      },
       {
         "x": "/vagas/estagio-em-biologia-no-fundo-municipal-de-saude-no/",
         "n": 4
@@ -277,7 +281,7 @@
     "paises": [
       {
         "x": "US",
-        "n": 4
+        "n": 7
       },
       {
         "x": "SE",
@@ -286,6 +290,10 @@
       {
         "x": "BR",
         "n": 1
+      },
+      {
+        "x": "IE",
+        "n": 1
       }
     ],
     "estados": [],
@@ -293,28 +301,40 @@
     "dispositivos": [
       {
         "x": "desktop",
-        "n": 4
+        "n": 5
       },
       {
         "x": "mobile",
-        "n": 3
+        "n": 5
+      },
+      {
+        "x": "laptop",
+        "n": 1
       }
     ],
     "referencias": [
       {
         "x": "facebook.com",
-        "n": 4
+        "n": 5
       },
       {
         "x": "m.facebook.com",
-        "n": 2
+        "n": 3
+      },
+      {
+        "x": "l.facebook.com",
+        "n": 1
+      },
+      {
+        "x": "lm.facebook.com",
+        "n": 1
       }
     ],
     "cliques": {
       "anuncios": {},
       "siga_instagram": 0
     },
-    "atualizado_em": "2026-12-05T12:56:58Z",
+    "atualizado_em": "2026-12-05T13:07:58Z",
     "estado": "ok",
     "ativos_agora": 0
   },
@@ -323,10 +343,16 @@
     "usuario": "planetazonasul",
     "seguidores": 8,
     "seguindo": 13,
-    "posts": 8,
+    "posts": 9,
     "curtidas": 5,
     "comentarios": 0,
     "ultimos": [
+      {
+        "em": "2026-12-05T13:01:05+0000",
+        "curtidas": 0,
+        "comentarios": 0,
+        "link": "https://www.instagram.com/p/DgkVoBQnPba/"
+      },
       {
         "em": "2026-12-04T22:01:13+0000",
         "curtidas": 0,
@@ -344,18 +370,12 @@
         "curtidas": 0,
         "comentarios": 0,
         "link": "https://www.instagram.com/p/DggDNXyljkJ/"
-      },
-      {
-        "em": "2026-12-03T14:01:08+0000",
-        "curtidas": 0,
-        "comentarios": 0,
-        "link": "https://www.instagram.com/p/DgfS6L5Fpsp/"
       }
     ],
     "insights": {
       "estado": "aguardando_permissao",
       "codigo": 10
     },
-    "atualizado_em": "2026-12-05T12:50:58Z"
+    "atualizado_em": "2026-12-05T13:05:58Z"
   }
 }
