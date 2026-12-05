@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "gerado_em": "2026-12-05T11:08:33Z",
+  "gerado_em": "2026-12-05T11:21:43Z",
   "intervalo_s": 5,
   "agentes": [
     {
@@ -15,28 +15,28 @@
       "nome": "Lois",
       "estado": "ligado",
       "acao": "Lois escreveu um texto",
-      "em": "2026-12-05T09:21:42Z"
+      "em": "2026-12-05T11:14:49Z"
     },
     {
       "id": "lex",
       "nome": "Lex",
       "estado": "ligado",
-      "acao": "Lex reconferiu a ficha de uma matéria",
-      "em": "2026-12-05T11:07:17Z"
+      "acao": "Lex aprovou uma matéria",
+      "em": "2026-12-05T11:14:54Z"
     },
     {
       "id": "jimmy",
       "nome": "Jimmy",
       "estado": "ligado",
       "acao": "Jimmy recusou uma foto oficial (fora do padrão)",
-      "em": "2026-12-05T02:27:49Z"
+      "em": "2026-12-05T11:15:31Z"
     },
     {
       "id": "perry",
       "nome": "Perry",
       "estado": "ligado",
       "acao": "Perry montou o site (sem mudança)",
-      "em": "2026-12-05T10:54:31Z"
+      "em": "2026-12-05T11:07:18Z"
     },
     {
       "id": "krypto",
@@ -56,8 +56,8 @@
       "id": "kara",
       "nome": "Kara",
       "estado": "ligado",
-      "acao": "Kara conferiu Fábricas de Cultura (unidades da Zona Sul): nada novo",
-      "em": "2026-12-05T10:24:30Z"
+      "acao": "Kara conferiu Fábricas de Cultura (unidades da Zona Sul): 1 novo",
+      "em": "2026-12-05T11:14:43Z"
     },
     {
       "id": "lucy",
@@ -71,7 +71,7 @@
       "nome": "Jonathan",
       "estado": "ligado",
       "acao": "Jonathan conferiu Senai SP: nada novo",
-      "em": "2026-12-05T10:30:26Z"
+      "em": "2026-12-05T11:20:51Z"
     },
     {
       "id": "martha",
@@ -106,7 +106,7 @@
       "nome": "Cat",
       "estado": "ligado",
       "acao": "Cat conferiu Prefeitura de São Paulo (notícias de todas as secretarias): nada novo",
-      "em": "2026-12-05T10:23:06Z"
+      "em": "2026-12-05T11:15:06Z"
     },
     {
       "id": "chloe",
@@ -120,14 +120,14 @@
       "nome": "Irons",
       "estado": "ligado",
       "acao": "Irons conferiu Metrô de São Paulo (Direto do Metrô e avisos): nada novo",
-      "em": "2026-12-05T11:07:17Z"
+      "em": "2026-12-05T11:21:13Z"
     },
     {
       "id": "natasha",
       "nome": "Natasha",
       "estado": "ligado",
       "acao": "Natasha conferiu Motiva Trilhos (ViaQuatro e ViaMobilidade): nada novo",
-      "em": "2026-12-05T11:07:19Z"
+      "em": "2026-12-05T11:20:27Z"
     },
     {
       "id": "nia",
@@ -138,6 +138,31 @@
     }
   ],
   "eventos": [
+    {
+      "em": "2026-12-05T11:15:31Z",
+      "agente": "jimmy",
+      "texto": "Jimmy recusou uma foto oficial (fora do padrão)"
+    },
+    {
+      "em": "2026-12-05T11:15:13Z",
+      "agente": "jimmy",
+      "texto": "Jimmy recusou uma foto oficial (fora do padrão)"
+    },
+    {
+      "em": "2026-12-05T11:14:54Z",
+      "agente": "lex",
+      "texto": "Lex aprovou uma matéria"
+    },
+    {
+      "em": "2026-12-05T11:14:49Z",
+      "agente": "lois",
+      "texto": "Lois escreveu um texto"
+    },
+    {
+      "em": "2026-12-05T11:14:43Z",
+      "agente": "kara",
+      "texto": "Kara conferiu Fábricas de Cultura (unidades da Zona Sul): 1 novo"
+    },
     {
       "em": "2026-12-05T09:45:21Z",
       "agente": "perry",
@@ -162,46 +187,21 @@
       "em": "2026-12-05T09:21:35Z",
       "agente": "irons",
       "texto": "Irons conferiu Metrô de São Paulo (Direto do Metrô e avisos): 1 novo"
-    },
-    {
-      "em": "2026-12-05T09:08:52Z",
-      "agente": "perry",
-      "texto": "Perry publicou 1 matéria"
-    },
-    {
-      "em": "2026-12-05T09:08:51Z",
-      "agente": "lex",
-      "texto": "Lex aprovou uma matéria"
-    },
-    {
-      "em": "2026-12-05T09:08:46Z",
-      "agente": "lois",
-      "texto": "Lois escreveu um texto"
-    },
-    {
-      "em": "2026-12-05T09:08:42Z",
-      "agente": "lex",
-      "texto": "Lex devolveu um texto para reescrita"
-    },
-    {
-      "em": "2026-12-05T09:08:37Z",
-      "agente": "lois",
-      "texto": "Lois escreveu um texto"
     }
   ],
   "hoje": {
-    "coletas": 177,
-    "itens_novos": 2,
-    "textos": 3,
-    "aprovadas": 2,
+    "coletas": 182,
+    "itens_novos": 3,
+    "textos": 4,
+    "aprovadas": 3,
     "devolvidas": 1,
     "reprovadas": 0,
     "publicadas": 2,
     "expiradas": 0,
     "quebras": 0,
     "posts_redes": 0,
-    "custo_ia_usd": 0.0023,
-    "custo_ia_brl": 0.01,
+    "custo_ia_usd": 0.0087,
+    "custo_ia_brl": 0.05,
     "no_ar": 106
   },
   "ia": {
@@ -314,7 +314,7 @@
       "anuncios": {},
       "siga_instagram": 0
     },
-    "atualizado_em": "2026-12-05T11:07:58Z",
+    "atualizado_em": "2026-12-05T11:20:58Z",
     "estado": "ok",
     "ativos_agora": 0
   },
@@ -356,6 +356,6 @@
       "estado": "aguardando_permissao",
       "codigo": 10
     },
-    "atualizado_em": "2026-12-05T11:05:58Z"
+    "atualizado_em": "2026-12-05T11:20:58Z"
   }
 }
