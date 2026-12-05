@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "gerado_em": "2026-12-05T09:00:48Z",
+  "gerado_em": "2026-12-05T09:10:08Z",
   "intervalo_s": 5,
   "agentes": [
     {
@@ -15,14 +15,14 @@
       "nome": "Lois",
       "estado": "ligado",
       "acao": "Lois escreveu um texto",
-      "em": "2026-12-05T00:57:58Z"
+      "em": "2026-12-05T09:08:46Z"
     },
     {
       "id": "lex",
       "nome": "Lex",
       "estado": "ligado",
       "acao": "Lex aprovou uma matéria",
-      "em": "2026-12-05T00:58:02Z"
+      "em": "2026-12-05T09:08:51Z"
     },
     {
       "id": "jimmy",
@@ -36,7 +36,7 @@
       "nome": "Perry",
       "estado": "ligado",
       "acao": "Perry montou o site (sem mudança)",
-      "em": "2026-12-05T08:27:07Z"
+      "em": "2026-12-05T08:59:31Z"
     },
     {
       "id": "krypto",
@@ -50,7 +50,7 @@
       "nome": "Lana",
       "estado": "ligado",
       "acao": "Lana conferiu CEUs da Prefeitura (SME): nada novo",
-      "em": "2026-12-05T08:16:14Z"
+      "em": "2026-12-05T09:07:03Z"
     },
     {
       "id": "kara",
@@ -64,7 +64,7 @@
       "nome": "Lucy",
       "estado": "ligado",
       "acao": "Lucy conferiu Bibliotecas municipais (Biblioteca Viva): nada novo",
-      "em": "2026-12-05T08:14:45Z"
+      "em": "2026-12-05T09:03:30Z"
     },
     {
       "id": "jonathan",
@@ -119,15 +119,15 @@
       "id": "irons",
       "nome": "Irons",
       "estado": "ligado",
-      "acao": "Irons conferiu Metrô de São Paulo (Direto do Metrô e avisos): nada novo",
-      "em": "2026-12-05T08:55:19Z"
+      "acao": "Irons conferiu Metrô de São Paulo (Direto do Metrô e avisos): 1 novo",
+      "em": "2026-12-05T09:08:30Z"
     },
     {
       "id": "natasha",
       "nome": "Natasha",
       "estado": "ligado",
       "acao": "Natasha conferiu Motiva Trilhos (ViaQuatro e ViaMobilidade): nada novo",
-      "em": "2026-12-05T08:52:30Z"
+      "em": "2026-12-05T09:05:39Z"
     },
     {
       "id": "nia",
@@ -138,6 +138,31 @@
     }
   ],
   "eventos": [
+    {
+      "em": "2026-12-05T09:08:51Z",
+      "agente": "lex",
+      "texto": "Lex aprovou uma matéria"
+    },
+    {
+      "em": "2026-12-05T09:08:46Z",
+      "agente": "lois",
+      "texto": "Lois escreveu um texto"
+    },
+    {
+      "em": "2026-12-05T09:08:42Z",
+      "agente": "lex",
+      "texto": "Lex devolveu um texto para reescrita"
+    },
+    {
+      "em": "2026-12-05T09:08:37Z",
+      "agente": "lois",
+      "texto": "Lois escreveu um texto"
+    },
+    {
+      "em": "2026-12-05T09:08:30Z",
+      "agente": "irons",
+      "texto": "Irons conferiu Metrô de São Paulo (Direto do Metrô e avisos): 1 novo"
+    },
     {
       "em": "2026-12-05T03:00:37Z",
       "agente": "perry",
@@ -162,46 +187,21 @@
       "em": "2026-12-05T00:59:58Z",
       "agente": "jimmy",
       "texto": "Jimmy recusou uma foto oficial (fora do padrão)"
-    },
-    {
-      "em": "2026-12-05T00:59:48Z",
-      "agente": "jimmy",
-      "texto": "Jimmy recusou uma foto oficial (fora do padrão)"
-    },
-    {
-      "em": "2026-12-05T00:59:31Z",
-      "agente": "jimmy",
-      "texto": "Jimmy recusou uma foto oficial (fora do padrão)"
-    },
-    {
-      "em": "2026-12-05T00:59:03Z",
-      "agente": "jimmy",
-      "texto": "Jimmy recusou uma foto oficial (fora do padrão)"
-    },
-    {
-      "em": "2026-12-05T00:58:50Z",
-      "agente": "jimmy",
-      "texto": "Jimmy recusou uma foto oficial (fora do padrão)"
-    },
-    {
-      "em": "2026-12-05T00:58:38Z",
-      "agente": "jimmy",
-      "texto": "Jimmy recusou uma foto oficial (fora do padrão)"
     }
   ],
   "hoje": {
-    "coletas": 131,
-    "itens_novos": 0,
-    "textos": 0,
-    "aprovadas": 0,
-    "devolvidas": 0,
+    "coletas": 135,
+    "itens_novos": 1,
+    "textos": 2,
+    "aprovadas": 1,
+    "devolvidas": 1,
     "reprovadas": 0,
     "publicadas": 0,
     "expiradas": 0,
     "quebras": 0,
     "posts_redes": 0,
-    "custo_ia_usd": 0,
-    "custo_ia_brl": 0,
+    "custo_ia_usd": 0.0016,
+    "custo_ia_brl": 0.01,
     "no_ar": 105
   },
   "ia": {
@@ -314,7 +314,7 @@
       "anuncios": {},
       "siga_instagram": 0
     },
-    "atualizado_em": "2026-12-05T08:59:58Z",
+    "atualizado_em": "2026-12-05T09:09:58Z",
     "estado": "ok",
     "ativos_agora": 0
   },
@@ -356,6 +356,6 @@
       "estado": "aguardando_permissao",
       "codigo": 10
     },
-    "atualizado_em": "2026-12-05T08:50:58Z"
+    "atualizado_em": "2026-12-05T09:05:58Z"
   }
 }
