@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "gerado_em": "2026-12-05T09:10:08Z",
+  "gerado_em": "2026-12-05T09:23:03Z",
   "intervalo_s": 5,
   "agentes": [
     {
@@ -15,14 +15,14 @@
       "nome": "Lois",
       "estado": "ligado",
       "acao": "Lois escreveu um texto",
-      "em": "2026-12-05T09:08:46Z"
+      "em": "2026-12-05T09:21:42Z"
     },
     {
       "id": "lex",
       "nome": "Lex",
       "estado": "ligado",
       "acao": "Lex aprovou uma matéria",
-      "em": "2026-12-05T09:08:51Z"
+      "em": "2026-12-05T09:21:47Z"
     },
     {
       "id": "jimmy",
@@ -35,8 +35,8 @@
       "id": "perry",
       "nome": "Perry",
       "estado": "ligado",
-      "acao": "Perry montou o site (sem mudança)",
-      "em": "2026-12-05T08:59:31Z"
+      "acao": "Perry publicou 1 matéria",
+      "em": "2026-12-05T09:08:52Z"
     },
     {
       "id": "krypto",
@@ -78,7 +78,7 @@
       "nome": "Martha",
       "estado": "ligado",
       "acao": "Martha conferiu Fundo Social de SP (Escolas de Qualificação): nada novo",
-      "em": "2026-12-05T08:18:30Z"
+      "em": "2026-12-05T09:10:22Z"
     },
     {
       "id": "steve",
@@ -120,14 +120,14 @@
       "nome": "Irons",
       "estado": "ligado",
       "acao": "Irons conferiu Metrô de São Paulo (Direto do Metrô e avisos): 1 novo",
-      "em": "2026-12-05T09:08:30Z"
+      "em": "2026-12-05T09:21:35Z"
     },
     {
       "id": "natasha",
       "nome": "Natasha",
       "estado": "ligado",
       "acao": "Natasha conferiu Motiva Trilhos (ViaQuatro e ViaMobilidade): nada novo",
-      "em": "2026-12-05T09:05:39Z"
+      "em": "2026-12-05T09:19:30Z"
     },
     {
       "id": "nia",
@@ -138,6 +138,26 @@
     }
   ],
   "eventos": [
+    {
+      "em": "2026-12-05T09:21:47Z",
+      "agente": "lex",
+      "texto": "Lex aprovou uma matéria"
+    },
+    {
+      "em": "2026-12-05T09:21:42Z",
+      "agente": "lois",
+      "texto": "Lois escreveu um texto"
+    },
+    {
+      "em": "2026-12-05T09:21:35Z",
+      "agente": "irons",
+      "texto": "Irons conferiu Metrô de São Paulo (Direto do Metrô e avisos): 1 novo"
+    },
+    {
+      "em": "2026-12-05T09:08:52Z",
+      "agente": "perry",
+      "texto": "Perry publicou 1 matéria"
+    },
     {
       "em": "2026-12-05T09:08:51Z",
       "agente": "lex",
@@ -167,42 +187,22 @@
       "em": "2026-12-05T03:00:37Z",
       "agente": "perry",
       "texto": "Perry tirou 7 do ar"
-    },
-    {
-      "em": "2026-12-05T02:27:49Z",
-      "agente": "jimmy",
-      "texto": "Jimmy recusou uma foto oficial (fora do padrão)"
-    },
-    {
-      "em": "2026-12-05T01:05:31Z",
-      "agente": "perry",
-      "texto": "Perry publicou 1 matéria"
-    },
-    {
-      "em": "2026-12-05T01:00:11Z",
-      "agente": "jimmy",
-      "texto": "Jimmy recusou uma foto oficial (fora do padrão)"
-    },
-    {
-      "em": "2026-12-05T00:59:58Z",
-      "agente": "jimmy",
-      "texto": "Jimmy recusou uma foto oficial (fora do padrão)"
     }
   ],
   "hoje": {
-    "coletas": 135,
-    "itens_novos": 1,
-    "textos": 2,
-    "aprovadas": 1,
+    "coletas": 138,
+    "itens_novos": 2,
+    "textos": 3,
+    "aprovadas": 2,
     "devolvidas": 1,
     "reprovadas": 0,
-    "publicadas": 0,
+    "publicadas": 1,
     "expiradas": 0,
     "quebras": 0,
     "posts_redes": 0,
-    "custo_ia_usd": 0.0016,
+    "custo_ia_usd": 0.0023,
     "custo_ia_brl": 0.01,
-    "no_ar": 105
+    "no_ar": 106
   },
   "ia": {
     "ligada": true,
@@ -314,7 +314,7 @@
       "anuncios": {},
       "siga_instagram": 0
     },
-    "atualizado_em": "2026-12-05T09:09:58Z",
+    "atualizado_em": "2026-12-05T09:22:58Z",
     "estado": "ok",
     "ativos_agora": 0
   },
@@ -356,6 +356,6 @@
       "estado": "aguardando_permissao",
       "codigo": 10
     },
-    "atualizado_em": "2026-12-05T09:05:58Z"
+    "atualizado_em": "2026-12-05T09:20:58Z"
   }
 }
