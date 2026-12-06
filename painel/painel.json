@@ -1,11 +1,11 @@
 {
   "v": 1,
-  "gerado_em": "2026-12-06T18:43:02.806Z",
+  "gerado_em": "2026-12-06T18:54:22.544Z",
   "demonstracao": false,
   "local": true,
-  "monitor_atualizado_em": "2026-12-06T18:37:06Z",
+  "monitor_atualizado_em": "2026-12-06T18:47:16Z",
   "monitor_atrasado": false,
-  "ultima_coleta": "2026-12-06T18:34:30.000Z",
+  "ultima_coleta": "2026-12-06T18:42:30.000Z",
   "robos": [
     {
       "id": "ceu-sme",
@@ -26,7 +26,7 @@
       "nome": "Senai SP",
       "estado": "ok",
       "sinal": null,
-      "ultima_coleta": "2026-12-06T17:57:10.000Z"
+      "ultima_coleta": "2026-12-06T18:40:33.000Z"
     },
     {
       "id": "fundo-social-sp",
@@ -40,7 +40,7 @@
       "nome": "Agência SP (Governo do Estado)",
       "estado": "ok",
       "sinal": null,
-      "ultima_coleta": "2026-12-06T17:55:25.000Z"
+      "ultima_coleta": "2026-12-06T18:38:36.000Z"
     },
     {
       "id": "fabricas-cultura",
@@ -82,14 +82,14 @@
       "nome": "Metrô de São Paulo (Direto do Metrô e avisos)",
       "estado": "ok",
       "sinal": null,
-      "ultima_coleta": "2026-12-06T18:28:30.000Z"
+      "ultima_coleta": "2026-12-06T18:42:30.000Z"
     },
     {
       "id": "motiva-trilhos",
       "nome": "Motiva Trilhos (ViaQuatro e ViaMobilidade)",
       "estado": "ok",
       "sinal": null,
-      "ultima_coleta": "2026-12-06T18:28:30.000Z"
+      "ultima_coleta": "2026-12-06T18:42:30.000Z"
     }
   ],
   "capturados_hoje": 4,
@@ -371,9 +371,9 @@
   ],
   "custo": {
     "periodo": "2026-12",
-    "total_brl": 2.9603,
+    "total_brl": 2.9836,
     "itens_publicados": 84,
-    "por_item_brl": 0.03524166666666667
+    "por_item_brl": 0.03551904761904762
   },
   "agentes": [
     {
@@ -394,7 +394,7 @@
       "chefe": "sam",
       "descricao": "Recebe a pauta pelo Telegram, prioriza categorias e bairros, pede ou tira matéria do ar.",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-06T18:42:31.000Z",
+      "ultima_execucao": "2026-12-06T18:52:30.000Z",
       "ultimo_trabalho": "2026-12-01T17:47:07.000Z",
       "limite_min": 10,
       "feitos": [
@@ -418,7 +418,7 @@
       "chefe": "clark",
       "descricao": "Escreve cada matéria a partir do item oficial apurado, sem inventar dado.",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-06T18:40:34.000Z",
+      "ultima_execucao": "2026-12-06T18:50:39.000Z",
       "ultimo_trabalho": "2026-12-06T11:36:27.000Z",
       "limite_min": 20,
       "feitos": [
@@ -446,7 +446,7 @@
       "chefe": "clark",
       "descricao": "Confere a matéria contra a fonte: primeiro por código, depois com IA. Aprova, devolve ou reprova.",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-06T18:40:34.000Z",
+      "ultima_execucao": "2026-12-06T18:50:39.000Z",
       "ultimo_trabalho": "2026-12-06T11:36:33.000Z",
       "limite_min": 20,
       "feitos": [
@@ -478,8 +478,8 @@
       "chefe": "clark",
       "descricao": "Procura a foto oficial ou a foto do local com licença; ilustração só em último caso.",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-06T18:40:34.000Z",
-      "ultimo_trabalho": "2026-12-06T18:42:52.000Z",
+      "ultima_execucao": "2026-12-06T18:50:39.000Z",
+      "ultimo_trabalho": "2026-12-06T18:45:59.000Z",
       "limite_min": 20,
       "feitos": [
         {
@@ -488,13 +488,13 @@
         },
         {
           "rotulo": "recusadas na conferência",
-          "n": 198
+          "n": 200
         }
       ],
       "custo": {
-        "usd": 1.774831,
-        "brl": 9.5841,
-        "chamadas": 324
+        "usd": 1.779142,
+        "brl": 9.6074,
+        "chamadas": 326
       }
     },
     {
@@ -506,13 +506,13 @@
       "chefe": "clark",
       "descricao": "Roda a linha de produção item a item, monta o site e publica.",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-06T18:40:34.000Z",
-      "ultimo_trabalho": "2026-12-06T18:23:50.000Z",
+      "ultima_execucao": "2026-12-06T18:50:39.000Z",
+      "ultimo_trabalho": "2026-12-06T18:43:02.000Z",
       "limite_min": 20,
       "feitos": [
         {
           "rotulo": "voltas da linha",
-          "n": 4790
+          "n": 4794
         },
         {
           "rotulo": "edições com mudança",
@@ -542,8 +542,8 @@
       "chefe": "clark",
       "descricao": "Confere fontes, linha de produção e o próprio sistema a cada poucos minutos; abre o conserto quando algo quebra.",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-06T18:37:06.000Z",
-      "ultimo_trabalho": "2026-12-06T18:37:06.000Z",
+      "ultima_execucao": "2026-12-06T18:47:16.000Z",
+      "ultimo_trabalho": "2026-12-06T18:47:16.000Z",
       "limite_min": 25,
       "feitos": [
         {
@@ -610,13 +610,13 @@
       "fonte_id": "fabricas-cultura",
       "categoria": "agenda",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-06T18:04:43.000Z",
-      "ultimo_trabalho": "2026-12-06T18:04:43.000Z",
+      "ultima_execucao": "2026-12-06T18:47:16.000Z",
+      "ultimo_trabalho": "2026-12-06T18:47:16.000Z",
       "limite_min": 85,
       "feitos": [
         {
           "rotulo": "coletas",
-          "n": 211
+          "n": 212
         },
         {
           "rotulo": "itens novos",
@@ -814,13 +814,13 @@
       "fonte_id": "subprefeituras-zs",
       "categoria": "servicos",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-06T18:09:05.000Z",
-      "ultimo_trabalho": "2026-12-06T18:09:05.000Z",
+      "ultima_execucao": "2026-12-06T18:54:05.000Z",
+      "ultimo_trabalho": "2026-12-06T18:54:05.000Z",
       "limite_min": 85,
       "feitos": [
         {
           "rotulo": "coletas",
-          "n": 210
+          "n": 211
         },
         {
           "rotulo": "itens novos",
@@ -983,7 +983,7 @@
       "tipo": "ia",
       "chefe": "clark",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-06T18:38:33.000Z",
+      "ultima_execucao": "2026-12-06T18:53:32.000Z",
       "ultimo_trabalho": "2026-12-06T13:01:14.000Z",
       "limite_min": 25,
       "feitos": [
@@ -1018,17 +1018,17 @@
   ],
   "ia": {
     "ligada": true,
-    "hoje_usd": 0.032241,
+    "hoje_usd": 0.036552,
     "teto_dia_usd": 5,
-    "mes_usd": 0.5482,
+    "mes_usd": 0.552511,
     "teto_mes_usd": 60
   },
   "custo_total": {
-    "usd": 2.062797,
-    "brl": 11.1391,
-    "chamadas": 904
+    "usd": 2.067108,
+    "brl": 11.1624,
+    "chamadas": 906
   },
-  "agentes_gerado_em": "2026-12-06T18:43:02.000Z",
+  "agentes_gerado_em": "2026-12-06T18:54:22.000Z",
   "cambio_brl_por_usd": 5.4,
   "funcoes": [
     {
