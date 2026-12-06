@@ -24,3 +24,33 @@ if(form){
 }
 
 
+
+// 06/12: joinha, joinha pra baixo e denúncia (endpoint pzs.mobspot.com.br/fb). O voto lembrado fica só neste navegador (localStorage); sem cookie.
+document.querySelectorAll('.feedback').forEach(box=>{
+  const m=box.dataset.fbM,base=box.dataset.fbUrl,msg=box.querySelector('.fb-status'),form=box.querySelector('.fb-form'),area=form.querySelector('textarea'),cont=form.querySelector('.fb-cont'),den=box.querySelector('[data-fb-den]');
+  const KV='pzs-fb:'+m,KD='pzs-fb-den:'+m;
+  const btns=[...box.querySelectorAll('[data-fb-voto]')];
+  const paint=v=>btns.forEach(b=>b.setAttribute('aria-pressed',String(Number(b.dataset.fbVoto)===v)));
+  const post=async(rota,corpo)=>{const r=await fetch(base+rota,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(corpo),credentials:'omit',referrerPolicy:'no-referrer'});if(r.status===429)throw Error('muitas');if(!r.ok)throw Error('falha');return r.json();};
+  let atual=Number(saved(KV))||0;paint(atual);
+  if(saved(KD)){den.disabled=true;den.querySelector('span').textContent='Denúncia enviada';}
+  btns.forEach(b=>b.addEventListener('click',async()=>{
+    const novo=Number(b.dataset.fbVoto)===atual?0:Number(b.dataset.fbVoto),antes=atual;
+    atual=novo;paint(atual);btns.forEach(x=>x.disabled=true);
+    try{await post('/voto',{m,v:novo});save(KV,String(novo));msg.textContent=novo===1?'Obrigado pelo joinha!':novo===-1?'Obrigado por avisar. Se algo está errado, use Denunciar.':'Voto desfeito.';}
+    catch(e){atual=antes;paint(atual);msg.textContent=e.message==='muitas'?'Muitas tentativas hoje. Tente de novo amanhã.':'Não foi possível registrar agora. Tente de novo mais tarde.';}
+    finally{btns.forEach(x=>x.disabled=false);}
+  }));
+  const abrir=on=>{form.hidden=!on;den.setAttribute('aria-expanded',String(on));if(on)area.focus();};
+  den.addEventListener('click',()=>abrir(form.hidden));
+  box.querySelector('[data-fb-cancelar]').addEventListener('click',()=>{abrir(false);den.focus();});
+  area.addEventListener('input',()=>{cont.textContent=area.value.length+'/500';});
+  form.addEventListener('submit',async e=>{
+    e.preventDefault();const t=area.value.trim();
+    if(t.length<5){msg.textContent='Escreva ao menos algumas palavras.';area.focus();return;}
+    const enviar=form.querySelector('.fb-enviar');enviar.disabled=true;
+    try{await post('/denuncia',{m,t});save(KD,String(Date.now()));area.value='';cont.textContent='0/500';abrir(false);den.disabled=true;den.querySelector('span').textContent='Denúncia enviada';msg.textContent='Denúncia recebida. Obrigado: a redação vai conferir. Ela não é publicada.';}
+    catch(e){msg.textContent=e.message==='muitas'?'Muitas tentativas hoje. Tente de novo amanhã.':'Não foi possível enviar agora. Tente de novo mais tarde.';}
+    finally{enviar.disabled=false;}
+  });
+});

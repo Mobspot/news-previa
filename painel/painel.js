@@ -3,6 +3,7 @@
 // 01/12: o bloco ao vivo (agentes agora, audiência, Instagram) se atualiza sozinho a cada 5 s (aovivo.js).
 import {renderPanel,statusText,validPanel} from './render.js';
 import {iniciarAoVivo} from './aovivo.js';
+import {iniciarFeedback} from './feedback.js';
 const byId=id=>document.getElementById(id);
 async function refresh(){
  const status=byId('status'),button=byId('refresh');button.disabled=true;
@@ -14,4 +15,4 @@ async function refresh(){
  }catch{status.textContent='Dados indisponíveis agora. O retrato abaixo é o da última publicação.';}finally{button.disabled=false;}
 }
 byId('refresh').addEventListener('click',refresh);refresh();
-fetch('./config.json',{cache:'no-store'}).then(r=>r.ok?r.json():{}).catch(()=>({})).then(cfg=>{let u=null;try{u=cfg.aovivo_url?new URL(cfg.aovivo_url,location.href):null;if(u&&u.protocol!=='https:'&&u.origin!==location.origin)u=null;}catch{u=null;}window.__aovivo=iniciarAoVivo(byId('aovivo'),u&&u.href);});
+fetch('./config.json',{cache:'no-store'}).then(r=>r.ok?r.json():{}).catch(()=>({})).then(cfg=>{let u=null;try{u=cfg.aovivo_url?new URL(cfg.aovivo_url,location.href):null;if(u&&u.protocol!=='https:'&&u.origin!==location.origin)u=null;}catch{u=null;}window.__aovivo=iniciarAoVivo(byId('aovivo'),u&&u.href);let f=null;try{f=cfg.feedback_url?new URL(cfg.feedback_url,location.href):null;if(f&&f.protocol!=='https:')f=null;}catch{f=null;}window.__feedback=iniciarFeedback(byId('avaliacoes'),byId('denuncias'),f&&f.href.replace(/\/$/,''));});
