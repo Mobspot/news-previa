@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "gerado_em": "2026-12-06T12:45:45Z",
+  "gerado_em": "2026-12-06T13:09:45Z",
   "intervalo_s": 5,
   "agentes": [
     {
@@ -21,8 +21,8 @@
       "id": "lex",
       "nome": "Lex",
       "estado": "ligado",
-      "acao": "Lex reprovou uma matéria",
-      "em": "2026-12-06T11:36:33Z"
+      "acao": "Lex aprovou um post",
+      "em": "2026-12-06T13:00:18Z"
     },
     {
       "id": "jimmy",
@@ -35,8 +35,8 @@
       "id": "perry",
       "nome": "Perry",
       "estado": "ligado",
-      "acao": "Perry montou o site (sem mudança)",
-      "em": "2026-12-06T12:09:33Z"
+      "acao": "Perry postou no Instagram e no Facebook",
+      "em": "2026-12-06T13:01:14Z"
     },
     {
       "id": "krypto",
@@ -50,7 +50,7 @@
       "nome": "Lana",
       "estado": "ligado",
       "acao": "Lana conferiu CEUs da Prefeitura (SME): nada novo",
-      "em": "2026-12-06T12:03:06Z"
+      "em": "2026-12-06T12:47:49Z"
     },
     {
       "id": "kara",
@@ -71,28 +71,28 @@
       "nome": "Jonathan",
       "estado": "ligado",
       "acao": "Jonathan conferiu Senai SP: nada novo",
-      "em": "2026-12-06T12:26:13Z"
+      "em": "2026-12-06T13:07:08Z"
     },
     {
       "id": "martha",
       "nome": "Martha",
       "estado": "ligado",
       "acao": "Martha conferiu Fundo Social de SP (Escolas de Qualificação): nada novo",
-      "em": "2026-12-06T12:09:31Z"
+      "em": "2026-12-06T13:00:50Z"
     },
     {
       "id": "steve",
       "nome": "Steve",
       "estado": "ligado",
       "acao": "Steve conferiu CEJAM (processos seletivos na Zona Sul): nada novo",
-      "em": "2026-12-06T12:11:07Z"
+      "em": "2026-12-06T12:55:19Z"
     },
     {
       "id": "ron",
       "nome": "Ron",
       "estado": "ligado",
       "acao": "Ron conferiu CIEE (estágio e aprendiz na Zona Sul): nada novo",
-      "em": "2026-12-06T12:12:30Z"
+      "em": "2026-12-06T12:53:45Z"
     },
     {
       "id": "pete",
@@ -106,7 +106,7 @@
       "nome": "Cat",
       "estado": "ligado",
       "acao": "Cat conferiu Prefeitura de São Paulo (notícias de todas as secretarias): nada novo",
-      "em": "2026-12-06T12:27:43Z"
+      "em": "2026-12-06T13:09:28Z"
     },
     {
       "id": "chloe",
@@ -120,24 +120,39 @@
       "nome": "Irons",
       "estado": "ligado",
       "acao": "Irons conferiu Metrô de São Paulo (Direto do Metrô e avisos): nada novo",
-      "em": "2026-12-06T12:40:30Z"
+      "em": "2026-12-06T13:08:31Z"
     },
     {
       "id": "natasha",
       "nome": "Natasha",
       "estado": "ligado",
       "acao": "Natasha conferiu Motiva Trilhos (ViaQuatro e ViaMobilidade): nada novo",
-      "em": "2026-12-06T12:39:30Z"
+      "em": "2026-12-06T13:05:38Z"
     },
     {
       "id": "nia",
       "nome": "Nia",
       "estado": "ligado",
       "acao": "Nia montou um post",
-      "em": "2026-12-05T22:00:11Z"
+      "em": "2026-12-06T13:00:18Z"
     }
   ],
   "eventos": [
+    {
+      "em": "2026-12-06T13:01:14Z",
+      "agente": "perry",
+      "texto": "Perry postou no Instagram e no Facebook"
+    },
+    {
+      "em": "2026-12-06T13:00:18Z",
+      "agente": "lex",
+      "texto": "Lex aprovou um post"
+    },
+    {
+      "em": "2026-12-06T13:00:18Z",
+      "agente": "nia",
+      "texto": "Nia montou um post"
+    },
     {
       "em": "2026-12-06T11:36:33Z",
       "agente": "lex",
@@ -172,25 +187,10 @@
       "em": "2026-12-06T11:00:31Z",
       "agente": "perry",
       "texto": "Perry tirou 1 do ar"
-    },
-    {
-      "em": "2026-12-06T10:25:34Z",
-      "agente": "perry",
-      "texto": "Perry publicou 1 matéria"
-    },
-    {
-      "em": "2026-12-06T10:25:33Z",
-      "agente": "lex",
-      "texto": "Lex aprovou uma matéria"
-    },
-    {
-      "em": "2026-12-06T10:25:31Z",
-      "agente": "lois",
-      "texto": "Lois escreveu um texto"
     }
   ],
   "hoje": {
-    "coletas": 212,
+    "coletas": 222,
     "itens_novos": 4,
     "textos": 6,
     "aprovadas": 2,
@@ -199,8 +199,8 @@
     "publicadas": 2,
     "expiradas": 0,
     "quebras": 0,
-    "posts_redes": 0,
-    "custo_ia_usd": 0.008,
+    "posts_redes": 1,
+    "custo_ia_usd": 0.0083,
     "custo_ia_brl": 0.04,
     "no_ar": 102
   },
@@ -210,16 +210,16 @@
   },
   "audiencia": {
     "hoje": {
-      "visitas": 0,
-      "pessoas": 0,
-      "paginas_vistas": 0,
+      "visitas": 3,
+      "pessoas": 3,
+      "paginas_vistas": 3,
       "tempo_medio_s": 0,
-      "rejeicao_pct": 0
+      "rejeicao_pct": 100
     },
     "d7": {
-      "visitas": 16,
-      "pessoas": 16,
-      "paginas_vistas": 16,
+      "visitas": 19,
+      "pessoas": 18,
+      "paginas_vistas": 19,
       "tempo_medio_s": 0,
       "rejeicao_pct": 100
     },
@@ -256,8 +256,8 @@
       },
       {
         "dia": "2026-12-06",
-        "paginas": 0,
-        "visitas": 0
+        "paginas": 3,
+        "visitas": 3
       }
     ],
     "paginas": [
@@ -274,6 +274,10 @@
         "n": 4
       },
       {
+        "x": "/agenda/concerto-de-natal-com-orquestra-e-coro-no-capao/",
+        "n": 3
+      },
+      {
         "x": "/",
         "n": 2
       },
@@ -285,11 +289,11 @@
     "paises": [
       {
         "x": "US",
-        "n": 11
+        "n": 12
       },
       {
         "x": "SE",
-        "n": 3
+        "n": 4
       },
       {
         "x": "BR",
@@ -305,11 +309,11 @@
     "dispositivos": [
       {
         "x": "mobile",
-        "n": 9
+        "n": 10
       },
       {
         "x": "desktop",
-        "n": 5
+        "n": 6
       },
       {
         "x": "laptop",
@@ -319,11 +323,11 @@
     "referencias": [
       {
         "x": "m.facebook.com",
-        "n": 7
+        "n": 8
       },
       {
         "x": "facebook.com",
-        "n": 5
+        "n": 6
       },
       {
         "x": "l.facebook.com",
@@ -338,7 +342,7 @@
       "anuncios": {},
       "siga_instagram": 0
     },
-    "atualizado_em": "2026-12-06T12:45:00Z",
+    "atualizado_em": "2026-12-06T13:09:00Z",
     "estado": "ok",
     "ativos_agora": 0
   },
@@ -347,10 +351,16 @@
     "usuario": "planetazonasul",
     "seguidores": 8,
     "seguindo": 14,
-    "posts": 10,
+    "posts": 11,
     "curtidas": 5,
     "comentarios": 0,
     "ultimos": [
+      {
+        "em": "2026-12-06T13:01:04+0000",
+        "curtidas": 0,
+        "comentarios": 0,
+        "link": "https://www.instagram.com/p/Dgm6ayvjHHt/"
+      },
       {
         "em": "2026-12-05T22:02:02+0000",
         "curtidas": 0,
@@ -368,18 +378,12 @@
         "curtidas": 0,
         "comentarios": 0,
         "link": "https://www.instagram.com/p/DgiupPlmUzz/"
-      },
-      {
-        "em": "2026-12-04T15:02:11+0000",
-        "curtidas": 0,
-        "comentarios": 0,
-        "link": "https://www.instagram.com/p/Dgh-sMjFuil/"
       }
     ],
     "insights": {
       "estado": "aguardando_permissao",
       "codigo": 10
     },
-    "atualizado_em": "2026-12-06T12:36:00Z"
+    "atualizado_em": "2026-12-06T13:06:00Z"
   }
 }
