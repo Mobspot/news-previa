@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "gerado_em": "2026-12-06T16:47:30Z",
+  "gerado_em": "2026-12-06T16:57:10Z",
   "intervalo_s": 5,
   "agentes": [
     {
@@ -29,14 +29,14 @@
       "nome": "Jimmy",
       "estado": "ligado",
       "acao": "Jimmy recusou uma foto oficial (fora do padrão)",
-      "em": "2026-12-06T15:41:25Z"
+      "em": "2026-12-06T16:55:45Z"
     },
     {
       "id": "perry",
       "nome": "Perry",
       "estado": "ligado",
       "acao": "Perry montou o site (sem mudança)",
-      "em": "2026-12-06T16:14:31Z"
+      "em": "2026-12-06T16:46:14Z"
     },
     {
       "id": "krypto",
@@ -50,7 +50,7 @@
       "nome": "Lana",
       "estado": "ligado",
       "acao": "Lana conferiu CEUs da Prefeitura (SME): nada novo",
-      "em": "2026-12-06T16:01:06Z"
+      "em": "2026-12-06T16:51:05Z"
     },
     {
       "id": "kara",
@@ -92,7 +92,7 @@
       "nome": "Ron",
       "estado": "ligado",
       "acao": "Ron conferiu CIEE (estágio e aprendiz na Zona Sul): nada novo",
-      "em": "2026-12-06T16:02:40Z"
+      "em": "2026-12-06T16:56:26Z"
     },
     {
       "id": "pete",
@@ -106,7 +106,7 @@
       "nome": "Cat",
       "estado": "ligado",
       "acao": "Cat conferiu Prefeitura de São Paulo (notícias de todas as secretarias): nada novo",
-      "em": "2026-12-06T16:01:29Z"
+      "em": "2026-12-06T16:56:06Z"
     },
     {
       "id": "chloe",
@@ -120,14 +120,14 @@
       "nome": "Irons",
       "estado": "ligado",
       "acao": "Irons conferiu Metrô de São Paulo (Direto do Metrô e avisos): nada novo",
-      "em": "2026-12-06T16:42:37Z"
+      "em": "2026-12-06T16:56:21Z"
     },
     {
       "id": "natasha",
       "nome": "Natasha",
       "estado": "ligado",
       "acao": "Natasha conferiu Motiva Trilhos (ViaQuatro e ViaMobilidade): nada novo",
-      "em": "2026-12-06T16:40:42Z"
+      "em": "2026-12-06T16:54:30Z"
     },
     {
       "id": "nia",
@@ -138,6 +138,11 @@
     }
   ],
   "eventos": [
+    {
+      "em": "2026-12-06T16:55:45Z",
+      "agente": "jimmy",
+      "texto": "Jimmy recusou uma foto oficial (fora do padrão)"
+    },
     {
       "em": "2026-12-06T15:41:25Z",
       "agente": "jimmy",
@@ -182,15 +187,10 @@
       "em": "2026-12-06T11:36:13Z",
       "agente": "lois",
       "texto": "Lois escreveu um texto"
-    },
-    {
-      "em": "2026-12-06T11:36:05Z",
-      "agente": "cat",
-      "texto": "Cat conferiu Prefeitura de São Paulo (notícias de todas as secretarias): 1 novo"
     }
   ],
   "hoje": {
-    "coletas": 299,
+    "coletas": 304,
     "itens_novos": 4,
     "textos": 6,
     "aprovadas": 2,
@@ -200,8 +200,8 @@
     "expiradas": 0,
     "quebras": 0,
     "posts_redes": 1,
-    "custo_ia_usd": 0.0137,
-    "custo_ia_brl": 0.07,
+    "custo_ia_usd": 0.016,
+    "custo_ia_brl": 0.09,
     "no_ar": 102
   },
   "ia": {
@@ -212,15 +212,15 @@
     "hoje": {
       "visitas": 4,
       "pessoas": 4,
-      "paginas_vistas": 6,
-      "tempo_medio_s": 24,
+      "paginas_vistas": 14,
+      "tempo_medio_s": 178,
       "rejeicao_pct": 75
     },
     "d7": {
       "visitas": 20,
       "pessoas": 19,
-      "paginas_vistas": 22,
-      "tempo_medio_s": 5,
+      "paginas_vistas": 30,
+      "tempo_medio_s": 36,
       "rejeicao_pct": 95
     },
     "serie_7d": [
@@ -256,21 +256,21 @@
       },
       {
         "dia": "2026-12-06",
-        "paginas": 6,
+        "paginas": 14,
         "visitas": 4
       }
     ],
     "paginas": [
+      {
+        "x": "/vagas/estagio-em-biologia-no-fundo-municipal-de-saude-no/",
+        "n": 4
+      },
       {
         "x": "/agenda/mostra-entre-saberes-e-territorios-na-fabrica-de-cultura-jardim-sao/",
         "n": 4
       },
       {
         "x": "/vagas/estagio-administrativo-na-temfer-material-de-construcao-ltda-no-campo/",
-        "n": 4
-      },
-      {
-        "x": "/vagas/estagio-em-biologia-no-fundo-municipal-de-saude-no/",
         "n": 4
       },
       {
@@ -287,6 +287,10 @@
       },
       {
         "x": "/painel/",
+        "n": 1
+      },
+      {
+        "x": "/agenda/",
         "n": 1
       }
     ],
@@ -346,7 +350,7 @@
       "anuncios": {},
       "siga_instagram": 1
     },
-    "atualizado_em": "2026-12-06T16:47:00Z",
+    "atualizado_em": "2026-12-06T16:57:00Z",
     "estado": "ok",
     "ativos_agora": 1
   },
@@ -388,6 +392,6 @@
       "estado": "aguardando_permissao",
       "codigo": 10
     },
-    "atualizado_em": "2026-12-06T16:36:00Z"
+    "atualizado_em": "2026-12-06T16:51:00Z"
   }
 }
