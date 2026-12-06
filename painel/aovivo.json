@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "gerado_em": "2026-12-06T15:19:25Z",
+  "gerado_em": "2026-12-06T15:42:45Z",
   "intervalo_s": 5,
   "agentes": [
     {
@@ -29,14 +29,14 @@
       "nome": "Jimmy",
       "estado": "ligado",
       "acao": "Jimmy recusou uma foto oficial (fora do padrão)",
-      "em": "2026-12-06T15:18:12Z"
+      "em": "2026-12-06T15:41:25Z"
     },
     {
       "id": "perry",
       "nome": "Perry",
       "estado": "ligado",
       "acao": "Perry montou o site (sem mudança)",
-      "em": "2026-12-06T14:46:10Z"
+      "em": "2026-12-06T15:18:12Z"
     },
     {
       "id": "krypto",
@@ -71,7 +71,7 @@
       "nome": "Jonathan",
       "estado": "ligado",
       "acao": "Jonathan conferiu Senai SP: nada novo",
-      "em": "2026-12-06T14:51:33Z"
+      "em": "2026-12-06T15:41:05Z"
     },
     {
       "id": "martha",
@@ -85,7 +85,7 @@
       "nome": "Steve",
       "estado": "ligado",
       "acao": "Steve conferiu CEJAM (processos seletivos na Zona Sul): nada novo",
-      "em": "2026-12-06T14:37:30Z"
+      "em": "2026-12-06T15:26:09Z"
     },
     {
       "id": "ron",
@@ -99,7 +99,7 @@
       "nome": "Pete",
       "estado": "ligado",
       "acao": "Pete conferiu Subprefeituras da Zona Sul (Prefeitura de SP): nada novo",
-      "em": "2026-12-06T14:55:53Z"
+      "em": "2026-12-06T15:38:02Z"
     },
     {
       "id": "cat",
@@ -113,21 +113,21 @@
       "nome": "Chloe",
       "estado": "ligado",
       "acao": "Chloe conferiu Agência SP (Governo do Estado): nada novo",
-      "em": "2026-12-06T14:40:30Z"
+      "em": "2026-12-06T15:33:36Z"
     },
     {
       "id": "irons",
       "nome": "Irons",
       "estado": "ligado",
       "acao": "Irons conferiu Metrô de São Paulo (Direto do Metrô e avisos): nada novo",
-      "em": "2026-12-06T15:08:30Z"
+      "em": "2026-12-06T15:36:09Z"
     },
     {
       "id": "natasha",
       "nome": "Natasha",
       "estado": "ligado",
       "acao": "Natasha conferiu Motiva Trilhos (ViaQuatro e ViaMobilidade): nada novo",
-      "em": "2026-12-06T15:08:30Z"
+      "em": "2026-12-06T15:34:30Z"
     },
     {
       "id": "nia",
@@ -138,6 +138,11 @@
     }
   ],
   "eventos": [
+    {
+      "em": "2026-12-06T15:41:25Z",
+      "agente": "jimmy",
+      "texto": "Jimmy recusou uma foto oficial (fora do padrão)"
+    },
     {
       "em": "2026-12-06T15:18:12Z",
       "agente": "jimmy",
@@ -182,15 +187,10 @@
       "em": "2026-12-06T11:36:05Z",
       "agente": "cat",
       "texto": "Cat conferiu Prefeitura de São Paulo (notícias de todas as secretarias): 1 novo"
-    },
-    {
-      "em": "2026-12-06T11:17:19Z",
-      "agente": "jimmy",
-      "texto": "Jimmy recusou uma foto oficial (fora do padrão)"
     }
   ],
   "hoje": {
-    "coletas": 268,
+    "coletas": 276,
     "itens_novos": 4,
     "textos": 6,
     "aprovadas": 2,
@@ -200,8 +200,8 @@
     "expiradas": 0,
     "quebras": 0,
     "posts_redes": 1,
-    "custo_ia_usd": 0.011,
-    "custo_ia_brl": 0.06,
+    "custo_ia_usd": 0.0137,
+    "custo_ia_brl": 0.07,
     "no_ar": 102
   },
   "ia": {
@@ -342,7 +342,7 @@
       "anuncios": {},
       "siga_instagram": 0
     },
-    "atualizado_em": "2026-12-06T15:19:00Z",
+    "atualizado_em": "2026-12-06T15:42:00Z",
     "estado": "ok",
     "ativos_agora": 0
   },
@@ -384,6 +384,6 @@
       "estado": "aguardando_permissao",
       "codigo": 10
     },
-    "atualizado_em": "2026-12-06T15:06:00Z"
+    "atualizado_em": "2026-12-06T15:36:00Z"
   }
 }
