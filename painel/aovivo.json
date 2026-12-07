@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "gerado_em": "2026-12-07T10:31:46Z",
+  "gerado_em": "2026-12-07T10:46:31Z",
   "intervalo_s": 5,
   "agentes": [
     {
@@ -21,8 +21,8 @@
       "id": "lex",
       "nome": "Lex",
       "estado": "ligado",
-      "acao": "Lex aprovou uma matéria",
-      "em": "2026-12-07T09:51:39Z"
+      "acao": "Lex reconferiu a ficha de uma matéria",
+      "em": "2026-12-07T10:45:18Z"
     },
     {
       "id": "jimmy",
@@ -64,7 +64,7 @@
       "nome": "Lucy",
       "estado": "ligado",
       "acao": "Lucy conferiu Bibliotecas municipais (Biblioteca Viva): nada novo",
-      "em": "2026-12-07T09:51:30Z"
+      "em": "2026-12-07T10:38:30Z"
     },
     {
       "id": "jonathan",
@@ -78,7 +78,7 @@
       "nome": "Martha",
       "estado": "ligado",
       "acao": "Martha conferiu Fundo Social de SP (Escolas de Qualificação): nada novo",
-      "em": "2026-12-07T09:54:30Z"
+      "em": "2026-12-07T10:40:55Z"
     },
     {
       "id": "steve",
@@ -113,21 +113,21 @@
       "nome": "Chloe",
       "estado": "ligado",
       "acao": "Chloe conferiu Agência SP (Governo do Estado): nada novo",
-      "em": "2026-12-07T09:48:36Z"
+      "em": "2026-12-07T10:39:37Z"
     },
     {
       "id": "irons",
       "nome": "Irons",
       "estado": "ligado",
       "acao": "Irons conferiu Metrô de São Paulo (Direto do Metrô e avisos): nada novo",
-      "em": "2026-12-07T10:25:32Z"
+      "em": "2026-12-07T10:39:30Z"
     },
     {
       "id": "natasha",
       "nome": "Natasha",
       "estado": "ligado",
-      "acao": "Natasha conferiu Motiva Trilhos (ViaQuatro e ViaMobilidade): nada novo",
-      "em": "2026-12-07T10:31:18Z"
+      "acao": "Natasha conferiu Motiva Trilhos (ViaQuatro e ViaMobilidade): 1 novo",
+      "em": "2026-12-07T10:45:17Z"
     },
     {
       "id": "nia",
@@ -139,6 +139,11 @@
   ],
   "eventos": [
     {
+      "em": "2026-12-07T10:45:17Z",
+      "agente": "natasha",
+      "texto": "Natasha conferiu Motiva Trilhos (ViaQuatro e ViaMobilidade): 1 novo"
+    },
+    {
       "em": "2026-12-07T10:31:24Z",
       "agente": "perry",
       "texto": "Perry postou no Instagram e no Facebook"
@@ -147,6 +152,11 @@
       "em": "2026-12-07T10:30:41Z",
       "agente": "nia",
       "texto": "Nia montou reel um post"
+    },
+    {
+      "em": "2026-12-07T10:30:32Z",
+      "agente": "perry",
+      "texto": "Perry tirou 1 do ar"
     },
     {
       "em": "2026-12-07T09:51:40Z",
@@ -177,21 +187,11 @@
       "em": "2026-12-07T02:29:48Z",
       "agente": "jimmy",
       "texto": "Jimmy recusou uma foto oficial (fora do padrão)"
-    },
-    {
-      "em": "2026-12-07T01:03:43Z",
-      "agente": "jimmy",
-      "texto": "Jimmy recusou uma foto oficial (fora do padrão)"
-    },
-    {
-      "em": "2026-12-07T01:03:31Z",
-      "agente": "jimmy",
-      "texto": "Jimmy recusou uma foto oficial (fora do padrão)"
     }
   ],
   "hoje": {
-    "coletas": 163,
-    "itens_novos": 1,
+    "coletas": 168,
+    "itens_novos": 2,
     "textos": 1,
     "aprovadas": 1,
     "devolvidas": 0,
@@ -202,7 +202,7 @@
     "posts_redes": 1,
     "custo_ia_usd": 0.0007,
     "custo_ia_brl": 0,
-    "no_ar": 98
+    "no_ar": 97
   },
   "ia": {
     "ligada": true,
@@ -350,7 +350,7 @@
       "anuncios": {},
       "siga_instagram": 1
     },
-    "atualizado_em": "2026-12-07T10:31:01Z",
+    "atualizado_em": "2026-12-07T10:46:01Z",
     "estado": "ok",
     "ativos_agora": 0
   },
@@ -359,10 +359,16 @@
     "usuario": "planetazonasul",
     "seguidores": 8,
     "seguindo": 14,
-    "posts": 12,
+    "posts": 13,
     "curtidas": 5,
     "comentarios": 0,
     "ultimos": [
+      {
+        "em": "2026-12-07T10:31:12+0000",
+        "curtidas": 0,
+        "comentarios": 0,
+        "link": "https://www.instagram.com/reel/DgpOB3rzbSR/"
+      },
       {
         "em": "2026-12-06T22:01:22+0000",
         "curtidas": 0,
@@ -380,18 +386,12 @@
         "curtidas": 0,
         "comentarios": 0,
         "link": "https://www.instagram.com/p/DglTiFKHFoL/"
-      },
-      {
-        "em": "2026-12-05T13:01:05+0000",
-        "curtidas": 0,
-        "comentarios": 0,
-        "link": "https://www.instagram.com/p/DgkVoBQnPba/"
       }
     ],
     "insights": {
       "estado": "aguardando_permissao",
       "codigo": 10
     },
-    "atualizado_em": "2026-12-07T10:21:01Z"
+    "atualizado_em": "2026-12-07T10:36:01Z"
   }
 }
