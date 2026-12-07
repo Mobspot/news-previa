@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "gerado_em": "2026-12-07T18:46:12Z",
+  "gerado_em": "2026-12-07T18:56:47Z",
   "intervalo_s": 5,
   "agentes": [
     {
@@ -29,14 +29,14 @@
       "nome": "Jimmy",
       "estado": "ligado",
       "acao": "Jimmy recusou uma foto oficial (fora do padrão)",
-      "em": "2026-12-07T18:44:46Z"
+      "em": "2026-12-07T18:51:16Z"
     },
     {
       "id": "perry",
       "nome": "Perry",
       "estado": "ligado",
       "acao": "Perry montou o site (sem mudança)",
-      "em": "2026-12-07T18:35:31Z"
+      "em": "2026-12-07T18:44:57Z"
     },
     {
       "id": "krypto",
@@ -57,7 +57,7 @@
       "nome": "Kara",
       "estado": "ligado",
       "acao": "Kara conferiu Fábricas de Cultura (unidades da Zona Sul): nada novo",
-      "em": "2026-12-07T18:05:27Z"
+      "em": "2026-12-07T18:51:17Z"
     },
     {
       "id": "lucy",
@@ -84,15 +84,15 @@
       "id": "steve",
       "nome": "Steve",
       "estado": "ligado",
-      "acao": "Steve conferiu CEJAM (processos seletivos na Zona Sul): nada novo",
-      "em": "2026-12-07T18:07:15Z"
+      "acao": "Steve conferiu CEJAM (processos seletivos na Zona Sul): 3 novos",
+      "em": "2026-12-07T18:56:28Z"
     },
     {
       "id": "ron",
       "nome": "Ron",
       "estado": "ligado",
-      "acao": "Ron conferiu CIEE (estágio e aprendiz na Zona Sul): 3 novos",
-      "em": "2026-12-07T18:05:32Z"
+      "acao": "Ron conferiu CIEE (estágio e aprendiz na Zona Sul): nada novo",
+      "em": "2026-12-07T18:55:20Z"
     },
     {
       "id": "pete",
@@ -120,14 +120,14 @@
       "nome": "Irons",
       "estado": "ligado",
       "acao": "Irons conferiu Metrô de São Paulo (Direto do Metrô e avisos): nada novo",
-      "em": "2026-12-07T18:33:30Z"
+      "em": "2026-12-07T18:46:20Z"
     },
     {
       "id": "natasha",
       "nome": "Natasha",
       "estado": "ligado",
       "acao": "Natasha conferiu Motiva Trilhos (ViaQuatro e ViaMobilidade): nada novo",
-      "em": "2026-12-07T18:44:30Z"
+      "em": "2026-12-07T18:56:45Z"
     },
     {
       "id": "nia",
@@ -138,6 +138,21 @@
     }
   ],
   "eventos": [
+    {
+      "em": "2026-12-07T18:56:28Z",
+      "agente": "steve",
+      "texto": "Steve conferiu CEJAM (processos seletivos na Zona Sul): 3 novos"
+    },
+    {
+      "em": "2026-12-07T18:51:16Z",
+      "agente": "jimmy",
+      "texto": "Jimmy recusou uma foto oficial (fora do padrão)"
+    },
+    {
+      "em": "2026-12-07T18:50:51Z",
+      "agente": "jimmy",
+      "texto": "Jimmy recusou uma foto oficial (fora do padrão)"
+    },
     {
       "em": "2026-12-07T18:44:46Z",
       "agente": "jimmy",
@@ -172,26 +187,11 @@
       "em": "2026-12-07T18:13:47Z",
       "agente": "jimmy",
       "texto": "Jimmy pôs a imagem de uma matéria"
-    },
-    {
-      "em": "2026-12-07T18:13:26Z",
-      "agente": "jimmy",
-      "texto": "Jimmy recusou uma foto oficial (fora do padrão)"
-    },
-    {
-      "em": "2026-12-07T18:12:57Z",
-      "agente": "lex",
-      "texto": "Lex aprovou uma matéria"
-    },
-    {
-      "em": "2026-12-07T18:12:50Z",
-      "agente": "lois",
-      "texto": "Lois escreveu um texto"
     }
   ],
   "hoje": {
-    "coletas": 340,
-    "itens_novos": 8,
+    "coletas": 345,
+    "itens_novos": 11,
     "textos": 8,
     "aprovadas": 7,
     "devolvidas": 1,
@@ -200,8 +200,8 @@
     "expiradas": 0,
     "quebras": 0,
     "posts_redes": 1,
-    "custo_ia_usd": 0.0491,
-    "custo_ia_brl": 0.27,
+    "custo_ia_usd": 0.0559,
+    "custo_ia_brl": 0.3,
     "no_ar": 103
   },
   "ia": {
@@ -350,7 +350,7 @@
       "anuncios": {},
       "siga_instagram": 1
     },
-    "atualizado_em": "2026-12-07T18:46:02Z",
+    "atualizado_em": "2026-12-07T18:56:02Z",
     "estado": "ok",
     "ativos_agora": 0
   },
@@ -392,6 +392,6 @@
       "estado": "aguardando_permissao",
       "codigo": 10
     },
-    "atualizado_em": "2026-12-07T18:36:02Z"
+    "atualizado_em": "2026-12-07T18:51:02Z"
   }
 }
