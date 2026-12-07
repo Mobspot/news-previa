@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "gerado_em": "2026-12-07T19:06:57Z",
+  "gerado_em": "2026-12-07T19:16:47Z",
   "intervalo_s": 5,
   "agentes": [
     {
@@ -35,8 +35,8 @@
       "id": "perry",
       "nome": "Perry",
       "estado": "ligado",
-      "acao": "Perry tirou 1 do ar",
-      "em": "2026-12-07T18:55:34Z"
+      "acao": "Perry publicou 3 matérias",
+      "em": "2026-12-07T19:05:41Z"
     },
     {
       "id": "krypto",
@@ -99,14 +99,14 @@
       "nome": "Pete",
       "estado": "ligado",
       "acao": "Pete conferiu Subprefeituras da Zona Sul (Prefeitura de SP): nada novo",
-      "em": "2026-12-07T18:16:21Z"
+      "em": "2026-12-07T19:10:05Z"
     },
     {
       "id": "cat",
       "nome": "Cat",
       "estado": "ligado",
       "acao": "Cat conferiu Prefeitura de São Paulo (notícias de todas as secretarias): nada novo",
-      "em": "2026-12-07T18:20:06Z"
+      "em": "2026-12-07T19:14:07Z"
     },
     {
       "id": "chloe",
@@ -120,14 +120,14 @@
       "nome": "Irons",
       "estado": "ligado",
       "acao": "Irons conferiu Metrô de São Paulo (Direto do Metrô e avisos): nada novo",
-      "em": "2026-12-07T18:59:39Z"
+      "em": "2026-12-07T19:13:34Z"
     },
     {
       "id": "natasha",
       "nome": "Natasha",
       "estado": "ligado",
       "acao": "Natasha conferiu Motiva Trilhos (ViaQuatro e ViaMobilidade): nada novo",
-      "em": "2026-12-07T18:56:45Z"
+      "em": "2026-12-07T19:09:30Z"
     },
     {
       "id": "nia",
@@ -138,6 +138,11 @@
     }
   ],
   "eventos": [
+    {
+      "em": "2026-12-07T19:05:41Z",
+      "agente": "perry",
+      "texto": "Perry publicou 3 matérias"
+    },
     {
       "em": "2026-12-07T19:00:39Z",
       "agente": "lex",
@@ -182,27 +187,22 @@
       "em": "2026-12-07T18:56:28Z",
       "agente": "steve",
       "texto": "Steve conferiu CEJAM (processos seletivos na Zona Sul): 3 novos"
-    },
-    {
-      "em": "2026-12-07T18:55:34Z",
-      "agente": "perry",
-      "texto": "Perry tirou 1 do ar"
     }
   ],
   "hoje": {
-    "coletas": 346,
+    "coletas": 350,
     "itens_novos": 11,
     "textos": 12,
     "aprovadas": 10,
     "devolvidas": 2,
     "reprovadas": 0,
-    "publicadas": 8,
+    "publicadas": 11,
     "expiradas": 0,
     "quebras": 0,
     "posts_redes": 1,
     "custo_ia_usd": 0.0603,
     "custo_ia_brl": 0.33,
-    "no_ar": 102
+    "no_ar": 105
   },
   "ia": {
     "ligada": true,
@@ -350,7 +350,7 @@
       "anuncios": {},
       "siga_instagram": 1
     },
-    "atualizado_em": "2026-12-07T19:06:02Z",
+    "atualizado_em": "2026-12-07T19:16:02Z",
     "estado": "ok",
     "ativos_agora": 0
   },
