@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "gerado_em": "2026-12-07T21:12:02Z",
+  "gerado_em": "2026-12-07T21:21:57Z",
   "intervalo_s": 5,
   "agentes": [
     {
@@ -15,28 +15,28 @@
       "nome": "Lois",
       "estado": "ligado",
       "acao": "Lois escreveu um texto",
-      "em": "2026-12-07T19:00:33Z"
+      "em": "2026-12-07T21:15:11Z"
     },
     {
       "id": "lex",
       "nome": "Lex",
       "estado": "ligado",
       "acao": "Lex aprovou uma matéria",
-      "em": "2026-12-07T19:00:39Z"
+      "em": "2026-12-07T21:15:18Z"
     },
     {
       "id": "jimmy",
       "nome": "Jimmy",
       "estado": "ligado",
-      "acao": "Jimmy recusou uma foto oficial (fora do padrão)",
-      "em": "2026-12-07T21:10:46Z"
+      "acao": "Jimmy pôs a imagem de uma matéria",
+      "em": "2026-12-07T21:15:55Z"
     },
     {
       "id": "perry",
       "nome": "Perry",
       "estado": "ligado",
       "acao": "Perry montou o site (sem mudança)",
-      "em": "2026-12-07T20:51:12Z"
+      "em": "2026-12-07T21:10:50Z"
     },
     {
       "id": "krypto",
@@ -50,7 +50,7 @@
       "nome": "Lana",
       "estado": "ligado",
       "acao": "Lana conferiu CEUs da Prefeitura (SME): nada novo",
-      "em": "2026-12-07T20:21:08Z"
+      "em": "2026-12-07T21:16:16Z"
     },
     {
       "id": "kara",
@@ -91,8 +91,8 @@
       "id": "ron",
       "nome": "Ron",
       "estado": "ligado",
-      "acao": "Ron conferiu CIEE (estágio e aprendiz na Zona Sul): nada novo",
-      "em": "2026-12-07T20:32:30Z"
+      "acao": "Ron conferiu CIEE (estágio e aprendiz na Zona Sul): 1 novo",
+      "em": "2026-12-07T21:14:49Z"
     },
     {
       "id": "pete",
@@ -120,14 +120,14 @@
       "nome": "Irons",
       "estado": "ligado",
       "acao": "Irons conferiu Metrô de São Paulo (Direto do Metrô e avisos): nada novo",
-      "em": "2026-12-07T21:00:26Z"
+      "em": "2026-12-07T21:13:30Z"
     },
     {
       "id": "natasha",
       "nome": "Natasha",
       "estado": "ligado",
       "acao": "Natasha conferiu Motiva Trilhos (ViaQuatro e ViaMobilidade): nada novo",
-      "em": "2026-12-07T21:08:30Z"
+      "em": "2026-12-07T21:20:43Z"
     },
     {
       "id": "nia",
@@ -138,6 +138,41 @@
     }
   ],
   "eventos": [
+    {
+      "em": "2026-12-07T21:15:55Z",
+      "agente": "jimmy",
+      "texto": "Jimmy pôs a imagem de uma matéria"
+    },
+    {
+      "em": "2026-12-07T21:15:39Z",
+      "agente": "jimmy",
+      "texto": "Jimmy recusou uma foto oficial (fora do padrão)"
+    },
+    {
+      "em": "2026-12-07T21:15:18Z",
+      "agente": "lex",
+      "texto": "Lex aprovou uma matéria"
+    },
+    {
+      "em": "2026-12-07T21:15:11Z",
+      "agente": "lois",
+      "texto": "Lois escreveu um texto"
+    },
+    {
+      "em": "2026-12-07T21:15:05Z",
+      "agente": "lex",
+      "texto": "Lex devolveu um texto para reescrita"
+    },
+    {
+      "em": "2026-12-07T21:14:56Z",
+      "agente": "lois",
+      "texto": "Lois escreveu um texto"
+    },
+    {
+      "em": "2026-12-07T21:14:49Z",
+      "agente": "ron",
+      "texto": "Ron conferiu CIEE (estágio e aprendiz na Zona Sul): 1 novo"
+    },
     {
       "em": "2026-12-07T21:10:46Z",
       "agente": "jimmy",
@@ -152,56 +187,21 @@
       "em": "2026-12-07T20:51:00Z",
       "agente": "jimmy",
       "texto": "Jimmy recusou uma foto oficial (fora do padrão)"
-    },
-    {
-      "em": "2026-12-07T20:00:35Z",
-      "agente": "perry",
-      "texto": "Perry tirou 1 do ar"
-    },
-    {
-      "em": "2026-12-07T19:37:25Z",
-      "agente": "jimmy",
-      "texto": "Jimmy recusou uma foto oficial (fora do padrão)"
-    },
-    {
-      "em": "2026-12-07T19:15:34Z",
-      "agente": "perry",
-      "texto": "Perry tirou 2 do ar"
-    },
-    {
-      "em": "2026-12-07T19:05:41Z",
-      "agente": "perry",
-      "texto": "Perry publicou 3 matérias"
-    },
-    {
-      "em": "2026-12-07T19:00:39Z",
-      "agente": "lex",
-      "texto": "Lex aprovou uma matéria"
-    },
-    {
-      "em": "2026-12-07T19:00:33Z",
-      "agente": "lois",
-      "texto": "Lois escreveu um texto"
-    },
-    {
-      "em": "2026-12-07T19:00:25Z",
-      "agente": "lex",
-      "texto": "Lex devolveu um texto para reescrita"
     }
   ],
   "hoje": {
-    "coletas": 390,
-    "itens_novos": 11,
-    "textos": 12,
-    "aprovadas": 10,
-    "devolvidas": 2,
+    "coletas": 394,
+    "itens_novos": 12,
+    "textos": 14,
+    "aprovadas": 11,
+    "devolvidas": 3,
     "reprovadas": 0,
     "publicadas": 11,
     "expiradas": 0,
     "quebras": 0,
     "posts_redes": 1,
-    "custo_ia_usd": 0.0701,
-    "custo_ia_brl": 0.38,
+    "custo_ia_usd": 0.0761,
+    "custo_ia_brl": 0.41,
     "no_ar": 102
   },
   "ia": {
@@ -350,7 +350,7 @@
       "anuncios": {},
       "siga_instagram": 1
     },
-    "atualizado_em": "2026-12-07T21:12:02Z",
+    "atualizado_em": "2026-12-07T21:21:02Z",
     "estado": "ok",
     "ativos_agora": 0
   },
@@ -392,6 +392,6 @@
       "estado": "aguardando_permissao",
       "codigo": 10
     },
-    "atualizado_em": "2026-12-07T21:06:02Z"
+    "atualizado_em": "2026-12-07T21:21:02Z"
   }
 }
