@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "gerado_em": "2026-12-07T03:00:37.213Z",
+  "gerado_em": "2026-12-07T03:09:31.893Z",
   "demonstracao": false,
   "local": true,
   "monitor_atualizado_em": "2026-12-07T03:00:24Z",
@@ -229,6 +229,13 @@
   "previa_publica": true,
   "acoes": [
     {
+      "em": "2026-12-07T03:00:37.213Z",
+      "acao": "expirou",
+      "fonte": "Publicador do portal",
+      "quantidade": 5,
+      "agente": "Perry"
+    },
+    {
       "em": "2026-12-06T20:35:31.417Z",
       "acao": "expirou",
       "fonte": "Publicador do portal",
@@ -360,13 +367,6 @@
       "fonte": "Imagem",
       "agente": "Jimmy",
       "quantidade": 1
-    },
-    {
-      "em": "2026-12-06T03:17:47.081Z",
-      "acao": "aprovou",
-      "fonte": "Revisão",
-      "agente": "Lex",
-      "quantidade": 1
     }
   ],
   "custo": {
@@ -394,7 +394,7 @@
       "chefe": "sam",
       "descricao": "Recebe a pauta pelo Telegram, prioriza categorias e bairros, pede ou tira matéria do ar.",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-07T02:59:30.000Z",
+      "ultima_execucao": "2026-12-07T03:08:30.000Z",
       "ultimo_trabalho": "2026-12-01T17:47:07.000Z",
       "limite_min": 10,
       "feitos": [
@@ -418,7 +418,7 @@
       "chefe": "clark",
       "descricao": "Escreve cada matéria a partir do item oficial apurado, sem inventar dado.",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-07T02:55:33.000Z",
+      "ultima_execucao": "2026-12-07T03:08:31.000Z",
       "ultimo_trabalho": "2026-12-06T19:08:47.000Z",
       "limite_min": 20,
       "feitos": [
@@ -446,7 +446,7 @@
       "chefe": "clark",
       "descricao": "Confere a matéria contra a fonte: primeiro por código, depois com IA. Aprova, devolve ou reprova.",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-07T02:55:33.000Z",
+      "ultima_execucao": "2026-12-07T03:08:31.000Z",
       "ultimo_trabalho": "2026-12-06T20:00:23.000Z",
       "limite_min": 20,
       "feitos": [
@@ -478,7 +478,7 @@
       "chefe": "clark",
       "descricao": "Procura a foto oficial ou a foto do local com licença; ilustração só em último caso.",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-07T02:55:33.000Z",
+      "ultima_execucao": "2026-12-07T03:08:31.000Z",
       "ultimo_trabalho": "2026-12-07T02:29:48.000Z",
       "limite_min": 20,
       "feitos": [
@@ -506,17 +506,17 @@
       "chefe": "clark",
       "descricao": "Roda a linha de produção item a item, monta o site e publica.",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-07T02:55:33.000Z",
-      "ultimo_trabalho": "2026-12-07T02:29:49.000Z",
+      "ultima_execucao": "2026-12-07T03:08:31.000Z",
+      "ultimo_trabalho": "2026-12-07T03:00:37.000Z",
       "limite_min": 20,
       "feitos": [
         {
           "rotulo": "voltas da linha",
-          "n": 5033
+          "n": 5039
         },
         {
           "rotulo": "edições com mudança",
-          "n": 82
+          "n": 83
         },
         {
           "rotulo": "entraram no ar",
@@ -524,7 +524,7 @@
         },
         {
           "rotulo": "no ar agora",
-          "n": 102
+          "n": 97
         }
       ],
       "custo": {
@@ -746,13 +746,13 @@
       "fonte_id": "cejam",
       "categoria": "vagas",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-07T02:22:30.000Z",
-      "ultimo_trabalho": "2026-12-07T02:22:30.000Z",
+      "ultima_execucao": "2026-12-07T03:08:30.000Z",
+      "ultimo_trabalho": "2026-12-07T03:08:30.000Z",
       "limite_min": 85,
       "feitos": [
         {
           "rotulo": "coletas",
-          "n": 215
+          "n": 216
         },
         {
           "rotulo": "itens novos",
@@ -780,13 +780,13 @@
       "fonte_id": "ciee",
       "categoria": "vagas",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-07T02:22:30.000Z",
-      "ultimo_trabalho": "2026-12-07T02:22:30.000Z",
+      "ultima_execucao": "2026-12-07T03:08:30.000Z",
+      "ultimo_trabalho": "2026-12-07T03:08:30.000Z",
       "limite_min": 85,
       "feitos": [
         {
           "rotulo": "coletas",
-          "n": 213
+          "n": 214
         },
         {
           "rotulo": "itens novos",
@@ -917,13 +917,13 @@
       "fonte_id": "metro-sp",
       "categoria": "mobilidade",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-07T02:53:35.000Z",
-      "ultimo_trabalho": "2026-12-07T02:53:35.000Z",
+      "ultima_execucao": "2026-12-07T03:07:30.000Z",
+      "ultimo_trabalho": "2026-12-07T03:07:30.000Z",
       "limite_min": 42,
       "feitos": [
         {
           "rotulo": "coletas",
-          "n": 686
+          "n": 687
         },
         {
           "rotulo": "itens novos",
@@ -952,13 +952,13 @@
       "fonte_id": "motiva-trilhos",
       "categoria": "mobilidade",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-07T02:52:30.000Z",
-      "ultimo_trabalho": "2026-12-07T02:52:30.000Z",
+      "ultima_execucao": "2026-12-07T03:06:30.000Z",
+      "ultimo_trabalho": "2026-12-07T03:06:30.000Z",
       "limite_min": 42,
       "feitos": [
         {
           "rotulo": "coletas",
-          "n": 687
+          "n": 688
         },
         {
           "rotulo": "itens novos",
@@ -983,7 +983,7 @@
       "tipo": "ia",
       "chefe": "clark",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-07T02:54:32.000Z",
+      "ultima_execucao": "2026-12-07T03:01:50.000Z",
       "ultimo_trabalho": "2026-12-06T22:01:42.000Z",
       "limite_min": 25,
       "feitos": [
@@ -1028,7 +1028,7 @@
     "brl": 11.2986,
     "chamadas": 917
   },
-  "agentes_gerado_em": "2026-12-07T03:00:36.000Z",
+  "agentes_gerado_em": "2026-12-07T03:09:31.000Z",
   "cambio_brl_por_usd": 5.4,
   "funcoes": [
     {
@@ -1106,57 +1106,57 @@
     }
   ],
   "mobilidade": {
-    "atualizado_em": "2026-12-07T02:52:30.000Z",
+    "atualizado_em": "2026-12-07T03:06:30.000Z",
     "linhas": [
       {
         "numero": "1",
         "nome": "Azul",
-        "status": "Operação Normal",
+        "status": "Operação Encerrada",
         "descricao": "Situação Normal",
         "cor": "#0455A1",
-        "nivel": "normal",
+        "nivel": "encerrada",
         "operador": "Metrô de São Paulo",
-        "lida_em": "2026-12-07T02:53:30.000Z"
+        "lida_em": "2026-12-07T03:07:30.000Z"
       },
       {
         "numero": "2",
         "nome": "Verde",
-        "status": "Operação Normal",
+        "status": "Operação Encerrada",
         "descricao": "Situação Normal",
         "cor": "#007E5E",
-        "nivel": "normal",
+        "nivel": "encerrada",
         "operador": "Metrô de São Paulo",
-        "lida_em": "2026-12-07T02:53:30.000Z"
+        "lida_em": "2026-12-07T03:07:30.000Z"
       },
       {
         "numero": "4",
         "nome": "Amarela",
-        "status": "Operação Normal",
-        "descricao": null,
+        "status": "Operação Especial",
+        "descricao": "Estações Luz, República, Paulista e Pinheiros operam 24h para transferências. As demais estações operam apenas para desembarque.",
         "cor": "#FCC540",
-        "nivel": "normal",
+        "nivel": "especial",
         "operador": "ViaQuatro (Motiva)",
-        "lida_em": "2026-12-07T02:52:30.000Z"
+        "lida_em": "2026-12-07T03:06:30.000Z"
       },
       {
         "numero": "5",
         "nome": "Lilás",
-        "status": "Operação Normal",
-        "descricao": null,
+        "status": "Operação Especial",
+        "descricao": "Estações Santo Amaro, Santa Cruz e Chácara Klabin operam 24h para transferências. As demais estações operam apenas para desembarque.",
         "cor": "#9B3894",
-        "nivel": "normal",
+        "nivel": "especial",
         "operador": "ViaMobilidade (Motiva)",
-        "lida_em": "2026-12-07T02:52:30.000Z"
+        "lida_em": "2026-12-07T03:06:30.000Z"
       },
       {
         "numero": "9",
         "nome": "Esmeralda",
-        "status": "Operação Normal",
-        "descricao": null,
+        "status": "Operação Especial",
+        "descricao": "Devido ao evento Primavera Sound, a Estação Autódromo funciona 24 horas; as estações Santo Amaro e Pinheiros operam para transferências, e as demais estações fi",
         "cor": "#01A9A7",
-        "nivel": "normal",
+        "nivel": "especial",
         "operador": "ViaMobilidade (Motiva)",
-        "lida_em": "2026-12-07T02:52:30.000Z"
+        "lida_em": "2026-12-07T03:06:30.000Z"
       },
       {
         "numero": "17",
@@ -1166,7 +1166,7 @@
         "cor": "#D58405",
         "nivel": "encerrada",
         "operador": "Metrô de São Paulo",
-        "lida_em": "2026-12-07T02:53:30.000Z"
+        "lida_em": "2026-12-07T03:07:30.000Z"
       }
     ],
     "alertas": 0
