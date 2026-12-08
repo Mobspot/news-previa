@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "gerado_em": "2026-12-08T19:28:21Z",
+  "gerado_em": "2026-12-08T19:42:21Z",
   "intervalo_s": 5,
   "agentes": [
     {
@@ -29,14 +29,14 @@
       "nome": "Jimmy",
       "estado": "ligado",
       "acao": "Jimmy recusou uma foto oficial (fora do padrão)",
-      "em": "2026-12-08T18:51:43Z"
+      "em": "2026-12-08T19:41:02Z"
     },
     {
       "id": "perry",
       "nome": "Perry",
       "estado": "ligado",
       "acao": "Perry montou o site (sem mudança)",
-      "em": "2026-12-08T18:55:20Z"
+      "em": "2026-12-08T19:27:06Z"
     },
     {
       "id": "krypto",
@@ -50,7 +50,7 @@
       "nome": "Lana",
       "estado": "ligado",
       "acao": "Lana conferiu CEUs da Prefeitura (SME): nada novo",
-      "em": "2026-12-08T18:51:06Z"
+      "em": "2026-12-08T19:36:05Z"
     },
     {
       "id": "kara",
@@ -64,7 +64,7 @@
       "nome": "Lucy",
       "estado": "ligado",
       "acao": "Lucy conferiu Bibliotecas municipais (Biblioteca Viva): nada novo",
-      "em": "2026-12-08T18:46:26Z"
+      "em": "2026-12-08T19:30:22Z"
     },
     {
       "id": "jonathan",
@@ -113,21 +113,21 @@
       "nome": "Chloe",
       "estado": "ligado",
       "acao": "Chloe conferiu Agência SP (Governo do Estado): nada novo",
-      "em": "2026-12-08T18:49:36Z"
+      "em": "2026-12-08T19:32:36Z"
     },
     {
       "id": "irons",
       "nome": "Irons",
       "estado": "ligado",
       "acao": "Irons conferiu Metrô de São Paulo (Direto do Metrô e avisos): nada novo",
-      "em": "2026-12-08T19:21:34Z"
+      "em": "2026-12-08T19:34:35Z"
     },
     {
       "id": "natasha",
       "nome": "Natasha",
       "estado": "ligado",
       "acao": "Natasha conferiu Motiva Trilhos (ViaQuatro e ViaMobilidade): nada novo",
-      "em": "2026-12-08T19:20:30Z"
+      "em": "2026-12-08T19:34:30Z"
     },
     {
       "id": "nia",
@@ -138,6 +138,11 @@
     }
   ],
   "eventos": [
+    {
+      "em": "2026-12-08T19:41:02Z",
+      "agente": "jimmy",
+      "texto": "Jimmy recusou uma foto oficial (fora do padrão)"
+    },
     {
       "em": "2026-12-08T18:51:43Z",
       "agente": "jimmy",
@@ -182,15 +187,10 @@
       "em": "2026-12-08T18:07:22Z",
       "agente": "jimmy",
       "texto": "Jimmy recusou uma foto oficial (fora do padrão)"
-    },
-    {
-      "em": "2026-12-08T17:08:25Z",
-      "agente": "jimmy",
-      "texto": "Jimmy recusou uma foto oficial (fora do padrão)"
     }
   ],
   "hoje": {
-    "coletas": 355,
+    "coletas": 360,
     "itens_novos": 10,
     "textos": 19,
     "aprovadas": 6,
@@ -200,8 +200,8 @@
     "expiradas": 0,
     "quebras": 0,
     "posts_redes": 2,
-    "custo_ia_usd": 0.0773,
-    "custo_ia_brl": 0.42,
+    "custo_ia_usd": 0.0794,
+    "custo_ia_brl": 0.43,
     "no_ar": 105
   },
   "ia": {
@@ -210,17 +210,17 @@
   },
   "audiencia": {
     "hoje": {
-      "visitas": 9,
-      "pessoas": 9,
-      "paginas_vistas": 15,
-      "tempo_medio_s": 29,
-      "rejeicao_pct": 56
+      "visitas": 10,
+      "pessoas": 10,
+      "paginas_vistas": 23,
+      "tempo_medio_s": 84,
+      "rejeicao_pct": 60
     },
     "d7": {
-      "visitas": 46,
-      "pessoas": 42,
-      "paginas_vistas": 67,
-      "tempo_medio_s": 24,
+      "visitas": 47,
+      "pessoas": 43,
+      "paginas_vistas": 75,
+      "tempo_medio_s": 36,
       "rejeicao_pct": 83
     },
     "serie_7d": [
@@ -256,14 +256,14 @@
       },
       {
         "dia": "2026-12-08",
-        "paginas": 15,
-        "visitas": 9
+        "paginas": 23,
+        "visitas": 10
       }
     ],
     "paginas": [
       {
         "x": "/",
-        "n": 17
+        "n": 18
       },
       {
         "x": "/painel/",
@@ -286,7 +286,7 @@
         "n": 3
       },
       {
-        "x": "/vagas/estagio-em-educacao-na-graded-na-vila/",
+        "x": "/agenda/",
         "n": 2
       },
       {
@@ -297,7 +297,7 @@
     "paises": [
       {
         "x": "US",
-        "n": 20
+        "n": 21
       },
       {
         "x": "BR",
@@ -329,7 +329,7 @@
       },
       {
         "x": "laptop",
-        "n": 4
+        "n": 5
       }
     ],
     "referencias": [
@@ -358,9 +358,9 @@
       "anuncios": {},
       "siga_instagram": 1
     },
-    "atualizado_em": "2026-12-08T19:27:31Z",
+    "atualizado_em": "2026-12-08T19:41:31Z",
     "estado": "ok",
-    "ativos_agora": 1
+    "ativos_agora": 0
   },
   "instagram": {
     "estado": "ok",
@@ -400,6 +400,6 @@
       "estado": "aguardando_permissao",
       "codigo": 10
     },
-    "atualizado_em": "2026-12-08T19:19:31Z"
+    "atualizado_em": "2026-12-08T19:34:31Z"
   }
 }
