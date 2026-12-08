@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "gerado_em": "2026-12-08T14:57:31Z",
+  "gerado_em": "2026-12-08T15:11:41Z",
   "intervalo_s": 5,
   "agentes": [
     {
@@ -21,22 +21,22 @@
       "id": "lex",
       "nome": "Lex",
       "estado": "ligado",
-      "acao": "Lex aprovou uma matéria",
-      "em": "2026-12-08T14:56:02Z"
+      "acao": "Lex aprovou um post",
+      "em": "2026-12-08T15:00:29Z"
     },
     {
       "id": "jimmy",
       "nome": "Jimmy",
       "estado": "ligado",
       "acao": "Jimmy recusou uma foto oficial (fora do padrão)",
-      "em": "2026-12-08T14:56:18Z"
+      "em": "2026-12-08T14:58:13Z"
     },
     {
       "id": "perry",
       "nome": "Perry",
       "estado": "ligado",
-      "acao": "Perry montou o site (sem mudança)",
-      "em": "2026-12-08T14:45:19Z"
+      "acao": "Perry postou no Instagram e no Facebook",
+      "em": "2026-12-08T15:01:37Z"
     },
     {
       "id": "krypto",
@@ -64,21 +64,21 @@
       "nome": "Lucy",
       "estado": "ligado",
       "acao": "Lucy conferiu Bibliotecas municipais (Biblioteca Viva): nada novo",
-      "em": "2026-12-08T14:03:30Z"
+      "em": "2026-12-08T14:58:03Z"
     },
     {
       "id": "jonathan",
       "nome": "Jonathan",
       "estado": "ligado",
       "acao": "Jonathan conferiu Senai SP: nada novo",
-      "em": "2026-12-08T14:15:19Z"
+      "em": "2026-12-08T15:10:25Z"
     },
     {
       "id": "martha",
       "nome": "Martha",
       "estado": "ligado",
-      "acao": "Martha conferiu Fundo Social de SP (Escolas de Qualificação): 1 novo",
-      "em": "2026-12-08T14:11:16Z"
+      "acao": "Martha conferiu Fundo Social de SP (Escolas de Qualificação): nada novo",
+      "em": "2026-12-08T15:00:25Z"
     },
     {
       "id": "steve",
@@ -106,38 +106,63 @@
       "nome": "Cat",
       "estado": "ligado",
       "acao": "Cat conferiu Prefeitura de São Paulo (notícias de todas as secretarias): nada novo",
-      "em": "2026-12-08T14:12:07Z"
+      "em": "2026-12-08T15:03:06Z"
     },
     {
       "id": "chloe",
       "nome": "Chloe",
       "estado": "ligado",
       "acao": "Chloe conferiu Agência SP (Governo do Estado): nada novo",
-      "em": "2026-12-08T14:10:41Z"
+      "em": "2026-12-08T15:00:15Z"
     },
     {
       "id": "irons",
       "nome": "Irons",
       "estado": "ligado",
       "acao": "Irons conferiu Metrô de São Paulo (Direto do Metrô e avisos): nada novo",
-      "em": "2026-12-08T14:56:23Z"
+      "em": "2026-12-08T15:10:45Z"
     },
     {
       "id": "natasha",
       "nome": "Natasha",
       "estado": "ligado",
       "acao": "Natasha conferiu Motiva Trilhos (ViaQuatro e ViaMobilidade): nada novo",
-      "em": "2026-12-08T14:52:30Z"
+      "em": "2026-12-08T15:06:30Z"
     },
     {
       "id": "nia",
       "nome": "Nia",
       "estado": "ligado",
-      "acao": "Nia montou reel um post",
-      "em": "2026-12-08T10:30:37Z"
+      "acao": "Nia montou um post",
+      "em": "2026-12-08T15:00:29Z"
     }
   ],
   "eventos": [
+    {
+      "em": "2026-12-08T15:01:37Z",
+      "agente": "perry",
+      "texto": "Perry postou no Instagram e no Facebook"
+    },
+    {
+      "em": "2026-12-08T15:00:29Z",
+      "agente": "lex",
+      "texto": "Lex aprovou um post"
+    },
+    {
+      "em": "2026-12-08T15:00:29Z",
+      "agente": "nia",
+      "texto": "Nia montou um post"
+    },
+    {
+      "em": "2026-12-08T14:58:13Z",
+      "agente": "jimmy",
+      "texto": "Jimmy recusou uma foto oficial (fora do padrão)"
+    },
+    {
+      "em": "2026-12-08T14:56:18Z",
+      "agente": "perry",
+      "texto": "Perry publicou 1 matéria"
+    },
     {
       "em": "2026-12-08T14:56:18Z",
       "agente": "jimmy",
@@ -162,47 +187,22 @@
       "em": "2026-12-08T14:55:42Z",
       "agente": "lois",
       "texto": "Lois escreveu um texto"
-    },
-    {
-      "em": "2026-12-08T14:55:32Z",
-      "agente": "kara",
-      "texto": "Kara conferiu Fábricas de Cultura (unidades da Zona Sul): 1 novo"
-    },
-    {
-      "em": "2026-12-08T14:36:38Z",
-      "agente": "lex",
-      "texto": "Lex reprovou uma matéria"
-    },
-    {
-      "em": "2026-12-08T14:36:38Z",
-      "agente": "lois",
-      "texto": "Lois escreveu um texto"
-    },
-    {
-      "em": "2026-12-08T14:36:29Z",
-      "agente": "lex",
-      "texto": "Lex devolveu um texto para reescrita"
-    },
-    {
-      "em": "2026-12-08T14:36:29Z",
-      "agente": "lois",
-      "texto": "Lois escreveu um texto"
     }
   ],
   "hoje": {
-    "coletas": 259,
+    "coletas": 266,
     "itens_novos": 7,
     "textos": 14,
     "aprovadas": 4,
     "devolvidas": 6,
     "reprovadas": 4,
-    "publicadas": 3,
+    "publicadas": 4,
     "expiradas": 0,
     "quebras": 0,
-    "posts_redes": 1,
-    "custo_ia_usd": 0.0209,
-    "custo_ia_brl": 0.11,
-    "no_ar": 102
+    "posts_redes": 2,
+    "custo_ia_usd": 0.0238,
+    "custo_ia_brl": 0.13,
+    "no_ar": 103
   },
   "ia": {
     "ligada": true,
@@ -210,18 +210,18 @@
   },
   "audiencia": {
     "hoje": {
-      "visitas": 3,
-      "pessoas": 3,
-      "paginas_vistas": 4,
-      "tempo_medio_s": 20,
+      "visitas": 6,
+      "pessoas": 6,
+      "paginas_vistas": 10,
+      "tempo_medio_s": 18,
       "rejeicao_pct": 67
     },
     "d7": {
-      "visitas": 40,
-      "pessoas": 37,
-      "paginas_vistas": 56,
+      "visitas": 43,
+      "pessoas": 39,
+      "paginas_vistas": 62,
       "tempo_medio_s": 23,
-      "rejeicao_pct": 88
+      "rejeicao_pct": 86
     },
     "serie_7d": [
       {
@@ -256,8 +256,8 @@
       },
       {
         "dia": "2026-12-08",
-        "paginas": 4,
-        "visitas": 3
+        "paginas": 10,
+        "visitas": 6
       }
     ],
     "paginas": [
@@ -267,6 +267,10 @@
       },
       {
         "x": "/vagas/estagio-administrativo-na-temfer-material-de-construcao-ltda-no-campo/",
+        "n": 4
+      },
+      {
+        "x": "/painel/",
         "n": 4
       },
       {
@@ -282,10 +286,6 @@
         "n": 3
       },
       {
-        "x": "/painel/",
-        "n": 3
-      },
-      {
         "x": "/vagas/estagio-em-educacao-na-graded-na-vila/",
         "n": 2
       },
@@ -297,7 +297,7 @@
     "paises": [
       {
         "x": "US",
-        "n": 19
+        "n": 20
       },
       {
         "x": "BR",
@@ -305,7 +305,7 @@
       },
       {
         "x": "SE",
-        "n": 6
+        "n": 7
       },
       {
         "x": "IE",
@@ -321,7 +321,7 @@
       },
       {
         "x": "desktop",
-        "n": 10
+        "n": 12
       },
       {
         "x": "laptop",
@@ -335,7 +335,7 @@
       },
       {
         "x": "facebook.com",
-        "n": 11
+        "n": 13
       },
       {
         "x": "l.instagram.com",
@@ -354,19 +354,25 @@
       "anuncios": {},
       "siga_instagram": 1
     },
-    "atualizado_em": "2026-12-08T14:57:31Z",
+    "atualizado_em": "2026-12-08T15:11:31Z",
     "estado": "ok",
-    "ativos_agora": 0
+    "ativos_agora": 1
   },
   "instagram": {
     "estado": "ok",
     "usuario": "planetazonasul",
     "seguidores": 8,
     "seguindo": 14,
-    "posts": 16,
+    "posts": 17,
     "curtidas": 5,
     "comentarios": 0,
     "ultimos": [
+      {
+        "em": "2026-12-08T15:01:29+0000",
+        "curtidas": 0,
+        "comentarios": 0,
+        "link": "https://www.instagram.com/p/DgsRyfhlmTJ/"
+      },
       {
         "em": "2026-12-08T10:31:53+0000",
         "curtidas": 0,
@@ -384,18 +390,12 @@
         "curtidas": 0,
         "comentarios": 0,
         "link": "https://www.instagram.com/p/Dgqc_7tloea/"
-      },
-      {
-        "em": "2026-12-07T10:31:12+0000",
-        "curtidas": 0,
-        "comentarios": 0,
-        "link": "https://www.instagram.com/reel/DgpOB3rzbSR/"
       }
     ],
     "insights": {
       "estado": "aguardando_permissao",
       "codigo": 10
     },
-    "atualizado_em": "2026-12-08T14:49:31Z"
+    "atualizado_em": "2026-12-08T15:04:31Z"
   }
 }
