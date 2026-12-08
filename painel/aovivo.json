@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "gerado_em": "2026-12-08T14:35:41Z",
+  "gerado_em": "2026-12-08T14:46:31Z",
   "intervalo_s": 5,
   "agentes": [
     {
@@ -15,14 +15,14 @@
       "nome": "Lois",
       "estado": "ligado",
       "acao": "Lois escreveu um texto",
-      "em": "2026-12-08T14:34:16Z"
+      "em": "2026-12-08T14:36:38Z"
     },
     {
       "id": "lex",
       "nome": "Lex",
       "estado": "ligado",
-      "acao": "Lex aprovou uma matéria",
-      "em": "2026-12-08T14:34:22Z"
+      "acao": "Lex reprovou uma matéria",
+      "em": "2026-12-08T14:36:38Z"
     },
     {
       "id": "jimmy",
@@ -35,8 +35,8 @@
       "id": "perry",
       "nome": "Perry",
       "estado": "ligado",
-      "acao": "Perry montou o site (sem mudança)",
-      "em": "2026-12-08T14:15:21Z"
+      "acao": "Perry publicou 1 matéria e tirou 1 do ar",
+      "em": "2026-12-08T14:34:27Z"
     },
     {
       "id": "krypto",
@@ -85,7 +85,7 @@
       "nome": "Steve",
       "estado": "ligado",
       "acao": "Steve conferiu CEJAM (processos seletivos na Zona Sul): nada novo",
-      "em": "2026-12-08T13:59:34Z"
+      "em": "2026-12-08T14:45:18Z"
     },
     {
       "id": "ron",
@@ -120,14 +120,14 @@
       "nome": "Irons",
       "estado": "ligado",
       "acao": "Irons conferiu Metrô de São Paulo (Direto do Metrô e avisos): nada novo",
-      "em": "2026-12-08T14:28:30Z"
+      "em": "2026-12-08T14:42:30Z"
     },
     {
       "id": "natasha",
       "nome": "Natasha",
       "estado": "ligado",
       "acao": "Natasha conferiu Motiva Trilhos (ViaQuatro e ViaMobilidade): nada novo",
-      "em": "2026-12-08T14:26:30Z"
+      "em": "2026-12-08T14:39:30Z"
     },
     {
       "id": "nia",
@@ -138,6 +138,31 @@
     }
   ],
   "eventos": [
+    {
+      "em": "2026-12-08T14:36:38Z",
+      "agente": "lex",
+      "texto": "Lex reprovou uma matéria"
+    },
+    {
+      "em": "2026-12-08T14:36:38Z",
+      "agente": "lois",
+      "texto": "Lois escreveu um texto"
+    },
+    {
+      "em": "2026-12-08T14:36:29Z",
+      "agente": "lex",
+      "texto": "Lex devolveu um texto para reescrita"
+    },
+    {
+      "em": "2026-12-08T14:36:29Z",
+      "agente": "lois",
+      "texto": "Lois escreveu um texto"
+    },
+    {
+      "em": "2026-12-08T14:34:27Z",
+      "agente": "perry",
+      "texto": "Perry publicou 1 matéria e tirou 1 do ar"
+    },
     {
       "em": "2026-12-08T14:34:22Z",
       "agente": "lex",
@@ -162,46 +187,21 @@
       "em": "2026-12-08T14:11:47Z",
       "agente": "lois",
       "texto": "Lois escreveu um texto"
-    },
-    {
-      "em": "2026-12-08T14:11:37Z",
-      "agente": "lex",
-      "texto": "Lex devolveu um texto para reescrita"
-    },
-    {
-      "em": "2026-12-08T14:11:26Z",
-      "agente": "lois",
-      "texto": "Lois escreveu um texto"
-    },
-    {
-      "em": "2026-12-08T14:11:16Z",
-      "agente": "martha",
-      "texto": "Martha conferiu Fundo Social de SP (Escolas de Qualificação): 1 novo"
-    },
-    {
-      "em": "2026-12-08T11:20:50Z",
-      "agente": "jimmy",
-      "texto": "Jimmy recusou uma foto oficial (fora do padrão)"
-    },
-    {
-      "em": "2026-12-08T10:32:05Z",
-      "agente": "perry",
-      "texto": "Perry postou no Instagram e no Facebook"
     }
   ],
   "hoje": {
-    "coletas": 251,
+    "coletas": 254,
     "itens_novos": 6,
-    "textos": 10,
+    "textos": 12,
     "aprovadas": 3,
-    "devolvidas": 4,
-    "reprovadas": 3,
-    "publicadas": 2,
+    "devolvidas": 5,
+    "reprovadas": 4,
+    "publicadas": 3,
     "expiradas": 0,
     "quebras": 0,
     "posts_redes": 1,
-    "custo_ia_usd": 0.015,
-    "custo_ia_brl": 0.08,
+    "custo_ia_usd": 0.0166,
+    "custo_ia_brl": 0.09,
     "no_ar": 102
   },
   "ia": {
@@ -354,7 +354,7 @@
       "anuncios": {},
       "siga_instagram": 1
     },
-    "atualizado_em": "2026-12-08T14:35:31Z",
+    "atualizado_em": "2026-12-08T14:46:31Z",
     "estado": "ok",
     "ativos_agora": 0
   },
