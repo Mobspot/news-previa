@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "gerado_em": "2026-12-08T00:19:47Z",
+  "gerado_em": "2026-12-08T00:34:47Z",
   "intervalo_s": 5,
   "agentes": [
     {
@@ -15,14 +15,14 @@
       "nome": "Lois",
       "estado": "ligado",
       "acao": "Lois escreveu um texto",
-      "em": "2026-12-07T21:15:11Z"
+      "em": "2026-12-08T00:33:28Z"
     },
     {
       "id": "lex",
       "nome": "Lex",
       "estado": "ligado",
-      "acao": "Lex aprovou um post",
-      "em": "2026-12-07T22:00:11Z"
+      "acao": "Lex aprovou uma matéria",
+      "em": "2026-12-08T00:33:34Z"
     },
     {
       "id": "jimmy",
@@ -36,7 +36,7 @@
       "nome": "Perry",
       "estado": "ligado",
       "acao": "Perry montou o site (sem mudança)",
-      "em": "2026-12-07T23:45:31Z"
+      "em": "2026-12-08T00:18:32Z"
     },
     {
       "id": "krypto",
@@ -50,7 +50,7 @@
       "nome": "Lana",
       "estado": "ligado",
       "acao": "Lana conferiu CEUs da Prefeitura (SME): nada novo",
-      "em": "2026-12-07T23:46:15Z"
+      "em": "2026-12-08T00:29:06Z"
     },
     {
       "id": "kara",
@@ -71,7 +71,7 @@
       "nome": "Jonathan",
       "estado": "ligado",
       "acao": "Jonathan conferiu Senai SP: nada novo",
-      "em": "2026-12-07T23:50:19Z"
+      "em": "2026-12-08T00:27:33Z"
     },
     {
       "id": "martha",
@@ -92,7 +92,7 @@
       "nome": "Ron",
       "estado": "ligado",
       "acao": "Ron conferiu CIEE (estágio e aprendiz na Zona Sul): nada novo",
-      "em": "2026-12-07T23:29:30Z"
+      "em": "2026-12-08T00:20:47Z"
     },
     {
       "id": "pete",
@@ -113,21 +113,21 @@
       "nome": "Chloe",
       "estado": "ligado",
       "acao": "Chloe conferiu Agência SP (Governo do Estado): nada novo",
-      "em": "2026-12-07T23:38:36Z"
+      "em": "2026-12-08T00:25:26Z"
     },
     {
       "id": "irons",
       "nome": "Irons",
       "estado": "ligado",
       "acao": "Irons conferiu Metrô de São Paulo (Direto do Metrô e avisos): nada novo",
-      "em": "2026-12-08T00:07:06Z"
+      "em": "2026-12-08T00:33:09Z"
     },
     {
       "id": "natasha",
       "nome": "Natasha",
       "estado": "ligado",
       "acao": "Natasha conferiu Motiva Trilhos (ViaQuatro e ViaMobilidade): nada novo",
-      "em": "2026-12-08T00:18:30Z"
+      "em": "2026-12-08T00:31:30Z"
     },
     {
       "id": "nia",
@@ -138,6 +138,26 @@
     }
   ],
   "eventos": [
+    {
+      "em": "2026-12-08T00:33:34Z",
+      "agente": "lex",
+      "texto": "Lex aprovou uma matéria"
+    },
+    {
+      "em": "2026-12-08T00:33:28Z",
+      "agente": "lois",
+      "texto": "Lois escreveu um texto"
+    },
+    {
+      "em": "2026-12-08T00:33:17Z",
+      "agente": "lex",
+      "texto": "Lex devolveu um texto para reescrita"
+    },
+    {
+      "em": "2026-12-08T00:33:04Z",
+      "agente": "lois",
+      "texto": "Lois escreveu um texto"
+    },
     {
       "em": "2026-12-07T22:01:07Z",
       "agente": "perry",
@@ -167,41 +187,21 @@
       "em": "2026-12-07T21:15:39Z",
       "agente": "jimmy",
       "texto": "Jimmy recusou uma foto oficial (fora do padrão)"
-    },
-    {
-      "em": "2026-12-07T21:15:18Z",
-      "agente": "lex",
-      "texto": "Lex aprovou uma matéria"
-    },
-    {
-      "em": "2026-12-07T21:15:11Z",
-      "agente": "lois",
-      "texto": "Lois escreveu um texto"
-    },
-    {
-      "em": "2026-12-07T21:15:05Z",
-      "agente": "lex",
-      "texto": "Lex devolveu um texto para reescrita"
-    },
-    {
-      "em": "2026-12-07T21:14:56Z",
-      "agente": "lois",
-      "texto": "Lois escreveu um texto"
     }
   ],
   "hoje": {
-    "coletas": 457,
+    "coletas": 464,
     "itens_novos": 12,
-    "textos": 14,
-    "aprovadas": 11,
-    "devolvidas": 3,
+    "textos": 16,
+    "aprovadas": 12,
+    "devolvidas": 4,
     "reprovadas": 0,
     "publicadas": 12,
     "expiradas": 0,
     "quebras": 0,
     "posts_redes": 2,
-    "custo_ia_usd": 0.0766,
-    "custo_ia_brl": 0.41,
+    "custo_ia_usd": 0.0816,
+    "custo_ia_brl": 0.44,
     "no_ar": 103
   },
   "ia": {
@@ -210,18 +210,18 @@
   },
   "audiencia": {
     "hoje": {
-      "visitas": 9,
-      "pessoas": 9,
-      "paginas_vistas": 9,
-      "tempo_medio_s": 0,
-      "rejeicao_pct": 100
+      "visitas": 11,
+      "pessoas": 10,
+      "paginas_vistas": 14,
+      "tempo_medio_s": 7,
+      "rejeicao_pct": 82
     },
     "d7": {
-      "visitas": 30,
-      "pessoas": 29,
-      "paginas_vistas": 41,
-      "tempo_medio_s": 26,
-      "rejeicao_pct": 97
+      "visitas": 32,
+      "pessoas": 30,
+      "paginas_vistas": 46,
+      "tempo_medio_s": 27,
+      "rejeicao_pct": 91
     },
     "serie_7d": [
       {
@@ -256,14 +256,14 @@
       },
       {
         "dia": "2026-12-07",
-        "paginas": 9,
-        "visitas": 9
+        "paginas": 14,
+        "visitas": 10
       }
     ],
     "paginas": [
       {
         "x": "/",
-        "n": 10
+        "n": 11
       },
       {
         "x": "/vagas/estagio-em-biologia-no-fundo-municipal-de-saude-no/",
@@ -290,7 +290,7 @@
         "n": 2
       },
       {
-        "x": "/painel/",
+        "x": "/noticias/resultado-da-eleicao-do-conselho-participativo-do-jabaquara-e/",
         "n": 1
       }
     ],
@@ -305,7 +305,7 @@
       },
       {
         "x": "BR",
-        "n": 3
+        "n": 4
       },
       {
         "x": "IE",
@@ -317,7 +317,7 @@
     "dispositivos": [
       {
         "x": "mobile",
-        "n": 17
+        "n": 18
       },
       {
         "x": "desktop",
@@ -342,6 +342,10 @@
         "n": 1
       },
       {
+        "x": "l.instagram.com",
+        "n": 1
+      },
+      {
         "x": "lm.facebook.com",
         "n": 1
       }
@@ -350,9 +354,9 @@
       "anuncios": {},
       "siga_instagram": 1
     },
-    "atualizado_em": "2026-12-08T00:19:02Z",
+    "atualizado_em": "2026-12-08T00:34:02Z",
     "estado": "ok",
-    "ativos_agora": 1
+    "ativos_agora": 0
   },
   "instagram": {
     "estado": "ok",
@@ -392,6 +396,6 @@
       "estado": "aguardando_permissao",
       "codigo": 10
     },
-    "atualizado_em": "2026-12-08T00:06:02Z"
+    "atualizado_em": "2026-12-08T00:21:02Z"
   }
 }
