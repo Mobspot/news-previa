@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "gerado_em": "2026-12-08T08:29:43Z",
+  "gerado_em": "2026-12-08T08:58:08Z",
   "intervalo_s": 5,
   "agentes": [
     {
@@ -15,14 +15,14 @@
       "nome": "Lois",
       "estado": "ligado",
       "acao": "Lois escreveu um texto",
-      "em": "2026-12-08T06:11:41Z"
+      "em": "2026-12-08T08:56:52Z"
     },
     {
       "id": "lex",
       "nome": "Lex",
       "estado": "ligado",
-      "acao": "Lex reprovou uma matéria",
-      "em": "2026-12-08T06:11:49Z"
+      "acao": "Lex aprovou uma matéria",
+      "em": "2026-12-08T08:56:55Z"
     },
     {
       "id": "jimmy",
@@ -36,7 +36,7 @@
       "nome": "Perry",
       "estado": "ligado",
       "acao": "Perry montou o site (sem mudança)",
-      "em": "2026-12-08T07:55:31Z"
+      "em": "2026-12-08T08:28:31Z"
     },
     {
       "id": "krypto",
@@ -50,35 +50,35 @@
       "nome": "Lana",
       "estado": "ligado",
       "acao": "Lana conferiu CEUs da Prefeitura (SME): nada novo",
-      "em": "2026-12-08T07:50:05Z"
+      "em": "2026-12-08T08:37:14Z"
     },
     {
       "id": "kara",
       "nome": "Kara",
       "estado": "ligado",
       "acao": "Kara conferiu Fábricas de Cultura (unidades da Zona Sul): nada novo",
-      "em": "2026-12-08T07:58:14Z"
+      "em": "2026-12-08T08:46:09Z"
     },
     {
       "id": "lucy",
       "nome": "Lucy",
       "estado": "ligado",
       "acao": "Lucy conferiu Bibliotecas municipais (Biblioteca Viva): nada novo",
-      "em": "2026-12-08T07:50:30Z"
+      "em": "2026-12-08T08:32:30Z"
     },
     {
       "id": "jonathan",
       "nome": "Jonathan",
       "estado": "ligado",
       "acao": "Jonathan conferiu Senai SP: nada novo",
-      "em": "2026-12-08T08:08:33Z"
+      "em": "2026-12-08T08:50:34Z"
     },
     {
       "id": "martha",
       "nome": "Martha",
       "estado": "ligado",
       "acao": "Martha conferiu Fundo Social de SP (Escolas de Qualificação): nada novo",
-      "em": "2026-12-08T07:48:48Z"
+      "em": "2026-12-08T08:42:30Z"
     },
     {
       "id": "steve",
@@ -92,42 +92,42 @@
       "nome": "Ron",
       "estado": "ligado",
       "acao": "Ron conferiu CIEE (estágio e aprendiz na Zona Sul): nada novo",
-      "em": "2026-12-08T07:47:30Z"
+      "em": "2026-12-08T08:35:48Z"
     },
     {
       "id": "pete",
       "nome": "Pete",
       "estado": "ligado",
       "acao": "Pete conferiu Subprefeituras da Zona Sul (Prefeitura de SP): nada novo",
-      "em": "2026-12-08T08:04:05Z"
+      "em": "2026-12-08T08:57:19Z"
     },
     {
       "id": "cat",
       "nome": "Cat",
       "estado": "ligado",
       "acao": "Cat conferiu Prefeitura de São Paulo (notícias de todas as secretarias): nada novo",
-      "em": "2026-12-08T08:02:05Z"
+      "em": "2026-12-08T08:45:06Z"
     },
     {
       "id": "chloe",
       "nome": "Chloe",
       "estado": "ligado",
       "acao": "Chloe conferiu Agência SP (Governo do Estado): nada novo",
-      "em": "2026-12-08T07:44:57Z"
+      "em": "2026-12-08T08:33:36Z"
     },
     {
       "id": "irons",
       "nome": "Irons",
       "estado": "ligado",
       "acao": "Irons conferiu Metrô de São Paulo (Direto do Metrô e avisos): nada novo",
-      "em": "2026-12-08T08:29:01Z"
+      "em": "2026-12-08T08:56:35Z"
     },
     {
       "id": "natasha",
       "nome": "Natasha",
       "estado": "ligado",
-      "acao": "Natasha conferiu Motiva Trilhos (ViaQuatro e ViaMobilidade): nada novo",
-      "em": "2026-12-08T08:17:16Z"
+      "acao": "Natasha conferiu Motiva Trilhos (ViaQuatro e ViaMobilidade): 1 novo",
+      "em": "2026-12-08T08:56:30Z"
     },
     {
       "id": "nia",
@@ -138,6 +138,31 @@
     }
   ],
   "eventos": [
+    {
+      "em": "2026-12-08T08:56:55Z",
+      "agente": "lex",
+      "texto": "Lex aprovou uma matéria"
+    },
+    {
+      "em": "2026-12-08T08:56:52Z",
+      "agente": "lois",
+      "texto": "Lois escreveu um texto"
+    },
+    {
+      "em": "2026-12-08T08:56:43Z",
+      "agente": "lex",
+      "texto": "Lex devolveu um texto para reescrita"
+    },
+    {
+      "em": "2026-12-08T08:56:37Z",
+      "agente": "lois",
+      "texto": "Lois escreveu um texto"
+    },
+    {
+      "em": "2026-12-08T08:56:30Z",
+      "agente": "natasha",
+      "texto": "Natasha conferiu Motiva Trilhos (ViaQuatro e ViaMobilidade): 1 novo"
+    },
     {
       "em": "2026-12-08T06:11:49Z",
       "agente": "lex",
@@ -162,46 +187,21 @@
       "em": "2026-12-08T03:00:41Z",
       "agente": "perry",
       "texto": "Perry tirou 3 do ar"
-    },
-    {
-      "em": "2026-12-08T02:33:08Z",
-      "agente": "clark",
-      "texto": "Clark conversou com a redação"
-    },
-    {
-      "em": "2026-12-08T02:32:46Z",
-      "agente": "jimmy",
-      "texto": "Jimmy recusou uma foto oficial (fora do padrão)"
-    },
-    {
-      "em": "2026-12-08T01:34:54Z",
-      "agente": "perry",
-      "texto": "Perry publicou 1 matéria"
-    },
-    {
-      "em": "2026-12-08T01:34:48Z",
-      "agente": "lex",
-      "texto": "Lex aprovou uma matéria"
-    },
-    {
-      "em": "2026-12-08T01:34:44Z",
-      "agente": "lois",
-      "texto": "Lois escreveu um texto"
     }
   ],
   "hoje": {
-    "coletas": 117,
-    "itens_novos": 0,
-    "textos": 2,
-    "aprovadas": 0,
-    "devolvidas": 1,
+    "coletas": 131,
+    "itens_novos": 1,
+    "textos": 4,
+    "aprovadas": 1,
+    "devolvidas": 2,
     "reprovadas": 1,
     "publicadas": 0,
     "expiradas": 0,
     "quebras": 0,
     "posts_redes": 0,
-    "custo_ia_usd": 0.0038,
-    "custo_ia_brl": 0.02,
+    "custo_ia_usd": 0.0055,
+    "custo_ia_brl": 0.03,
     "no_ar": 102
   },
   "ia": {
@@ -354,7 +354,7 @@
       "anuncios": {},
       "siga_instagram": 1
     },
-    "atualizado_em": "2026-12-08T08:29:03Z",
+    "atualizado_em": "2026-12-08T08:58:03Z",
     "estado": "ok",
     "ativos_agora": 0
   },
@@ -396,6 +396,6 @@
       "estado": "aguardando_permissao",
       "codigo": 10
     },
-    "atualizado_em": "2026-12-08T08:21:03Z"
+    "atualizado_em": "2026-12-08T08:51:03Z"
   }
 }
