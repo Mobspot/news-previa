@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "gerado_em": "2026-12-08T15:11:41Z",
+  "gerado_em": "2026-12-08T15:26:06Z",
   "intervalo_s": 5,
   "agentes": [
     {
@@ -29,14 +29,14 @@
       "nome": "Jimmy",
       "estado": "ligado",
       "acao": "Jimmy recusou uma foto oficial (fora do padrão)",
-      "em": "2026-12-08T14:58:13Z"
+      "em": "2026-12-08T15:24:50Z"
     },
     {
       "id": "perry",
       "nome": "Perry",
       "estado": "ligado",
-      "acao": "Perry postou no Instagram e no Facebook",
-      "em": "2026-12-08T15:01:37Z"
+      "acao": "Perry montou o site (sem mudança)",
+      "em": "2026-12-08T15:10:26Z"
     },
     {
       "id": "krypto",
@@ -98,8 +98,8 @@
       "id": "pete",
       "nome": "Pete",
       "estado": "ligado",
-      "acao": "Pete conferiu Subprefeituras da Zona Sul (Prefeitura de SP): 2 novos",
-      "em": "2026-12-08T14:34:05Z"
+      "acao": "Pete conferiu Subprefeituras da Zona Sul (Prefeitura de SP): nada novo",
+      "em": "2026-12-08T15:15:05Z"
     },
     {
       "id": "cat",
@@ -120,14 +120,14 @@
       "nome": "Irons",
       "estado": "ligado",
       "acao": "Irons conferiu Metrô de São Paulo (Direto do Metrô e avisos): nada novo",
-      "em": "2026-12-08T15:10:45Z"
+      "em": "2026-12-08T15:24:30Z"
     },
     {
       "id": "natasha",
       "nome": "Natasha",
       "estado": "ligado",
       "acao": "Natasha conferiu Motiva Trilhos (ViaQuatro e ViaMobilidade): nada novo",
-      "em": "2026-12-08T15:06:30Z"
+      "em": "2026-12-08T15:19:30Z"
     },
     {
       "id": "nia",
@@ -138,6 +138,11 @@
     }
   ],
   "eventos": [
+    {
+      "em": "2026-12-08T15:24:50Z",
+      "agente": "jimmy",
+      "texto": "Jimmy recusou uma foto oficial (fora do padrão)"
+    },
     {
       "em": "2026-12-08T15:01:37Z",
       "agente": "perry",
@@ -182,15 +187,10 @@
       "em": "2026-12-08T14:55:49Z",
       "agente": "lex",
       "texto": "Lex devolveu um texto para reescrita"
-    },
-    {
-      "em": "2026-12-08T14:55:42Z",
-      "agente": "lois",
-      "texto": "Lois escreveu um texto"
     }
   ],
   "hoje": {
-    "coletas": 266,
+    "coletas": 269,
     "itens_novos": 7,
     "textos": 14,
     "aprovadas": 4,
@@ -200,8 +200,8 @@
     "expiradas": 0,
     "quebras": 0,
     "posts_redes": 2,
-    "custo_ia_usd": 0.0238,
-    "custo_ia_brl": 0.13,
+    "custo_ia_usd": 0.0272,
+    "custo_ia_brl": 0.15,
     "no_ar": 103
   },
   "ia": {
@@ -210,17 +210,17 @@
   },
   "audiencia": {
     "hoje": {
-      "visitas": 6,
-      "pessoas": 6,
-      "paginas_vistas": 10,
-      "tempo_medio_s": 18,
-      "rejeicao_pct": 67
+      "visitas": 7,
+      "pessoas": 7,
+      "paginas_vistas": 11,
+      "tempo_medio_s": 16,
+      "rejeicao_pct": 71
     },
     "d7": {
-      "visitas": 43,
-      "pessoas": 39,
-      "paginas_vistas": 62,
-      "tempo_medio_s": 23,
+      "visitas": 44,
+      "pessoas": 40,
+      "paginas_vistas": 63,
+      "tempo_medio_s": 22,
       "rejeicao_pct": 86
     },
     "serie_7d": [
@@ -256,14 +256,14 @@
       },
       {
         "dia": "2026-12-08",
-        "paginas": 10,
-        "visitas": 6
+        "paginas": 11,
+        "visitas": 7
       }
     ],
     "paginas": [
       {
         "x": "/",
-        "n": 15
+        "n": 16
       },
       {
         "x": "/vagas/estagio-administrativo-na-temfer-material-de-construcao-ltda-no-campo/",
@@ -310,6 +310,10 @@
       {
         "x": "IE",
         "n": 3
+      },
+      {
+        "x": "JP",
+        "n": 1
       }
     ],
     "estados": [],
@@ -317,7 +321,7 @@
     "dispositivos": [
       {
         "x": "mobile",
-        "n": 24
+        "n": 25
       },
       {
         "x": "desktop",
@@ -354,7 +358,7 @@
       "anuncios": {},
       "siga_instagram": 1
     },
-    "atualizado_em": "2026-12-08T15:11:31Z",
+    "atualizado_em": "2026-12-08T15:25:31Z",
     "estado": "ok",
     "ativos_agora": 1
   },
@@ -396,6 +400,6 @@
       "estado": "aguardando_permissao",
       "codigo": 10
     },
-    "atualizado_em": "2026-12-08T15:04:31Z"
+    "atualizado_em": "2026-12-08T15:19:31Z"
   }
 }
