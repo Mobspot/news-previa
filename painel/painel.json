@@ -1,11 +1,11 @@
 {
   "v": 1,
-  "gerado_em": "2026-12-08T01:26:10.429Z",
+  "gerado_em": "2026-12-08T01:34:54.339Z",
   "demonstracao": false,
   "local": true,
-  "monitor_atualizado_em": "2026-12-08T01:20:30Z",
+  "monitor_atualizado_em": "2026-12-08T01:30:32Z",
   "monitor_atrasado": false,
-  "ultima_coleta": "2026-12-08T01:19:02.000Z",
+  "ultima_coleta": "2026-12-08T01:26:09.000Z",
   "robos": [
     {
       "id": "ceu-sme",
@@ -33,7 +33,7 @@
       "nome": "Fundo Social de SP (Escolas de Qualificação)",
       "estado": "ok",
       "sinal": null,
-      "ultima_coleta": "2026-12-08T00:42:05.000Z"
+      "ultima_coleta": "2026-12-08T01:24:30.000Z"
     },
     {
       "id": "agencia-sp",
@@ -47,7 +47,7 @@
       "nome": "Fábricas de Cultura (unidades da Zona Sul)",
       "estado": "ok",
       "sinal": null,
-      "ultima_coleta": "2026-12-08T00:43:43.000Z"
+      "ultima_coleta": "2026-12-08T01:26:09.000Z"
     },
     {
       "id": "subprefeituras-zs",
@@ -82,22 +82,22 @@
       "nome": "Metrô de São Paulo (Direto do Metrô e avisos)",
       "estado": "ok",
       "sinal": null,
-      "ultima_coleta": "2026-12-08T01:12:30.000Z"
+      "ultima_coleta": "2026-12-08T01:26:09.000Z"
     },
     {
       "id": "motiva-trilhos",
       "nome": "Motiva Trilhos (ViaQuatro e ViaMobilidade)",
       "estado": "ok",
       "sinal": null,
-      "ultima_coleta": "2026-12-08T01:12:30.000Z"
+      "ultima_coleta": "2026-12-08T01:25:18.000Z"
     }
   ],
-  "capturados_hoje": 12,
-  "capturados_7dias": 113,
+  "capturados_hoje": 13,
+  "capturados_7dias": 114,
   "itens_no_ar": null,
-  "itens_na_previa": 104,
+  "itens_na_previa": 105,
   "programados": 0,
-  "expirando": 34,
+  "expirando": 35,
   "incidentes": [
     {
       "id": "motiva-trilhos-20261204T193530Z",
@@ -207,7 +207,7 @@
     },
     {
       "etapa": "Coleta",
-      "quantidade": 12,
+      "quantidade": 13,
       "unidade": "itens novos hoje"
     },
     {
@@ -222,12 +222,61 @@
     },
     {
       "etapa": "No ar",
-      "quantidade": 104,
+      "quantidade": 105,
       "unidade": "itens no ar"
     }
   ],
   "previa_publica": true,
   "acoes": [
+    {
+      "em": "2026-12-08T01:34:48.980Z",
+      "acao": "aprovou",
+      "fonte": "Revisão",
+      "agente": "Lex",
+      "quantidade": 1
+    },
+    {
+      "em": "2026-12-08T01:34:44.253Z",
+      "acao": "redigiu",
+      "fonte": "Redação",
+      "agente": "Lois",
+      "quantidade": 1
+    },
+    {
+      "em": "2026-12-08T01:34:34.000Z",
+      "acao": "coletou",
+      "fonte": "CEJAM (processos seletivos na Zona Sul)",
+      "quantidade": 1,
+      "agente": "Steve"
+    },
+    {
+      "em": "2026-12-08T01:32:25.286Z",
+      "acao": "reprovou",
+      "fonte": "Revisão",
+      "agente": "Lex",
+      "quantidade": 1
+    },
+    {
+      "em": "2026-12-08T01:32:19.253Z",
+      "acao": "redigiu",
+      "fonte": "Redação",
+      "agente": "Lois",
+      "quantidade": 1
+    },
+    {
+      "em": "2026-12-08T01:32:08.318Z",
+      "acao": "devolveu",
+      "fonte": "Revisão",
+      "agente": "Lex",
+      "quantidade": 1
+    },
+    {
+      "em": "2026-12-08T01:31:57.531Z",
+      "acao": "redigiu",
+      "fonte": "Redação",
+      "agente": "Lois",
+      "quantidade": 1
+    },
     {
       "em": "2026-12-08T00:36:13.920Z",
       "acao": "aprovou",
@@ -318,62 +367,13 @@
       "fonte": "Redação",
       "agente": "Lois",
       "quantidade": 1
-    },
-    {
-      "em": "2026-12-07T21:15:05.332Z",
-      "acao": "devolveu",
-      "fonte": "Revisão",
-      "agente": "Lex",
-      "quantidade": 1
-    },
-    {
-      "em": "2026-12-07T21:14:56.274Z",
-      "acao": "redigiu",
-      "fonte": "Redação",
-      "agente": "Lois",
-      "quantidade": 1
-    },
-    {
-      "em": "2026-12-07T21:14:49.000Z",
-      "acao": "coletou",
-      "fonte": "CIEE (estágio e aprendiz na Zona Sul)",
-      "quantidade": 1,
-      "agente": "Ron"
-    },
-    {
-      "em": "2026-12-07T20:00:35.793Z",
-      "acao": "expirou",
-      "fonte": "Publicador do portal",
-      "quantidade": 1,
-      "agente": "Perry"
-    },
-    {
-      "em": "2026-12-07T19:15:34.249Z",
-      "acao": "expirou",
-      "fonte": "Publicador do portal",
-      "quantidade": 2,
-      "agente": "Perry"
-    },
-    {
-      "em": "2026-12-07T19:05:41.776Z",
-      "acao": "publicou",
-      "fonte": "Publicador do portal",
-      "quantidade": 3,
-      "agente": "Perry"
-    },
-    {
-      "em": "2026-12-07T19:00:39.599Z",
-      "acao": "aprovou",
-      "fonte": "Revisão",
-      "agente": "Lex",
-      "quantidade": 1
     }
   ],
   "custo": {
     "periodo": "2026-12",
-    "total_brl": 3.634,
-    "itens_publicados": 97,
-    "por_item_brl": 0.037463917525773195
+    "total_brl": 3.6634,
+    "itens_publicados": 98,
+    "por_item_brl": 0.03738163265306123
   },
   "agentes": [
     {
@@ -394,7 +394,7 @@
       "chefe": "sam",
       "descricao": "Recebe a pauta pelo Telegram, prioriza categorias e bairros, pede ou tira matéria do ar.",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-08T01:24:30.000Z",
+      "ultima_execucao": "2026-12-08T01:34:30.000Z",
       "ultimo_trabalho": "2026-12-01T17:47:07.000Z",
       "limite_min": 10,
       "feitos": [
@@ -418,13 +418,13 @@
       "chefe": "clark",
       "descricao": "Escreve cada matéria a partir do item oficial apurado, sem inventar dado.",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-08T01:25:20.000Z",
-      "ultimo_trabalho": "2026-12-08T00:36:06.000Z",
+      "ultima_execucao": "2026-12-08T01:32:26.000Z",
+      "ultimo_trabalho": "2026-12-08T01:34:44.000Z",
       "limite_min": 20,
       "feitos": [
         {
           "rotulo": "textos escritos",
-          "n": 321
+          "n": 324
         },
         {
           "rotulo": "descartados por regra",
@@ -432,9 +432,9 @@
         }
       ],
       "custo": {
-        "usd": 0.20205,
-        "brl": 1.0911,
-        "chamadas": 324
+        "usd": 0.205194,
+        "brl": 1.108,
+        "chamadas": 327
       }
     },
     {
@@ -446,27 +446,27 @@
       "chefe": "clark",
       "descricao": "Confere a matéria contra a fonte: primeiro por código, depois com IA. Aprova, devolve ou reprova.",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-08T01:25:20.000Z",
-      "ultimo_trabalho": "2026-12-08T00:36:13.000Z",
+      "ultima_execucao": "2026-12-08T01:32:26.000Z",
+      "ultimo_trabalho": "2026-12-08T01:34:48.000Z",
       "limite_min": 20,
       "feitos": [
         {
           "rotulo": "aprovadas",
-          "n": 157
+          "n": 158
         },
         {
           "rotulo": "devolvidas para reescrita",
-          "n": 103
+          "n": 104
         },
         {
           "rotulo": "reprovadas",
-          "n": 60
+          "n": 61
         }
       ],
       "custo": {
-        "usd": 0.101158,
-        "brl": 0.5463,
-        "chamadas": 268
+        "usd": 0.103463,
+        "brl": 0.5587,
+        "chamadas": 271
       }
     },
     {
@@ -478,7 +478,7 @@
       "chefe": "clark",
       "descricao": "Procura a foto oficial ou a foto do local com licença; ilustração só em último caso.",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-08T01:25:20.000Z",
+      "ultima_execucao": "2026-12-08T01:32:26.000Z",
       "ultimo_trabalho": "2026-12-08T01:07:17.000Z",
       "limite_min": 20,
       "feitos": [
@@ -506,13 +506,13 @@
       "chefe": "clark",
       "descricao": "Roda a linha de produção item a item, monta o site e publica.",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-08T01:25:20.000Z",
-      "ultimo_trabalho": "2026-12-08T01:07:18.000Z",
+      "ultima_execucao": "2026-12-08T01:32:26.000Z",
+      "ultimo_trabalho": "2026-12-08T01:26:10.000Z",
       "limite_min": 20,
       "feitos": [
         {
           "rotulo": "voltas da linha",
-          "n": 5696
+          "n": 5699
         },
         {
           "rotulo": "edições com mudança",
@@ -542,8 +542,8 @@
       "chefe": "clark",
       "descricao": "Confere fontes, linha de produção e o próprio sistema a cada poucos minutos; abre o conserto quando algo quebra.",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-08T01:20:30.000Z",
-      "ultimo_trabalho": "2026-12-08T01:20:30.000Z",
+      "ultima_execucao": "2026-12-08T01:30:32.000Z",
+      "ultimo_trabalho": "2026-12-08T01:30:32.000Z",
       "limite_min": 25,
       "feitos": [
         {
@@ -746,21 +746,21 @@
       "fonte_id": "cejam",
       "categoria": "vagas",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-08T00:47:42.000Z",
-      "ultimo_trabalho": "2026-12-08T00:47:42.000Z",
+      "ultima_execucao": "2026-12-08T01:34:34.000Z",
+      "ultimo_trabalho": "2026-12-08T01:34:34.000Z",
       "limite_min": 85,
       "feitos": [
         {
           "rotulo": "coletas",
-          "n": 243
+          "n": 244
         },
         {
           "rotulo": "itens novos",
-          "n": 10
+          "n": 11
         },
         {
           "rotulo": "novos hoje",
-          "n": 3
+          "n": 4
         }
       ],
       "custo": {
@@ -983,7 +983,7 @@
       "tipo": "ia",
       "chefe": "clark",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-08T01:23:32.000Z",
+      "ultima_execucao": "2026-12-08T01:30:36.000Z",
       "ultimo_trabalho": "2026-12-08T00:47:12.000Z",
       "limite_min": 25,
       "feitos": [
@@ -1018,17 +1018,17 @@
   ],
   "ia": {
     "ligada": true,
-    "hoje_usd": 0.095232,
+    "hoje_usd": 0.100681,
     "teto_dia_usd": 5,
-    "mes_usd": 0.672965,
+    "mes_usd": 0.678414,
     "teto_mes_usd": 60
   },
   "custo_total": {
-    "usd": 2.187562,
-    "brl": 11.8128,
-    "chamadas": 984
+    "usd": 2.193011,
+    "brl": 11.8423,
+    "chamadas": 990
   },
-  "agentes_gerado_em": "2026-12-08T01:26:09.000Z",
+  "agentes_gerado_em": "2026-12-08T01:34:53.000Z",
   "cambio_brl_por_usd": 5.4,
   "funcoes": [
     {
@@ -1172,8 +1172,15 @@
     "alertas": 0
   },
   "reprovadas": {
-    "total": 39,
+    "total": 40,
     "itens": [
+      {
+        "em": "2026-12-08T01:32:25.286Z",
+        "fonte": "Fonte não registrada",
+        "motivo": "Não era da Zona Sul",
+        "titulo": "Alagamentos na Zona Sul: previsão de chuva e o que fazer",
+        "categoria": "noticias"
+      },
       {
         "em": "2026-12-06T11:36:33.664Z",
         "fonte": "Prefeitura de São Paulo (notícias de todas as secretarias)",
@@ -1305,13 +1312,6 @@
         "fonte": "CIEE (estágio e aprendiz na Zona Sul)",
         "motivo": "Data ou horário diferente do que a fonte informa",
         "titulo": "Vaga de estágio do CIEE em Santo Amaro",
-        "categoria": "vagas"
-      },
-      {
-        "em": "2026-11-30T02:04:01.684Z",
-        "fonte": "CIEE (estágio e aprendiz na Zona Sul)",
-        "motivo": "Data ou horário diferente do que a fonte informa",
-        "titulo": "Vaga de jovem aprendiz na Verde Mais, no bairro Saúde",
         "categoria": "vagas"
       }
     ]
