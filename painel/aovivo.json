@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "gerado_em": "2026-12-08T20:26:46Z",
+  "gerado_em": "2026-12-08T20:36:41Z",
   "intervalo_s": 5,
   "agentes": [
     {
@@ -15,14 +15,14 @@
       "nome": "Lois",
       "estado": "ligado",
       "acao": "Lois escreveu um texto",
-      "em": "2026-12-08T17:05:22Z"
+      "em": "2026-12-08T20:28:37Z"
     },
     {
       "id": "lex",
       "nome": "Lex",
       "estado": "ligado",
-      "acao": "Lex reconferiu a ficha de uma matéria",
-      "em": "2026-12-08T19:48:34Z"
+      "acao": "Lex aprovou uma matéria",
+      "em": "2026-12-08T20:28:42Z"
     },
     {
       "id": "jimmy",
@@ -35,8 +35,8 @@
       "id": "perry",
       "nome": "Perry",
       "estado": "ligado",
-      "acao": "Perry montou o site (sem mudança)",
-      "em": "2026-12-08T20:01:31Z"
+      "acao": "Perry tirou 1 do ar",
+      "em": "2026-12-08T20:25:33Z"
     },
     {
       "id": "krypto",
@@ -78,7 +78,7 @@
       "nome": "Martha",
       "estado": "ligado",
       "acao": "Martha conferiu Fundo Social de SP (Escolas de Qualificação): nada novo",
-      "em": "2026-12-08T19:46:30Z"
+      "em": "2026-12-08T20:35:27Z"
     },
     {
       "id": "steve",
@@ -92,7 +92,7 @@
       "nome": "Ron",
       "estado": "ligado",
       "acao": "Ron conferiu CIEE (estágio e aprendiz na Zona Sul): nada novo",
-      "em": "2026-12-08T19:43:47Z"
+      "em": "2026-12-08T20:27:08Z"
     },
     {
       "id": "pete",
@@ -127,7 +127,7 @@
       "nome": "Natasha",
       "estado": "ligado",
       "acao": "Natasha conferiu Motiva Trilhos (ViaQuatro e ViaMobilidade): nada novo",
-      "em": "2026-12-08T20:14:30Z"
+      "em": "2026-12-08T20:28:30Z"
     },
     {
       "id": "nia",
@@ -139,9 +139,24 @@
   ],
   "eventos": [
     {
+      "em": "2026-12-08T20:28:42Z",
+      "agente": "lex",
+      "texto": "Lex aprovou uma matéria"
+    },
+    {
+      "em": "2026-12-08T20:28:37Z",
+      "agente": "lois",
+      "texto": "Lois escreveu um texto"
+    },
+    {
       "em": "2026-12-08T20:25:36Z",
       "agente": "steve",
       "texto": "Steve conferiu CEJAM (processos seletivos na Zona Sul): 1 novo"
+    },
+    {
+      "em": "2026-12-08T20:25:33Z",
+      "agente": "perry",
+      "texto": "Perry tirou 1 do ar"
     },
     {
       "em": "2026-12-08T19:50:41Z",
@@ -172,37 +187,22 @@
       "em": "2026-12-08T18:46:26Z",
       "agente": "jimmy",
       "texto": "Jimmy recusou uma foto oficial (fora do padrão)"
-    },
-    {
-      "em": "2026-12-08T18:27:22Z",
-      "agente": "jimmy",
-      "texto": "Jimmy recusou uma foto oficial (fora do padrão)"
-    },
-    {
-      "em": "2026-12-08T18:26:41Z",
-      "agente": "jimmy",
-      "texto": "Jimmy recusou uma foto oficial (fora do padrão)"
-    },
-    {
-      "em": "2026-12-08T18:26:22Z",
-      "agente": "jimmy",
-      "texto": "Jimmy recusou uma foto oficial (fora do padrão)"
     }
   ],
   "hoje": {
-    "coletas": 378,
+    "coletas": 381,
     "itens_novos": 12,
-    "textos": 19,
-    "aprovadas": 6,
+    "textos": 20,
+    "aprovadas": 7,
     "devolvidas": 8,
     "reprovadas": 5,
     "publicadas": 7,
     "expiradas": 0,
     "quebras": 0,
     "posts_redes": 2,
-    "custo_ia_usd": 0.0794,
+    "custo_ia_usd": 0.0803,
     "custo_ia_brl": 0.43,
-    "no_ar": 106
+    "no_ar": 105
   },
   "ia": {
     "ligada": true,
@@ -358,7 +358,7 @@
       "anuncios": {},
       "siga_instagram": 1
     },
-    "atualizado_em": "2026-12-08T20:26:31Z",
+    "atualizado_em": "2026-12-08T20:36:31Z",
     "estado": "ok",
     "ativos_agora": 0
   },
@@ -400,6 +400,6 @@
       "estado": "aguardando_permissao",
       "codigo": 10
     },
-    "atualizado_em": "2026-12-08T20:19:31Z"
+    "atualizado_em": "2026-12-08T20:34:31Z"
   }
 }
