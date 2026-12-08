@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "gerado_em": "2026-12-08T10:29:45Z",
+  "gerado_em": "2026-12-08T11:02:05Z",
   "intervalo_s": 5,
   "agentes": [
     {
@@ -35,8 +35,8 @@
       "id": "perry",
       "nome": "Perry",
       "estado": "ligado",
-      "acao": "Perry montou o site (sem mudança)",
-      "em": "2026-12-08T10:17:15Z"
+      "acao": "Perry postou no Instagram e no Facebook",
+      "em": "2026-12-08T10:32:05Z"
     },
     {
       "id": "krypto",
@@ -56,8 +56,8 @@
       "id": "kara",
       "nome": "Kara",
       "estado": "ligado",
-      "acao": "Kara conferiu Fábricas de Cultura (unidades da Zona Sul): 1 novo",
-      "em": "2026-12-08T10:16:43Z"
+      "acao": "Kara conferiu Fábricas de Cultura (unidades da Zona Sul): nada novo",
+      "em": "2026-12-08T11:00:52Z"
     },
     {
       "id": "lucy",
@@ -71,35 +71,35 @@
       "nome": "Jonathan",
       "estado": "ligado",
       "acao": "Jonathan conferiu Senai SP: nada novo",
-      "em": "2026-12-08T10:21:32Z"
+      "em": "2026-12-08T11:01:43Z"
     },
     {
       "id": "martha",
       "nome": "Martha",
       "estado": "ligado",
       "acao": "Martha conferiu Fundo Social de SP (Escolas de Qualificação): nada novo",
-      "em": "2026-12-08T10:13:30Z"
+      "em": "2026-12-08T11:01:30Z"
     },
     {
       "id": "steve",
       "nome": "Steve",
       "estado": "ligado",
       "acao": "Steve conferiu CEJAM (processos seletivos na Zona Sul): nada novo",
-      "em": "2026-12-08T10:09:30Z"
+      "em": "2026-12-08T10:53:30Z"
     },
     {
       "id": "ron",
       "nome": "Ron",
       "estado": "ligado",
       "acao": "Ron conferiu CIEE (estágio e aprendiz na Zona Sul): nada novo",
-      "em": "2026-12-08T10:09:35Z"
+      "em": "2026-12-08T10:55:18Z"
     },
     {
       "id": "pete",
       "nome": "Pete",
       "estado": "ligado",
       "acao": "Pete conferiu Subprefeituras da Zona Sul (Prefeitura de SP): nada novo",
-      "em": "2026-12-08T09:49:15Z"
+      "em": "2026-12-08T10:44:05Z"
     },
     {
       "id": "cat",
@@ -120,24 +120,39 @@
       "nome": "Irons",
       "estado": "ligado",
       "acao": "Irons conferiu Metrô de São Paulo (Direto do Metrô e avisos): nada novo",
-      "em": "2026-12-08T10:29:33Z"
+      "em": "2026-12-08T10:55:32Z"
     },
     {
       "id": "natasha",
       "nome": "Natasha",
       "estado": "ligado",
       "acao": "Natasha conferiu Motiva Trilhos (ViaQuatro e ViaMobilidade): nada novo",
-      "em": "2026-12-08T10:28:32Z"
+      "em": "2026-12-08T10:55:19Z"
     },
     {
       "id": "nia",
       "nome": "Nia",
       "estado": "ligado",
-      "acao": "Nia montou quente um post",
-      "em": "2026-12-08T00:39:00Z"
+      "acao": "Nia montou reel um post",
+      "em": "2026-12-08T10:30:37Z"
     }
   ],
   "eventos": [
+    {
+      "em": "2026-12-08T10:32:05Z",
+      "agente": "perry",
+      "texto": "Perry postou no Instagram e no Facebook"
+    },
+    {
+      "em": "2026-12-08T10:30:37Z",
+      "agente": "nia",
+      "texto": "Nia montou reel um post"
+    },
+    {
+      "em": "2026-12-08T10:28:33Z",
+      "agente": "perry",
+      "texto": "Perry tirou 1 do ar"
+    },
     {
       "em": "2026-12-08T10:17:15Z",
       "agente": "lex",
@@ -172,25 +187,10 @@
       "em": "2026-12-08T09:30:35Z",
       "agente": "perry",
       "texto": "Perry publicou 1 matéria"
-    },
-    {
-      "em": "2026-12-08T09:23:47Z",
-      "agente": "lex",
-      "texto": "Lex aprovou uma matéria"
-    },
-    {
-      "em": "2026-12-08T09:23:44Z",
-      "agente": "lois",
-      "texto": "Lois escreveu um texto"
-    },
-    {
-      "em": "2026-12-08T09:21:01Z",
-      "agente": "natasha",
-      "texto": "Natasha conferiu Motiva Trilhos (ViaQuatro e ViaMobilidade): 1 novo"
     }
   ],
   "hoje": {
-    "coletas": 164,
+    "coletas": 174,
     "itens_novos": 3,
     "textos": 7,
     "aprovadas": 2,
@@ -199,10 +199,10 @@
     "publicadas": 2,
     "expiradas": 0,
     "quebras": 0,
-    "posts_redes": 0,
+    "posts_redes": 1,
     "custo_ia_usd": 0.0083,
     "custo_ia_brl": 0.04,
-    "no_ar": 103
+    "no_ar": 102
   },
   "ia": {
     "ligada": true,
@@ -354,7 +354,7 @@
       "anuncios": {},
       "siga_instagram": 1
     },
-    "atualizado_em": "2026-12-08T10:29:30Z",
+    "atualizado_em": "2026-12-08T11:01:30Z",
     "estado": "ok",
     "ativos_agora": 0
   },
@@ -363,10 +363,16 @@
     "usuario": "planetazonasul",
     "seguidores": 8,
     "seguindo": 14,
-    "posts": 15,
+    "posts": 16,
     "curtidas": 5,
     "comentarios": 0,
     "ultimos": [
+      {
+        "em": "2026-12-08T10:31:53+0000",
+        "curtidas": 0,
+        "comentarios": 0,
+        "link": "https://www.instagram.com/reel/Dgry6fSq5oX/"
+      },
       {
         "em": "2026-12-08T00:46:50+0000",
         "curtidas": 0,
@@ -384,18 +390,12 @@
         "curtidas": 0,
         "comentarios": 0,
         "link": "https://www.instagram.com/reel/DgpOB3rzbSR/"
-      },
-      {
-        "em": "2026-12-06T22:01:22+0000",
-        "curtidas": 0,
-        "comentarios": 0,
-        "link": "https://www.instagram.com/p/Dgn4QQ-FqOs/"
       }
     ],
     "insights": {
       "estado": "aguardando_permissao",
       "codigo": 10
     },
-    "atualizado_em": "2026-12-08T10:19:30Z"
+    "atualizado_em": "2026-12-08T10:49:30Z"
   }
 }
