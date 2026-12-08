@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "gerado_em": "2026-12-08T03:01:52Z",
+  "gerado_em": "2026-12-08T03:12:42Z",
   "intervalo_s": 5,
   "agentes": [
     {
@@ -35,8 +35,8 @@
       "id": "perry",
       "nome": "Perry",
       "estado": "ligado",
-      "acao": "Perry montou o site (sem mudança)",
-      "em": "2026-12-08T02:45:26Z"
+      "acao": "Perry tirou 3 do ar",
+      "em": "2026-12-08T03:00:41Z"
     },
     {
       "id": "krypto",
@@ -64,21 +64,21 @@
       "nome": "Lucy",
       "estado": "ligado",
       "acao": "Lucy conferiu Bibliotecas municipais (Biblioteca Viva): nada novo",
-      "em": "2026-12-08T02:23:30Z"
+      "em": "2026-12-08T03:08:30Z"
     },
     {
       "id": "jonathan",
       "nome": "Jonathan",
       "estado": "ligado",
       "acao": "Jonathan conferiu Senai SP: nada novo",
-      "em": "2026-12-08T02:11:34Z"
+      "em": "2026-12-08T03:03:34Z"
     },
     {
       "id": "martha",
       "nome": "Martha",
       "estado": "ligado",
       "acao": "Martha conferiu Fundo Social de SP (Escolas de Qualificação): nada novo",
-      "em": "2026-12-08T02:13:30Z"
+      "em": "2026-12-08T03:04:30Z"
     },
     {
       "id": "steve",
@@ -120,14 +120,14 @@
       "nome": "Irons",
       "estado": "ligado",
       "acao": "Irons conferiu Metrô de São Paulo (Direto do Metrô e avisos): nada novo",
-      "em": "2026-12-08T02:58:35Z"
+      "em": "2026-12-08T03:11:30Z"
     },
     {
       "id": "natasha",
       "nome": "Natasha",
       "estado": "ligado",
       "acao": "Natasha conferiu Motiva Trilhos (ViaQuatro e ViaMobilidade): nada novo",
-      "em": "2026-12-08T02:59:30Z"
+      "em": "2026-12-08T03:11:32Z"
     },
     {
       "id": "nia",
@@ -138,6 +138,11 @@
     }
   ],
   "eventos": [
+    {
+      "em": "2026-12-08T03:00:41Z",
+      "agente": "perry",
+      "texto": "Perry tirou 3 do ar"
+    },
     {
       "em": "2026-12-08T02:33:08Z",
       "agente": "clark",
@@ -182,15 +187,10 @@
       "em": "2026-12-08T01:32:08Z",
       "agente": "lex",
       "texto": "Lex devolveu um texto para reescrita"
-    },
-    {
-      "em": "2026-12-08T01:31:57Z",
-      "agente": "lois",
-      "texto": "Lois escreveu um texto"
     }
   ],
   "hoje": {
-    "coletas": 0,
+    "coletas": 5,
     "itens_novos": 0,
     "textos": 0,
     "aprovadas": 0,
@@ -202,7 +202,7 @@
     "posts_redes": 0,
     "custo_ia_usd": 0,
     "custo_ia_brl": 0,
-    "no_ar": 105
+    "no_ar": 102
   },
   "ia": {
     "ligada": true,
@@ -354,7 +354,7 @@
       "anuncios": {},
       "siga_instagram": 1
     },
-    "atualizado_em": "2026-12-08T03:01:02Z",
+    "atualizado_em": "2026-12-08T03:12:02Z",
     "estado": "ok",
     "ativos_agora": 0
   },
@@ -396,6 +396,6 @@
       "estado": "aguardando_permissao",
       "codigo": 10
     },
-    "atualizado_em": "2026-12-08T02:51:02Z"
+    "atualizado_em": "2026-12-08T03:06:02Z"
   }
 }
