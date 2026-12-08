@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "gerado_em": "2026-12-08T14:16:36Z",
+  "gerado_em": "2026-12-08T14:35:41Z",
   "intervalo_s": 5,
   "agentes": [
     {
@@ -15,14 +15,14 @@
       "nome": "Lois",
       "estado": "ligado",
       "acao": "Lois escreveu um texto",
-      "em": "2026-12-08T14:11:47Z"
+      "em": "2026-12-08T14:34:16Z"
     },
     {
       "id": "lex",
       "nome": "Lex",
       "estado": "ligado",
-      "acao": "Lex reprovou uma matéria",
-      "em": "2026-12-08T14:11:57Z"
+      "acao": "Lex aprovou uma matéria",
+      "em": "2026-12-08T14:34:22Z"
     },
     {
       "id": "jimmy",
@@ -36,7 +36,7 @@
       "nome": "Perry",
       "estado": "ligado",
       "acao": "Perry montou o site (sem mudança)",
-      "em": "2026-12-08T14:05:42Z"
+      "em": "2026-12-08T14:15:21Z"
     },
     {
       "id": "krypto",
@@ -98,8 +98,8 @@
       "id": "pete",
       "nome": "Pete",
       "estado": "ligado",
-      "acao": "Pete conferiu Subprefeituras da Zona Sul (Prefeitura de SP): nada novo",
-      "em": "2026-12-08T13:49:05Z"
+      "acao": "Pete conferiu Subprefeituras da Zona Sul (Prefeitura de SP): 2 novos",
+      "em": "2026-12-08T14:34:05Z"
     },
     {
       "id": "cat",
@@ -120,14 +120,14 @@
       "nome": "Irons",
       "estado": "ligado",
       "acao": "Irons conferiu Metrô de São Paulo (Direto do Metrô e avisos): nada novo",
-      "em": "2026-12-08T14:16:11Z"
+      "em": "2026-12-08T14:28:30Z"
     },
     {
       "id": "natasha",
       "nome": "Natasha",
       "estado": "ligado",
       "acao": "Natasha conferiu Motiva Trilhos (ViaQuatro e ViaMobilidade): nada novo",
-      "em": "2026-12-08T14:13:30Z"
+      "em": "2026-12-08T14:26:30Z"
     },
     {
       "id": "nia",
@@ -138,6 +138,21 @@
     }
   ],
   "eventos": [
+    {
+      "em": "2026-12-08T14:34:22Z",
+      "agente": "lex",
+      "texto": "Lex aprovou uma matéria"
+    },
+    {
+      "em": "2026-12-08T14:34:16Z",
+      "agente": "lois",
+      "texto": "Lois escreveu um texto"
+    },
+    {
+      "em": "2026-12-08T14:34:05Z",
+      "agente": "pete",
+      "texto": "Pete conferiu Subprefeituras da Zona Sul (Prefeitura de SP): 2 novos"
+    },
     {
       "em": "2026-12-08T14:11:57Z",
       "agente": "lex",
@@ -172,35 +187,20 @@
       "em": "2026-12-08T10:32:05Z",
       "agente": "perry",
       "texto": "Perry postou no Instagram e no Facebook"
-    },
-    {
-      "em": "2026-12-08T10:30:37Z",
-      "agente": "nia",
-      "texto": "Nia montou reel um post"
-    },
-    {
-      "em": "2026-12-08T10:28:33Z",
-      "agente": "perry",
-      "texto": "Perry tirou 1 do ar"
-    },
-    {
-      "em": "2026-12-08T10:17:15Z",
-      "agente": "lex",
-      "texto": "Lex reprovou uma matéria"
     }
   ],
   "hoje": {
-    "coletas": 248,
-    "itens_novos": 4,
-    "textos": 9,
-    "aprovadas": 2,
+    "coletas": 251,
+    "itens_novos": 6,
+    "textos": 10,
+    "aprovadas": 3,
     "devolvidas": 4,
     "reprovadas": 3,
     "publicadas": 2,
     "expiradas": 0,
     "quebras": 0,
     "posts_redes": 1,
-    "custo_ia_usd": 0.0139,
+    "custo_ia_usd": 0.015,
     "custo_ia_brl": 0.08,
     "no_ar": 102
   },
@@ -354,7 +354,7 @@
       "anuncios": {},
       "siga_instagram": 1
     },
-    "atualizado_em": "2026-12-08T14:16:31Z",
+    "atualizado_em": "2026-12-08T14:35:31Z",
     "estado": "ok",
     "ativos_agora": 0
   },
@@ -396,6 +396,6 @@
       "estado": "aguardando_permissao",
       "codigo": 10
     },
-    "atualizado_em": "2026-12-08T14:04:31Z"
+    "atualizado_em": "2026-12-08T14:34:31Z"
   }
 }
