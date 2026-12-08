@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "gerado_em": "2026-12-08T00:43:37Z",
+  "gerado_em": "2026-12-08T01:08:32Z",
   "intervalo_s": 5,
   "agentes": [
     {
@@ -28,15 +28,15 @@
       "id": "jimmy",
       "nome": "Jimmy",
       "estado": "ligado",
-      "acao": "Jimmy pôs a imagem de uma matéria",
-      "em": "2026-12-07T21:15:55Z"
+      "acao": "Jimmy recusou uma foto oficial (fora do padrão)",
+      "em": "2026-12-08T01:07:17Z"
     },
     {
       "id": "perry",
       "nome": "Perry",
       "estado": "ligado",
-      "acao": "Perry publicou 1 matéria",
-      "em": "2026-12-08T00:33:35Z"
+      "acao": "Perry postou no Instagram e no Facebook",
+      "em": "2026-12-08T00:47:12Z"
     },
     {
       "id": "krypto",
@@ -57,14 +57,14 @@
       "nome": "Kara",
       "estado": "ligado",
       "acao": "Kara conferiu Fábricas de Cultura (unidades da Zona Sul): nada novo",
-      "em": "2026-12-07T23:54:31Z"
+      "em": "2026-12-08T00:43:43Z"
     },
     {
       "id": "lucy",
       "nome": "Lucy",
       "estado": "ligado",
       "acao": "Lucy conferiu Bibliotecas municipais (Biblioteca Viva): nada novo",
-      "em": "2026-12-08T00:09:30Z"
+      "em": "2026-12-08T00:57:30Z"
     },
     {
       "id": "jonathan",
@@ -85,7 +85,7 @@
       "nome": "Steve",
       "estado": "ligado",
       "acao": "Steve conferiu CEJAM (processos seletivos na Zona Sul): nada novo",
-      "em": "2026-12-07T23:53:30Z"
+      "em": "2026-12-08T00:47:42Z"
     },
     {
       "id": "ron",
@@ -99,14 +99,14 @@
       "nome": "Pete",
       "estado": "ligado",
       "acao": "Pete conferiu Subprefeituras da Zona Sul (Prefeitura de SP): nada novo",
-      "em": "2026-12-08T00:06:18Z"
+      "em": "2026-12-08T00:56:44Z"
     },
     {
       "id": "cat",
       "nome": "Cat",
       "estado": "ligado",
       "acao": "Cat conferiu Prefeitura de São Paulo (notícias de todas as secretarias): nada novo",
-      "em": "2026-12-08T00:01:00Z"
+      "em": "2026-12-08T00:55:06Z"
     },
     {
       "id": "chloe",
@@ -120,14 +120,14 @@
       "nome": "Irons",
       "estado": "ligado",
       "acao": "Irons conferiu Metrô de São Paulo (Direto do Metrô e avisos): nada novo",
-      "em": "2026-12-08T00:33:09Z"
+      "em": "2026-12-08T00:58:53Z"
     },
     {
       "id": "natasha",
       "nome": "Natasha",
       "estado": "ligado",
       "acao": "Natasha conferiu Motiva Trilhos (ViaQuatro e ViaMobilidade): nada novo",
-      "em": "2026-12-08T00:31:30Z"
+      "em": "2026-12-08T00:59:29Z"
     },
     {
       "id": "nia",
@@ -138,6 +138,31 @@
     }
   ],
   "eventos": [
+    {
+      "em": "2026-12-08T01:07:17Z",
+      "agente": "jimmy",
+      "texto": "Jimmy recusou uma foto oficial (fora do padrão)"
+    },
+    {
+      "em": "2026-12-08T01:07:06Z",
+      "agente": "jimmy",
+      "texto": "Jimmy recusou uma foto oficial (fora do padrão)"
+    },
+    {
+      "em": "2026-12-08T01:06:57Z",
+      "agente": "jimmy",
+      "texto": "Jimmy recusou uma foto oficial (fora do padrão)"
+    },
+    {
+      "em": "2026-12-08T01:06:45Z",
+      "agente": "jimmy",
+      "texto": "Jimmy recusou uma foto oficial (fora do padrão)"
+    },
+    {
+      "em": "2026-12-08T00:47:12Z",
+      "agente": "perry",
+      "texto": "Perry postou no Instagram e no Facebook"
+    },
     {
       "em": "2026-12-08T00:39:00Z",
       "agente": "lex",
@@ -162,35 +187,10 @@
       "em": "2026-12-08T00:36:06Z",
       "agente": "lois",
       "texto": "Lois escreveu um texto"
-    },
-    {
-      "em": "2026-12-08T00:35:54Z",
-      "agente": "lex",
-      "texto": "Lex devolveu um texto para reescrita"
-    },
-    {
-      "em": "2026-12-08T00:35:46Z",
-      "agente": "lois",
-      "texto": "Lois escreveu um texto"
-    },
-    {
-      "em": "2026-12-08T00:33:35Z",
-      "agente": "perry",
-      "texto": "Perry publicou 1 matéria"
-    },
-    {
-      "em": "2026-12-08T00:33:34Z",
-      "agente": "lex",
-      "texto": "Lex aprovou uma matéria"
-    },
-    {
-      "em": "2026-12-08T00:33:28Z",
-      "agente": "lois",
-      "texto": "Lois escreveu um texto"
     }
   ],
   "hoje": {
-    "coletas": 465,
+    "coletas": 474,
     "itens_novos": 12,
     "textos": 18,
     "aprovadas": 13,
@@ -199,9 +199,9 @@
     "publicadas": 13,
     "expiradas": 0,
     "quebras": 0,
-    "posts_redes": 2,
-    "custo_ia_usd": 0.0859,
-    "custo_ia_brl": 0.46,
+    "posts_redes": 3,
+    "custo_ia_usd": 0.0952,
+    "custo_ia_brl": 0.51,
     "no_ar": 104
   },
   "ia": {
@@ -210,18 +210,18 @@
   },
   "audiencia": {
     "hoje": {
-      "visitas": 11,
-      "pessoas": 10,
-      "paginas_vistas": 14,
-      "tempo_medio_s": 7,
-      "rejeicao_pct": 82
+      "visitas": 14,
+      "pessoas": 12,
+      "paginas_vistas": 18,
+      "tempo_medio_s": 6,
+      "rejeicao_pct": 79
     },
     "d7": {
-      "visitas": 32,
-      "pessoas": 30,
-      "paginas_vistas": 46,
-      "tempo_medio_s": 27,
-      "rejeicao_pct": 91
+      "visitas": 35,
+      "pessoas": 32,
+      "paginas_vistas": 50,
+      "tempo_medio_s": 25,
+      "rejeicao_pct": 89
     },
     "serie_7d": [
       {
@@ -256,8 +256,8 @@
       },
       {
         "dia": "2026-12-07",
-        "paginas": 14,
-        "visitas": 10
+        "paginas": 18,
+        "visitas": 12
       }
     ],
     "paginas": [
@@ -290,14 +290,14 @@
         "n": 2
       },
       {
-        "x": "/noticias/resultado-da-eleicao-do-conselho-participativo-do-jabaquara-e/",
-        "n": 1
+        "x": "/noticias/enel-ainda-registrava-110-mil-unidades-sem-luz-na-capital-as/",
+        "n": 2
       }
     ],
     "paises": [
       {
         "x": "US",
-        "n": 17
+        "n": 19
       },
       {
         "x": "SE",
@@ -317,11 +317,11 @@
     "dispositivos": [
       {
         "x": "mobile",
-        "n": 18
+        "n": 19
       },
       {
         "x": "desktop",
-        "n": 9
+        "n": 10
       },
       {
         "x": "laptop",
@@ -331,11 +331,11 @@
     "referencias": [
       {
         "x": "m.facebook.com",
-        "n": 13
+        "n": 14
       },
       {
         "x": "facebook.com",
-        "n": 10
+        "n": 11
       },
       {
         "x": "l.facebook.com",
@@ -354,7 +354,7 @@
       "anuncios": {},
       "siga_instagram": 1
     },
-    "atualizado_em": "2026-12-08T00:43:02Z",
+    "atualizado_em": "2026-12-08T01:08:02Z",
     "estado": "ok",
     "ativos_agora": 0
   },
@@ -363,10 +363,16 @@
     "usuario": "planetazonasul",
     "seguidores": 8,
     "seguindo": 14,
-    "posts": 14,
+    "posts": 15,
     "curtidas": 5,
     "comentarios": 0,
     "ultimos": [
+      {
+        "em": "2026-12-08T00:46:50+0000",
+        "curtidas": 0,
+        "comentarios": 0,
+        "link": "https://www.instagram.com/p/Dgqv-7Elu8o/"
+      },
       {
         "em": "2026-12-07T22:00:58+0000",
         "curtidas": 0,
@@ -384,18 +390,12 @@
         "curtidas": 0,
         "comentarios": 0,
         "link": "https://www.instagram.com/p/Dgn4QQ-FqOs/"
-      },
-      {
-        "em": "2026-12-06T13:01:04+0000",
-        "curtidas": 0,
-        "comentarios": 0,
-        "link": "https://www.instagram.com/p/Dgm6ayvjHHt/"
       }
     ],
     "insights": {
       "estado": "aguardando_permissao",
       "codigo": 10
     },
-    "atualizado_em": "2026-12-08T00:36:02Z"
+    "atualizado_em": "2026-12-08T01:06:02Z"
   }
 }
