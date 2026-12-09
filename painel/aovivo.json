@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "gerado_em": "2026-12-09T15:09:42Z",
+  "gerado_em": "2026-12-09T15:18:37Z",
   "intervalo_s": 5,
   "agentes": [
     {
@@ -15,28 +15,28 @@
       "nome": "Lois",
       "estado": "ligado",
       "acao": "Lois escreveu um texto",
-      "em": "2026-12-09T10:44:52Z"
+      "em": "2026-12-09T15:16:59Z"
     },
     {
       "id": "lex",
       "nome": "Lex",
       "estado": "ligado",
-      "acao": "Lex aprovou um post",
-      "em": "2026-12-09T15:00:23Z"
+      "acao": "Lex aprovou uma matéria",
+      "em": "2026-12-09T15:17:08Z"
     },
     {
       "id": "jimmy",
       "nome": "Jimmy",
       "estado": "ligado",
       "acao": "Jimmy recusou uma foto oficial (fora do padrão)",
-      "em": "2026-12-09T15:00:49Z"
+      "em": "2026-12-09T15:17:26Z"
     },
     {
       "id": "perry",
       "nome": "Perry",
       "estado": "ligado",
-      "acao": "Perry postou no Instagram e no Facebook",
-      "em": "2026-12-09T15:01:32Z"
+      "acao": "Perry montou o site (sem mudança)",
+      "em": "2026-12-09T15:08:31Z"
     },
     {
       "id": "krypto",
@@ -56,8 +56,8 @@
       "id": "kara",
       "nome": "Kara",
       "estado": "ligado",
-      "acao": "Kara conferiu Fábricas de Cultura (unidades da Zona Sul): nada novo",
-      "em": "2026-12-09T14:34:30Z"
+      "acao": "Kara conferiu Fábricas de Cultura (unidades da Zona Sul): 3 novos",
+      "em": "2026-12-09T15:16:22Z"
     },
     {
       "id": "lucy",
@@ -106,7 +106,7 @@
       "nome": "Cat",
       "estado": "ligado",
       "acao": "Cat conferiu Prefeitura de São Paulo (notícias de todas as secretarias): nada novo",
-      "em": "2026-12-09T14:29:07Z"
+      "em": "2026-12-09T15:15:07Z"
     },
     {
       "id": "chloe",
@@ -120,7 +120,7 @@
       "nome": "Irons",
       "estado": "ligado",
       "acao": "Irons conferiu Metrô de São Paulo (Direto do Metrô e avisos): nada novo",
-      "em": "2026-12-09T15:04:32Z"
+      "em": "2026-12-09T15:16:57Z"
     },
     {
       "id": "natasha",
@@ -139,6 +139,41 @@
   ],
   "eventos": [
     {
+      "em": "2026-12-09T15:17:26Z",
+      "agente": "jimmy",
+      "texto": "Jimmy recusou uma foto oficial (fora do padrão)"
+    },
+    {
+      "em": "2026-12-09T15:17:08Z",
+      "agente": "lex",
+      "texto": "Lex aprovou uma matéria"
+    },
+    {
+      "em": "2026-12-09T15:16:59Z",
+      "agente": "lois",
+      "texto": "Lois escreveu um texto"
+    },
+    {
+      "em": "2026-12-09T15:16:51Z",
+      "agente": "jimmy",
+      "texto": "Jimmy recusou uma foto oficial (fora do padrão)"
+    },
+    {
+      "em": "2026-12-09T15:16:35Z",
+      "agente": "lex",
+      "texto": "Lex aprovou uma matéria"
+    },
+    {
+      "em": "2026-12-09T15:16:29Z",
+      "agente": "lois",
+      "texto": "Lois escreveu um texto"
+    },
+    {
+      "em": "2026-12-09T15:16:22Z",
+      "agente": "kara",
+      "texto": "Kara conferiu Fábricas de Cultura (unidades da Zona Sul): 3 novos"
+    },
+    {
       "em": "2026-12-09T15:01:32Z",
       "agente": "perry",
       "texto": "Perry postou no Instagram e no Facebook"
@@ -152,56 +187,21 @@
       "em": "2026-12-09T15:00:23Z",
       "agente": "lex",
       "texto": "Lex aprovou um post"
-    },
-    {
-      "em": "2026-12-09T15:00:23Z",
-      "agente": "nia",
-      "texto": "Nia montou um post"
-    },
-    {
-      "em": "2026-12-09T11:24:05Z",
-      "agente": "jimmy",
-      "texto": "Jimmy recusou uma foto oficial (fora do padrão)"
-    },
-    {
-      "em": "2026-12-09T10:45:14Z",
-      "agente": "perry",
-      "texto": "Perry publicou 1 matéria"
-    },
-    {
-      "em": "2026-12-09T10:45:13Z",
-      "agente": "jimmy",
-      "texto": "Jimmy pôs a imagem de uma matéria"
-    },
-    {
-      "em": "2026-12-09T10:44:57Z",
-      "agente": "lex",
-      "texto": "Lex aprovou uma matéria"
-    },
-    {
-      "em": "2026-12-09T10:44:52Z",
-      "agente": "lois",
-      "texto": "Lois escreveu um texto"
-    },
-    {
-      "em": "2026-12-09T10:44:43Z",
-      "agente": "kara",
-      "texto": "Kara conferiu Fábricas de Cultura (unidades da Zona Sul): 1 novo"
     }
   ],
   "hoje": {
-    "coletas": 264,
-    "itens_novos": 2,
-    "textos": 3,
-    "aprovadas": 2,
+    "coletas": 267,
+    "itens_novos": 5,
+    "textos": 5,
+    "aprovadas": 4,
     "devolvidas": 1,
     "reprovadas": 0,
     "publicadas": 2,
     "expiradas": 0,
     "quebras": 0,
     "posts_redes": 2,
-    "custo_ia_usd": 0.0243,
-    "custo_ia_brl": 0.13,
+    "custo_ia_usd": 0.0302,
+    "custo_ia_brl": 0.16,
     "no_ar": 99
   },
   "ia": {
@@ -358,7 +358,7 @@
       "anuncios": {},
       "siga_instagram": 1
     },
-    "atualizado_em": "2026-12-09T15:09:32Z",
+    "atualizado_em": "2026-12-09T15:18:32Z",
     "estado": "ok",
     "ativos_agora": 0
   },
