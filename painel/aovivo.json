@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "gerado_em": "2026-12-09T21:46:43Z",
+  "gerado_em": "2026-12-09T21:56:48Z",
   "intervalo_s": 5,
   "agentes": [
     {
@@ -15,28 +15,28 @@
       "nome": "Lois",
       "estado": "ligado",
       "acao": "Lois escreveu um texto",
-      "em": "2026-12-09T19:43:17Z"
+      "em": "2026-12-09T21:51:38Z"
     },
     {
       "id": "lex",
       "nome": "Lex",
       "estado": "ligado",
-      "acao": "Lex reprovou uma matéria",
-      "em": "2026-12-09T19:43:27Z"
+      "acao": "Lex aprovou uma matéria",
+      "em": "2026-12-09T21:51:45Z"
     },
     {
       "id": "jimmy",
       "nome": "Jimmy",
       "estado": "ligado",
-      "acao": "Jimmy recusou uma foto oficial (fora do padrão)",
-      "em": "2026-12-09T21:13:45Z"
+      "acao": "Jimmy pôs a imagem de uma matéria",
+      "em": "2026-12-09T21:52:52Z"
     },
     {
       "id": "perry",
       "nome": "Perry",
       "estado": "ligado",
       "acao": "Perry montou o site (sem mudança)",
-      "em": "2026-12-09T21:13:49Z"
+      "em": "2026-12-09T21:45:31Z"
     },
     {
       "id": "krypto",
@@ -64,7 +64,7 @@
       "nome": "Lucy",
       "estado": "ligado",
       "acao": "Lucy conferiu Bibliotecas municipais (Biblioteca Viva): nada novo",
-      "em": "2026-12-09T20:59:44Z"
+      "em": "2026-12-09T21:53:30Z"
     },
     {
       "id": "jonathan",
@@ -85,14 +85,14 @@
       "nome": "Steve",
       "estado": "ligado",
       "acao": "Steve conferiu CEJAM (processos seletivos na Zona Sul): nada novo",
-      "em": "2026-12-09T20:54:30Z"
+      "em": "2026-12-09T21:49:34Z"
     },
     {
       "id": "ron",
       "nome": "Ron",
       "estado": "ligado",
-      "acao": "Ron conferiu CIEE (estágio e aprendiz na Zona Sul): nada novo",
-      "em": "2026-12-09T21:03:30Z"
+      "acao": "Ron conferiu CIEE (estágio e aprendiz na Zona Sul): 3 novos",
+      "em": "2026-12-09T21:49:39Z"
     },
     {
       "id": "pete",
@@ -127,7 +127,7 @@
       "nome": "Natasha",
       "estado": "ligado",
       "acao": "Natasha conferiu Motiva Trilhos (ViaQuatro e ViaMobilidade): nada novo",
-      "em": "2026-12-09T21:39:30Z"
+      "em": "2026-12-09T21:52:33Z"
     },
     {
       "id": "nia",
@@ -139,69 +139,69 @@
   ],
   "eventos": [
     {
-      "em": "2026-12-09T21:13:45Z",
+      "em": "2026-12-09T21:52:52Z",
+      "agente": "jimmy",
+      "texto": "Jimmy pôs a imagem de uma matéria"
+    },
+    {
+      "em": "2026-12-09T21:52:38Z",
       "agente": "jimmy",
       "texto": "Jimmy recusou uma foto oficial (fora do padrão)"
     },
     {
-      "em": "2026-12-09T20:54:58Z",
+      "em": "2026-12-09T21:52:22Z",
       "agente": "jimmy",
       "texto": "Jimmy recusou uma foto oficial (fora do padrão)"
     },
     {
-      "em": "2026-12-09T20:54:45Z",
+      "em": "2026-12-09T21:52:06Z",
       "agente": "jimmy",
       "texto": "Jimmy recusou uma foto oficial (fora do padrão)"
     },
     {
-      "em": "2026-12-09T19:43:42Z",
-      "agente": "jimmy",
-      "texto": "Jimmy recusou uma foto oficial (fora do padrão)"
-    },
-    {
-      "em": "2026-12-09T19:43:27Z",
+      "em": "2026-12-09T21:51:45Z",
       "agente": "lex",
-      "texto": "Lex reprovou uma matéria"
+      "texto": "Lex aprovou uma matéria"
     },
     {
-      "em": "2026-12-09T19:43:17Z",
+      "em": "2026-12-09T21:51:38Z",
       "agente": "lois",
       "texto": "Lois escreveu um texto"
     },
     {
-      "em": "2026-12-09T19:43:06Z",
+      "em": "2026-12-09T21:51:32Z",
       "agente": "lex",
       "texto": "Lex devolveu um texto para reescrita"
     },
     {
-      "em": "2026-12-09T19:42:55Z",
+      "em": "2026-12-09T21:51:23Z",
       "agente": "lois",
       "texto": "Lois escreveu um texto"
     },
     {
-      "em": "2026-12-09T19:18:07Z",
+      "em": "2026-12-09T21:51:18Z",
       "agente": "jimmy",
-      "texto": "Jimmy recusou uma foto oficial (fora do padrão)"
+      "texto": "Jimmy pôs a imagem de uma matéria"
     },
     {
-      "em": "2026-12-09T19:17:58Z",
+      "em": "2026-12-09T21:51:08Z",
       "agente": "jimmy",
       "texto": "Jimmy recusou uma foto oficial (fora do padrão)"
     }
   ],
   "hoje": {
-    "coletas": 405,
-    "itens_novos": 8,
-    "textos": 13,
-    "aprovadas": 7,
-    "devolvidas": 4,
+    "coletas": 409,
+    "itens_novos": 11,
+    "textos": 18,
+    "aprovadas": 10,
+    "devolvidas": 6,
     "reprovadas": 2,
     "publicadas": 7,
     "expiradas": 0,
     "quebras": 0,
     "posts_redes": 2,
-    "custo_ia_usd": 0.115,
-    "custo_ia_brl": 0.62,
+    "custo_ia_usd": 0.1418,
+    "custo_ia_brl": 0.77,
     "no_ar": 104
   },
   "ia": {
@@ -358,7 +358,7 @@
       "anuncios": {},
       "siga_instagram": 1
     },
-    "atualizado_em": "2026-12-09T21:46:33Z",
+    "atualizado_em": "2026-12-09T21:56:33Z",
     "estado": "ok",
     "ativos_agora": 0
   },
@@ -400,6 +400,6 @@
       "estado": "aguardando_permissao",
       "codigo": 10
     },
-    "atualizado_em": "2026-12-09T21:34:33Z"
+    "atualizado_em": "2026-12-09T21:49:33Z"
   }
 }
