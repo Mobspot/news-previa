@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "gerado_em": "2026-12-09T14:53:47Z",
+  "gerado_em": "2026-12-09T15:09:42Z",
   "intervalo_s": 5,
   "agentes": [
     {
@@ -21,22 +21,22 @@
       "id": "lex",
       "nome": "Lex",
       "estado": "ligado",
-      "acao": "Lex aprovou uma matéria",
-      "em": "2026-12-09T10:44:57Z"
+      "acao": "Lex aprovou um post",
+      "em": "2026-12-09T15:00:23Z"
     },
     {
       "id": "jimmy",
       "nome": "Jimmy",
       "estado": "ligado",
       "acao": "Jimmy recusou uma foto oficial (fora do padrão)",
-      "em": "2026-12-09T11:24:05Z"
+      "em": "2026-12-09T15:00:49Z"
     },
     {
       "id": "perry",
       "nome": "Perry",
       "estado": "ligado",
-      "acao": "Perry montou o site (sem mudança)",
-      "em": "2026-12-09T14:20:39Z"
+      "acao": "Perry postou no Instagram e no Facebook",
+      "em": "2026-12-09T15:01:32Z"
     },
     {
       "id": "krypto",
@@ -50,7 +50,7 @@
       "nome": "Lana",
       "estado": "ligado",
       "acao": "Lana conferiu CEUs da Prefeitura (SME): nada novo",
-      "em": "2026-12-09T14:13:05Z"
+      "em": "2026-12-09T15:06:17Z"
     },
     {
       "id": "kara",
@@ -85,7 +85,7 @@
       "nome": "Steve",
       "estado": "ligado",
       "acao": "Steve conferiu CEJAM (processos seletivos na Zona Sul): nada novo",
-      "em": "2026-12-09T14:23:30Z"
+      "em": "2026-12-09T15:04:30Z"
     },
     {
       "id": "ron",
@@ -113,31 +113,51 @@
       "nome": "Chloe",
       "estado": "ligado",
       "acao": "Chloe conferiu Agência SP (Governo do Estado): nada novo",
-      "em": "2026-12-09T14:02:55Z"
+      "em": "2026-12-09T14:56:36Z"
     },
     {
       "id": "irons",
       "nome": "Irons",
       "estado": "ligado",
       "acao": "Irons conferiu Metrô de São Paulo (Direto do Metrô e avisos): nada novo",
-      "em": "2026-12-09T14:52:35Z"
+      "em": "2026-12-09T15:04:32Z"
     },
     {
       "id": "natasha",
       "nome": "Natasha",
       "estado": "ligado",
       "acao": "Natasha conferiu Motiva Trilhos (ViaQuatro e ViaMobilidade): nada novo",
-      "em": "2026-12-09T14:41:30Z"
+      "em": "2026-12-09T15:08:30Z"
     },
     {
       "id": "nia",
       "nome": "Nia",
       "estado": "ligado",
-      "acao": "Nia montou reel um post",
-      "em": "2026-12-09T10:30:30Z"
+      "acao": "Nia montou um post",
+      "em": "2026-12-09T15:00:23Z"
     }
   ],
   "eventos": [
+    {
+      "em": "2026-12-09T15:01:32Z",
+      "agente": "perry",
+      "texto": "Perry postou no Instagram e no Facebook"
+    },
+    {
+      "em": "2026-12-09T15:00:49Z",
+      "agente": "jimmy",
+      "texto": "Jimmy recusou uma foto oficial (fora do padrão)"
+    },
+    {
+      "em": "2026-12-09T15:00:23Z",
+      "agente": "lex",
+      "texto": "Lex aprovou um post"
+    },
+    {
+      "em": "2026-12-09T15:00:23Z",
+      "agente": "nia",
+      "texto": "Nia montou um post"
+    },
     {
       "em": "2026-12-09T11:24:05Z",
       "agente": "jimmy",
@@ -167,30 +187,10 @@
       "em": "2026-12-09T10:44:43Z",
       "agente": "kara",
       "texto": "Kara conferiu Fábricas de Cultura (unidades da Zona Sul): 1 novo"
-    },
-    {
-      "em": "2026-12-09T10:31:55Z",
-      "agente": "perry",
-      "texto": "Perry postou no Instagram e no Facebook"
-    },
-    {
-      "em": "2026-12-09T10:30:30Z",
-      "agente": "nia",
-      "texto": "Nia montou reel um post"
-    },
-    {
-      "em": "2026-12-09T03:30:24Z",
-      "agente": "perry",
-      "texto": "Perry publicou 1 matéria"
-    },
-    {
-      "em": "2026-12-09T03:26:50Z",
-      "agente": "jimmy",
-      "texto": "Jimmy pôs a imagem de uma matéria"
     }
   ],
   "hoje": {
-    "coletas": 258,
+    "coletas": 264,
     "itens_novos": 2,
     "textos": 3,
     "aprovadas": 2,
@@ -199,9 +199,9 @@
     "publicadas": 2,
     "expiradas": 0,
     "quebras": 0,
-    "posts_redes": 1,
-    "custo_ia_usd": 0.0211,
-    "custo_ia_brl": 0.11,
+    "posts_redes": 2,
+    "custo_ia_usd": 0.0243,
+    "custo_ia_brl": 0.13,
     "no_ar": 99
   },
   "ia": {
@@ -210,17 +210,17 @@
   },
   "audiencia": {
     "hoje": {
-      "visitas": 1,
-      "pessoas": 1,
-      "paginas_vistas": 1,
+      "visitas": 2,
+      "pessoas": 2,
+      "paginas_vistas": 2,
       "tempo_medio_s": 0,
       "rejeicao_pct": 100
     },
     "d7": {
-      "visitas": 49,
-      "pessoas": 45,
-      "paginas_vistas": 77,
-      "tempo_medio_s": 35,
+      "visitas": 50,
+      "pessoas": 46,
+      "paginas_vistas": 78,
+      "tempo_medio_s": 34,
       "rejeicao_pct": 84
     },
     "serie_7d": [
@@ -256,8 +256,8 @@
       },
       {
         "dia": "2026-12-09",
-        "paginas": 1,
-        "visitas": 1
+        "paginas": 2,
+        "visitas": 2
       }
     ],
     "paginas": [
@@ -309,7 +309,7 @@
       },
       {
         "x": "IE",
-        "n": 4
+        "n": 5
       },
       {
         "x": "JP",
@@ -325,7 +325,7 @@
       },
       {
         "x": "desktop",
-        "n": 13
+        "n": 14
       },
       {
         "x": "laptop",
@@ -335,7 +335,7 @@
     "referencias": [
       {
         "x": "facebook.com",
-        "n": 14
+        "n": 15
       },
       {
         "x": "m.facebook.com",
@@ -358,7 +358,7 @@
       "anuncios": {},
       "siga_instagram": 1
     },
-    "atualizado_em": "2026-12-09T14:53:32Z",
+    "atualizado_em": "2026-12-09T15:09:32Z",
     "estado": "ok",
     "ativos_agora": 0
   },
@@ -367,10 +367,16 @@
     "usuario": "planetazonasul",
     "seguidores": 8,
     "seguindo": 15,
-    "posts": 19,
+    "posts": 20,
     "curtidas": 5,
     "comentarios": 0,
     "ultimos": [
+      {
+        "em": "2026-12-09T15:01:23+0000",
+        "curtidas": 0,
+        "comentarios": 0,
+        "link": "https://www.instagram.com/p/Dgu2ksUltcm/"
+      },
       {
         "em": "2026-12-09T10:31:43+0000",
         "curtidas": 0,
@@ -388,18 +394,12 @@
         "curtidas": 0,
         "comentarios": 0,
         "link": "https://www.instagram.com/p/DgsRyfhlmTJ/"
-      },
-      {
-        "em": "2026-12-08T10:31:53+0000",
-        "curtidas": 0,
-        "comentarios": 0,
-        "link": "https://www.instagram.com/reel/Dgry6fSq5oX/"
       }
     ],
     "insights": {
       "estado": "aguardando_permissao",
       "codigo": 10
     },
-    "atualizado_em": "2026-12-09T14:49:32Z"
+    "atualizado_em": "2026-12-09T15:04:32Z"
   }
 }
