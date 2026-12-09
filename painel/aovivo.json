@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "gerado_em": "2026-12-09T18:59:43Z",
+  "gerado_em": "2026-12-09T19:17:18Z",
   "intervalo_s": 5,
   "agentes": [
     {
@@ -15,28 +15,28 @@
       "nome": "Lois",
       "estado": "ligado",
       "acao": "Lois escreveu um texto",
-      "em": "2026-12-09T18:50:16Z"
+      "em": "2026-12-09T19:15:39Z"
     },
     {
       "id": "lex",
       "nome": "Lex",
       "estado": "ligado",
-      "acao": "Lex reprovou uma matéria",
-      "em": "2026-12-09T18:50:26Z"
+      "acao": "Lex aprovou uma matéria",
+      "em": "2026-12-09T19:15:43Z"
     },
     {
       "id": "jimmy",
       "nome": "Jimmy",
       "estado": "ligado",
       "acao": "Jimmy recusou uma foto oficial (fora do padrão)",
-      "em": "2026-12-09T18:55:44Z"
+      "em": "2026-12-09T19:16:05Z"
     },
     {
       "id": "perry",
       "nome": "Perry",
       "estado": "ligado",
-      "acao": "Perry publicou 1 matéria",
-      "em": "2026-12-09T18:48:13Z"
+      "acao": "Perry montou o site (sem mudança)",
+      "em": "2026-12-09T18:58:31Z"
     },
     {
       "id": "krypto",
@@ -50,7 +50,7 @@
       "nome": "Lana",
       "estado": "ligado",
       "acao": "Lana conferiu CEUs da Prefeitura (SME): nada novo",
-      "em": "2026-12-09T18:26:05Z"
+      "em": "2026-12-09T19:16:25Z"
     },
     {
       "id": "kara",
@@ -71,7 +71,7 @@
       "nome": "Jonathan",
       "estado": "ligado",
       "acao": "Jonathan conferiu Senai SP: nada novo",
-      "em": "2026-12-09T18:11:11Z"
+      "em": "2026-12-09T19:04:33Z"
     },
     {
       "id": "martha",
@@ -85,7 +85,7 @@
       "nome": "Steve",
       "estado": "ligado",
       "acao": "Steve conferiu CEJAM (processos seletivos na Zona Sul): nada novo",
-      "em": "2026-12-09T18:20:39Z"
+      "em": "2026-12-09T19:15:07Z"
     },
     {
       "id": "ron",
@@ -99,14 +99,14 @@
       "nome": "Pete",
       "estado": "ligado",
       "acao": "Pete conferiu Subprefeituras da Zona Sul (Prefeitura de SP): nada novo",
-      "em": "2026-12-09T18:29:05Z"
+      "em": "2026-12-09T19:15:41Z"
     },
     {
       "id": "cat",
       "nome": "Cat",
       "estado": "ligado",
-      "acao": "Cat conferiu Prefeitura de São Paulo (notícias de todas as secretarias): nada novo",
-      "em": "2026-12-09T18:34:06Z"
+      "acao": "Cat conferiu Prefeitura de São Paulo (notícias de todas as secretarias): 1 novo",
+      "em": "2026-12-09T19:15:11Z"
     },
     {
       "id": "chloe",
@@ -120,14 +120,14 @@
       "nome": "Irons",
       "estado": "ligado",
       "acao": "Irons conferiu Metrô de São Paulo (Direto do Metrô e avisos): nada novo",
-      "em": "2026-12-09T18:50:18Z"
+      "em": "2026-12-09T19:16:10Z"
     },
     {
       "id": "natasha",
       "nome": "Natasha",
       "estado": "ligado",
       "acao": "Natasha conferiu Motiva Trilhos (ViaQuatro e ViaMobilidade): nada novo",
-      "em": "2026-12-09T18:58:30Z"
+      "em": "2026-12-09T19:12:09Z"
     },
     {
       "id": "nia",
@@ -138,6 +138,31 @@
     }
   ],
   "eventos": [
+    {
+      "em": "2026-12-09T19:16:05Z",
+      "agente": "jimmy",
+      "texto": "Jimmy recusou uma foto oficial (fora do padrão)"
+    },
+    {
+      "em": "2026-12-09T19:15:56Z",
+      "agente": "jimmy",
+      "texto": "Jimmy recusou uma foto oficial (fora do padrão)"
+    },
+    {
+      "em": "2026-12-09T19:15:43Z",
+      "agente": "lex",
+      "texto": "Lex aprovou uma matéria"
+    },
+    {
+      "em": "2026-12-09T19:15:39Z",
+      "agente": "lois",
+      "texto": "Lois escreveu um texto"
+    },
+    {
+      "em": "2026-12-09T19:15:11Z",
+      "agente": "cat",
+      "texto": "Cat conferiu Prefeitura de São Paulo (notícias de todas as secretarias): 1 novo"
+    },
     {
       "em": "2026-12-09T18:55:44Z",
       "agente": "jimmy",
@@ -162,46 +187,21 @@
       "em": "2026-12-09T18:50:41Z",
       "agente": "jimmy",
       "texto": "Jimmy recusou uma foto oficial (fora do padrão)"
-    },
-    {
-      "em": "2026-12-09T18:50:26Z",
-      "agente": "lex",
-      "texto": "Lex reprovou uma matéria"
-    },
-    {
-      "em": "2026-12-09T18:50:16Z",
-      "agente": "lois",
-      "texto": "Lois escreveu um texto"
-    },
-    {
-      "em": "2026-12-09T18:50:07Z",
-      "agente": "lex",
-      "texto": "Lex devolveu um texto para reescrita"
-    },
-    {
-      "em": "2026-12-09T18:49:57Z",
-      "agente": "lois",
-      "texto": "Lois escreveu um texto"
-    },
-    {
-      "em": "2026-12-09T18:48:13Z",
-      "agente": "perry",
-      "texto": "Perry publicou 1 matéria"
     }
   ],
   "hoje": {
-    "coletas": 345,
-    "itens_novos": 7,
-    "textos": 10,
-    "aprovadas": 6,
+    "coletas": 353,
+    "itens_novos": 8,
+    "textos": 11,
+    "aprovadas": 7,
     "devolvidas": 3,
     "reprovadas": 1,
     "publicadas": 6,
     "expiradas": 0,
     "quebras": 0,
     "posts_redes": 2,
-    "custo_ia_usd": 0.0944,
-    "custo_ia_brl": 0.51,
+    "custo_ia_usd": 0.099,
+    "custo_ia_brl": 0.53,
     "no_ar": 103
   },
   "ia": {
@@ -358,7 +358,7 @@
       "anuncios": {},
       "siga_instagram": 1
     },
-    "atualizado_em": "2026-12-09T18:59:33Z",
+    "atualizado_em": "2026-12-09T19:16:33Z",
     "estado": "ok",
     "ativos_agora": 0
   },
@@ -400,6 +400,6 @@
       "estado": "aguardando_permissao",
       "codigo": 10
     },
-    "atualizado_em": "2026-12-09T18:49:33Z"
+    "atualizado_em": "2026-12-09T19:04:33Z"
   }
 }
