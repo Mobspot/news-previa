@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "gerado_em": "2026-12-09T11:21:47Z",
+  "gerado_em": "2026-12-09T11:31:47Z",
   "intervalo_s": 5,
   "agentes": [
     {
@@ -28,15 +28,15 @@
       "id": "jimmy",
       "nome": "Jimmy",
       "estado": "ligado",
-      "acao": "Jimmy pôs a imagem de uma matéria",
-      "em": "2026-12-09T10:45:13Z"
+      "acao": "Jimmy recusou uma foto oficial (fora do padrão)",
+      "em": "2026-12-09T11:24:05Z"
     },
     {
       "id": "perry",
       "nome": "Perry",
       "estado": "ligado",
-      "acao": "Perry publicou 1 matéria",
-      "em": "2026-12-09T10:45:14Z"
+      "acao": "Perry montou o site (sem mudança)",
+      "em": "2026-12-09T11:20:37Z"
     },
     {
       "id": "krypto",
@@ -56,8 +56,8 @@
       "id": "kara",
       "nome": "Kara",
       "estado": "ligado",
-      "acao": "Kara conferiu Fábricas de Cultura (unidades da Zona Sul): 1 novo",
-      "em": "2026-12-09T10:44:43Z"
+      "acao": "Kara conferiu Fábricas de Cultura (unidades da Zona Sul): nada novo",
+      "em": "2026-12-09T11:28:30Z"
     },
     {
       "id": "lucy",
@@ -92,7 +92,7 @@
       "nome": "Ron",
       "estado": "ligado",
       "acao": "Ron conferiu CIEE (estágio e aprendiz na Zona Sul): nada novo",
-      "em": "2026-12-09T10:37:06Z"
+      "em": "2026-12-09T11:28:30Z"
     },
     {
       "id": "pete",
@@ -120,14 +120,14 @@
       "nome": "Irons",
       "estado": "ligado",
       "acao": "Irons conferiu Metrô de São Paulo (Direto do Metrô e avisos): nada novo",
-      "em": "2026-12-09T11:09:09Z"
+      "em": "2026-12-09T11:23:43Z"
     },
     {
       "id": "natasha",
       "nome": "Natasha",
       "estado": "ligado",
       "acao": "Natasha conferiu Motiva Trilhos (ViaQuatro e ViaMobilidade): nada novo",
-      "em": "2026-12-09T11:12:30Z"
+      "em": "2026-12-09T11:25:24Z"
     },
     {
       "id": "nia",
@@ -138,6 +138,11 @@
     }
   ],
   "eventos": [
+    {
+      "em": "2026-12-09T11:24:05Z",
+      "agente": "jimmy",
+      "texto": "Jimmy recusou uma foto oficial (fora do padrão)"
+    },
     {
       "em": "2026-12-09T10:45:14Z",
       "agente": "perry",
@@ -182,15 +187,10 @@
       "em": "2026-12-09T03:26:50Z",
       "agente": "jimmy",
       "texto": "Jimmy pôs a imagem de uma matéria"
-    },
-    {
-      "em": "2026-12-09T03:26:34Z",
-      "agente": "jimmy",
-      "texto": "Jimmy recusou uma foto oficial (fora do padrão)"
     }
   ],
   "hoje": {
-    "coletas": 181,
+    "coletas": 185,
     "itens_novos": 2,
     "textos": 3,
     "aprovadas": 2,
@@ -200,8 +200,8 @@
     "expiradas": 0,
     "quebras": 0,
     "posts_redes": 1,
-    "custo_ia_usd": 0.0174,
-    "custo_ia_brl": 0.09,
+    "custo_ia_usd": 0.0211,
+    "custo_ia_brl": 0.11,
     "no_ar": 99
   },
   "ia": {
@@ -358,7 +358,7 @@
       "anuncios": {},
       "siga_instagram": 1
     },
-    "atualizado_em": "2026-12-09T11:21:32Z",
+    "atualizado_em": "2026-12-09T11:31:32Z",
     "estado": "ok",
     "ativos_agora": 0
   },
