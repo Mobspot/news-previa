@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "gerado_em": "2026-12-10T23:21:46Z",
+  "gerado_em": "2026-12-10T23:37:06Z",
   "intervalo_s": 5,
   "agentes": [
     {
@@ -15,14 +15,14 @@
       "nome": "Lois",
       "estado": "ligado",
       "acao": "Lois escreveu um texto",
-      "em": "2026-12-10T19:37:20Z"
+      "em": "2026-12-10T23:35:41Z"
     },
     {
       "id": "lex",
       "nome": "Lex",
       "estado": "ligado",
-      "acao": "Lex aprovou um post",
-      "em": "2026-12-10T22:00:18Z"
+      "acao": "Lex aprovou uma matéria",
+      "em": "2026-12-10T23:35:45Z"
     },
     {
       "id": "jimmy",
@@ -36,7 +36,7 @@
       "nome": "Perry",
       "estado": "ligado",
       "acao": "Perry montou o site (sem mudança)",
-      "em": "2026-12-10T22:45:36Z"
+      "em": "2026-12-10T23:20:31Z"
     },
     {
       "id": "krypto",
@@ -50,7 +50,7 @@
       "nome": "Lana",
       "estado": "ligado",
       "acao": "Lana conferiu CEUs da Prefeitura (SME): nada novo",
-      "em": "2026-12-10T22:28:53Z"
+      "em": "2026-12-10T23:23:05Z"
     },
     {
       "id": "kara",
@@ -84,15 +84,15 @@
       "id": "steve",
       "nome": "Steve",
       "estado": "ligado",
-      "acao": "Steve conferiu CEJAM (processos seletivos na Zona Sul): nada novo",
-      "em": "2026-12-10T22:46:50Z"
+      "acao": "Steve conferiu CEJAM (processos seletivos na Zona Sul): 1 novo",
+      "em": "2026-12-10T23:35:34Z"
     },
     {
       "id": "ron",
       "nome": "Ron",
       "estado": "ligado",
       "acao": "Ron conferiu CIEE (estágio e aprendiz na Zona Sul): nada novo",
-      "em": "2026-12-10T22:39:30Z"
+      "em": "2026-12-10T23:33:35Z"
     },
     {
       "id": "pete",
@@ -120,14 +120,14 @@
       "nome": "Irons",
       "estado": "ligado",
       "acao": "Irons conferiu Metrô de São Paulo (Direto do Metrô e avisos): nada novo",
-      "em": "2026-12-10T23:12:30Z"
+      "em": "2026-12-10T23:26:45Z"
     },
     {
       "id": "natasha",
       "nome": "Natasha",
       "estado": "ligado",
       "acao": "Natasha conferiu Motiva Trilhos (ViaQuatro e ViaMobilidade): nada novo",
-      "em": "2026-12-10T23:13:30Z"
+      "em": "2026-12-10T23:26:43Z"
     },
     {
       "id": "nia",
@@ -138,6 +138,21 @@
     }
   ],
   "eventos": [
+    {
+      "em": "2026-12-10T23:35:45Z",
+      "agente": "lex",
+      "texto": "Lex aprovou uma matéria"
+    },
+    {
+      "em": "2026-12-10T23:35:41Z",
+      "agente": "lois",
+      "texto": "Lois escreveu um texto"
+    },
+    {
+      "em": "2026-12-10T23:35:34Z",
+      "agente": "steve",
+      "texto": "Steve conferiu CEJAM (processos seletivos na Zona Sul): 1 novo"
+    },
     {
       "em": "2026-12-10T22:39:30Z",
       "agente": "krypto",
@@ -172,35 +187,20 @@
       "em": "2026-12-10T22:00:14Z",
       "agente": "arte",
       "texto": "Arte fallback template antigo um post"
-    },
-    {
-      "em": "2026-12-10T21:14:21Z",
-      "agente": "jimmy",
-      "texto": "Jimmy recusou uma foto oficial (fora do padrão)"
-    },
-    {
-      "em": "2026-12-10T20:55:56Z",
-      "agente": "jimmy",
-      "texto": "Jimmy recusou uma foto oficial (fora do padrão)"
-    },
-    {
-      "em": "2026-12-10T20:55:43Z",
-      "agente": "jimmy",
-      "texto": "Jimmy recusou uma foto oficial (fora do padrão)"
     }
   ],
   "hoje": {
-    "coletas": 438,
-    "itens_novos": 7,
-    "textos": 9,
-    "aprovadas": 4,
+    "coletas": 443,
+    "itens_novos": 8,
+    "textos": 10,
+    "aprovadas": 5,
     "devolvidas": 2,
     "reprovadas": 3,
     "publicadas": 4,
     "expiradas": 0,
     "quebras": 1,
     "posts_redes": 2,
-    "custo_ia_usd": 1.2439,
+    "custo_ia_usd": 1.2448,
     "custo_ia_brl": 6.72,
     "no_ar": 105
   },
@@ -358,7 +358,7 @@
       "anuncios": {},
       "siga_instagram": 1
     },
-    "atualizado_em": "2026-12-10T23:21:26Z",
+    "atualizado_em": "2026-12-10T23:36:26Z",
     "estado": "ok",
     "ativos_agora": 0
   },
@@ -400,6 +400,6 @@
       "estado": "aguardando_permissao",
       "codigo": 10
     },
-    "atualizado_em": "2026-12-10T23:19:31Z"
+    "atualizado_em": "2026-12-10T23:34:31Z"
   }
 }
