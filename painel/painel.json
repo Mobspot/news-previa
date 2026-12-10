@@ -1,11 +1,11 @@
 {
   "v": 1,
-  "gerado_em": "2026-12-10T17:01:22.436Z",
+  "gerado_em": "2026-12-10T17:11:00.940Z",
   "demonstracao": false,
   "local": true,
-  "monitor_atualizado_em": "2026-12-10T17:00:30Z",
+  "monitor_atualizado_em": "2026-12-10T17:10:34Z",
   "monitor_atrasado": false,
-  "ultima_coleta": "2026-12-10T17:00:30.000Z",
+  "ultima_coleta": "2026-12-10T17:09:06.000Z",
   "robos": [
     {
       "id": "ceu-sme",
@@ -75,7 +75,7 @@
       "nome": "Prefeitura de São Paulo (notícias de todas as secretarias)",
       "estado": "ok",
       "sinal": null,
-      "ultima_coleta": "2026-12-10T16:14:06.000Z"
+      "ultima_coleta": "2026-12-10T17:09:06.000Z"
     },
     {
       "id": "metro-sp",
@@ -93,7 +93,7 @@
     }
   ],
   "capturados_hoje": 5,
-  "capturados_7dias": 71,
+  "capturados_7dias": 70,
   "itens_no_ar": null,
   "itens_na_previa": 104,
   "programados": 0,
@@ -229,6 +229,13 @@
   "previa_publica": true,
   "acoes": [
     {
+      "em": "2026-12-10T17:01:22.436Z",
+      "acao": "publicou",
+      "fonte": "Publicador do portal",
+      "quantidade": 1,
+      "agente": "Perry"
+    },
+    {
       "em": "2026-12-10T17:00:49.098Z",
       "acao": "aprovou",
       "fonte": "Revisão",
@@ -360,20 +367,13 @@
       "fonte": "Publicador do portal",
       "quantidade": 3,
       "agente": "Perry"
-    },
-    {
-      "em": "2026-12-09T21:52:52.729Z",
-      "acao": "ilustrou",
-      "fonte": "Imagem",
-      "agente": "Jimmy",
-      "quantidade": 1
     }
   ],
   "custo": {
     "periodo": "2026-12",
-    "total_brl": 5.2517,
+    "total_brl": 5.2993,
     "itens_publicados": 119,
-    "por_item_brl": 0.04413193277310924
+    "por_item_brl": 0.04453193277310924
   },
   "agentes": [
     {
@@ -394,7 +394,7 @@
       "chefe": "sam",
       "descricao": "Recebe a pauta pelo Telegram, prioriza categorias e bairros, pede ou tira matéria do ar.",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-10T17:00:25.000Z",
+      "ultima_execucao": "2026-12-10T17:09:07.000Z",
       "ultimo_trabalho": "2026-12-08T23:24:12.000Z",
       "limite_min": 10,
       "feitos": [
@@ -418,7 +418,7 @@
       "chefe": "clark",
       "descricao": "Escreve cada matéria a partir do item oficial apurado, sem inventar dado.",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-10T16:58:40.000Z",
+      "ultima_execucao": "2026-12-10T17:09:07.000Z",
       "ultimo_trabalho": "2026-12-10T17:00:40.000Z",
       "limite_min": 20,
       "feitos": [
@@ -446,7 +446,7 @@
       "chefe": "clark",
       "descricao": "Confere a matéria contra a fonte: primeiro por código, depois com IA. Aprova, devolve ou reprova.",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-10T16:58:40.000Z",
+      "ultima_execucao": "2026-12-10T17:09:07.000Z",
       "ultimo_trabalho": "2026-12-10T17:00:49.000Z",
       "limite_min": 20,
       "feitos": [
@@ -478,8 +478,8 @@
       "chefe": "clark",
       "descricao": "Procura a foto oficial ou a foto do local com licença; ilustração só em último caso.",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-10T16:58:40.000Z",
-      "ultimo_trabalho": "2026-12-10T17:01:21.000Z",
+      "ultima_execucao": "2026-12-10T17:09:07.000Z",
+      "ultimo_trabalho": "2026-12-10T17:10:56.000Z",
       "limite_min": 20,
       "feitos": [
         {
@@ -488,13 +488,13 @@
         },
         {
           "rotulo": "recusadas na conferência",
-          "n": 319
+          "n": 322
         }
       ],
       "custo": {
-        "usd": 2.12167,
-        "brl": 11.457,
-        "chamadas": 458
+        "usd": 2.130495,
+        "brl": 11.5047,
+        "chamadas": 461
       }
     },
     {
@@ -506,25 +506,25 @@
       "chefe": "clark",
       "descricao": "Roda a linha de produção item a item, monta o site e publica.",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-10T16:58:40.000Z",
-      "ultimo_trabalho": "2026-12-10T16:43:10.000Z",
+      "ultima_execucao": "2026-12-10T17:09:07.000Z",
+      "ultimo_trabalho": "2026-12-10T17:01:22.000Z",
       "limite_min": 20,
       "feitos": [
         {
           "rotulo": "voltas da linha",
-          "n": 7578
+          "n": 7582
         },
         {
           "rotulo": "edições com mudança",
-          "n": 121
+          "n": 122
         },
         {
           "rotulo": "entraram no ar",
-          "n": 175
+          "n": 176
         },
         {
           "rotulo": "no ar agora",
-          "n": 103
+          "n": 104
         }
       ],
       "custo": {
@@ -542,8 +542,8 @@
       "chefe": "clark",
       "descricao": "Confere fontes, linha de produção e o próprio sistema a cada poucos minutos; abre o conserto quando algo quebra.",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-10T17:00:30.000Z",
-      "ultimo_trabalho": "2026-12-10T17:00:30.000Z",
+      "ultima_execucao": "2026-12-10T17:10:34.000Z",
+      "ultimo_trabalho": "2026-12-10T17:10:34.000Z",
       "limite_min": 25,
       "feitos": [
         {
@@ -848,13 +848,13 @@
       "fonte_id": "prefeitura-sp",
       "categoria": "servicos",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-10T16:14:06.000Z",
-      "ultimo_trabalho": "2026-12-10T16:14:06.000Z",
+      "ultima_execucao": "2026-12-10T17:09:06.000Z",
+      "ultimo_trabalho": "2026-12-10T17:09:06.000Z",
       "limite_min": 85,
       "feitos": [
         {
           "rotulo": "coletas",
-          "n": 319
+          "n": 320
         },
         {
           "rotulo": "itens novos",
@@ -983,7 +983,7 @@
       "tipo": "ia",
       "chefe": "clark",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-10T16:55:28.000Z",
+      "ultima_execucao": "2026-12-10T17:10:27.000Z",
       "ultimo_trabalho": "2026-12-10T10:32:53.000Z",
       "limite_min": 25,
       "feitos": [
@@ -1018,17 +1018,17 @@
   ],
   "ia": {
     "ligada": true,
-    "hoje_usd": 0.035543,
+    "hoje_usd": 0.044368,
     "teto_dia_usd": 5,
-    "mes_usd": 0.972535,
+    "mes_usd": 0.98136,
     "teto_mes_usd": 60
   },
   "custo_total": {
-    "usd": 2.487132,
-    "brl": 13.4305,
-    "chamadas": 1179
+    "usd": 2.495957,
+    "brl": 13.4782,
+    "chamadas": 1182
   },
-  "agentes_gerado_em": "2026-12-10T17:01:21.000Z",
+  "agentes_gerado_em": "2026-12-10T17:11:00.000Z",
   "cambio_brl_por_usd": 5.4,
   "funcoes": [
     {
