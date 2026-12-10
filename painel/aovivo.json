@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "gerado_em": "2026-12-10T17:46:50Z",
+  "gerado_em": "2026-12-10T17:56:20Z",
   "intervalo_s": 5,
   "agentes": [
     {
@@ -15,14 +15,14 @@
       "nome": "Lois",
       "estado": "ligado",
       "acao": "Lois escreveu um texto",
-      "em": "2026-12-10T17:00:40Z"
+      "em": "2026-12-10T17:50:41Z"
     },
     {
       "id": "lex",
       "nome": "Lex",
       "estado": "ligado",
-      "acao": "Lex aprovou uma matéria",
-      "em": "2026-12-10T17:00:49Z"
+      "acao": "Lex reprovou uma matéria",
+      "em": "2026-12-10T17:50:58Z"
     },
     {
       "id": "jimmy",
@@ -36,7 +36,7 @@
       "nome": "Perry",
       "estado": "ligado",
       "acao": "Perry montou o site (sem mudança)",
-      "em": "2026-12-10T17:11:00Z"
+      "em": "2026-12-10T17:45:39Z"
     },
     {
       "id": "krypto",
@@ -91,15 +91,15 @@
       "id": "ron",
       "nome": "Ron",
       "estado": "ligado",
-      "acao": "Ron conferiu CIEE (estágio e aprendiz na Zona Sul): 1 novo",
-      "em": "2026-12-10T17:00:30Z"
+      "acao": "Ron conferiu CIEE (estágio e aprendiz na Zona Sul): nada novo",
+      "em": "2026-12-10T17:51:43Z"
     },
     {
       "id": "pete",
       "nome": "Pete",
       "estado": "ligado",
       "acao": "Pete conferiu Subprefeituras da Zona Sul (Prefeitura de SP): nada novo",
-      "em": "2026-12-10T17:12:54Z"
+      "em": "2026-12-10T17:55:05Z"
     },
     {
       "id": "cat",
@@ -120,14 +120,14 @@
       "nome": "Irons",
       "estado": "ligado",
       "acao": "Irons conferiu Metrô de São Paulo (Direto do Metrô e avisos): nada novo",
-      "em": "2026-12-10T17:37:27Z"
+      "em": "2026-12-10T17:50:30Z"
     },
     {
       "id": "natasha",
       "nome": "Natasha",
       "estado": "ligado",
       "acao": "Natasha conferiu Motiva Trilhos (ViaQuatro e ViaMobilidade): nada novo",
-      "em": "2026-12-10T17:37:57Z"
+      "em": "2026-12-10T17:50:35Z"
     },
     {
       "id": "nia",
@@ -138,6 +138,16 @@
     }
   ],
   "eventos": [
+    {
+      "em": "2026-12-10T17:50:58Z",
+      "agente": "lex",
+      "texto": "Lex reprovou uma matéria"
+    },
+    {
+      "em": "2026-12-10T17:50:41Z",
+      "agente": "lois",
+      "texto": "Lois escreveu um texto"
+    },
     {
       "em": "2026-12-10T17:10:56Z",
       "agente": "jimmy",
@@ -177,31 +187,21 @@
       "em": "2026-12-10T17:00:40Z",
       "agente": "lois",
       "texto": "Lois escreveu um texto"
-    },
-    {
-      "em": "2026-12-10T17:00:30Z",
-      "agente": "ron",
-      "texto": "Ron conferiu CIEE (estágio e aprendiz na Zona Sul): 1 novo"
-    },
-    {
-      "em": "2026-12-10T16:43:10Z",
-      "agente": "jimmy",
-      "texto": "Jimmy pôs a imagem de uma matéria"
     }
   ],
   "hoje": {
-    "coletas": 320,
+    "coletas": 324,
     "itens_novos": 5,
-    "textos": 5,
+    "textos": 6,
     "aprovadas": 3,
     "devolvidas": 1,
-    "reprovadas": 1,
+    "reprovadas": 2,
     "publicadas": 3,
     "expiradas": 0,
     "quebras": 0,
     "posts_redes": 1,
-    "custo_ia_usd": 0.0444,
-    "custo_ia_brl": 0.24,
+    "custo_ia_usd": 0.0459,
+    "custo_ia_brl": 0.25,
     "no_ar": 104
   },
   "ia": {
@@ -358,7 +358,7 @@
       "anuncios": {},
       "siga_instagram": 1
     },
-    "atualizado_em": "2026-12-10T17:46:25Z",
+    "atualizado_em": "2026-12-10T17:55:25Z",
     "estado": "ok",
     "ativos_agora": 0
   },
@@ -400,6 +400,6 @@
       "estado": "aguardando_permissao",
       "codigo": 10
     },
-    "atualizado_em": "2026-12-10T17:34:30Z"
+    "atualizado_em": "2026-12-10T17:49:30Z"
   }
 }
