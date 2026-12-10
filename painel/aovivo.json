@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "gerado_em": "2026-12-10T19:38:40Z",
+  "gerado_em": "2026-12-10T19:49:45Z",
   "intervalo_s": 5,
   "agentes": [
     {
@@ -29,14 +29,14 @@
       "nome": "Jimmy",
       "estado": "ligado",
       "acao": "Jimmy recusou uma foto oficial (fora do padrão)",
-      "em": "2026-12-10T19:19:56Z"
+      "em": "2026-12-10T19:45:44Z"
     },
     {
       "id": "perry",
       "nome": "Perry",
       "estado": "ligado",
-      "acao": "Perry montou o site (sem mudança)",
-      "em": "2026-12-10T19:25:31Z"
+      "acao": "Perry publicou 1 matéria",
+      "em": "2026-12-10T19:37:29Z"
     },
     {
       "id": "krypto",
@@ -78,7 +78,7 @@
       "nome": "Martha",
       "estado": "ligado",
       "acao": "Martha conferiu Fundo Social de SP (Escolas de Qualificação): nada novo",
-      "em": "2026-12-10T18:56:37Z"
+      "em": "2026-12-10T19:45:30Z"
     },
     {
       "id": "steve",
@@ -127,7 +127,7 @@
       "nome": "Natasha",
       "estado": "ligado",
       "acao": "Natasha conferiu Motiva Trilhos (ViaQuatro e ViaMobilidade): nada novo",
-      "em": "2026-12-10T19:35:30Z"
+      "em": "2026-12-10T19:48:30Z"
     },
     {
       "id": "nia",
@@ -138,6 +138,16 @@
     }
   ],
   "eventos": [
+    {
+      "em": "2026-12-10T19:45:44Z",
+      "agente": "jimmy",
+      "texto": "Jimmy recusou uma foto oficial (fora do padrão)"
+    },
+    {
+      "em": "2026-12-10T19:37:29Z",
+      "agente": "perry",
+      "texto": "Perry publicou 1 matéria"
+    },
     {
       "em": "2026-12-10T19:37:28Z",
       "agente": "lex",
@@ -177,32 +187,22 @@
       "em": "2026-12-10T19:09:56Z",
       "agente": "lex",
       "texto": "Lex devolveu um texto para reescrita"
-    },
-    {
-      "em": "2026-12-10T19:09:50Z",
-      "agente": "lois",
-      "texto": "Lois escreveu um texto"
-    },
-    {
-      "em": "2026-12-10T19:09:39Z",
-      "agente": "chloe",
-      "texto": "Chloe conferiu Agência SP (Governo do Estado): 1 novo"
     }
   ],
   "hoje": {
-    "coletas": 362,
+    "coletas": 364,
     "itens_novos": 7,
     "textos": 9,
     "aprovadas": 4,
     "devolvidas": 2,
     "reprovadas": 3,
-    "publicadas": 3,
+    "publicadas": 4,
     "expiradas": 0,
     "quebras": 0,
     "posts_redes": 1,
-    "custo_ia_usd": 0.0733,
-    "custo_ia_brl": 0.4,
-    "no_ar": 104
+    "custo_ia_usd": 0.0755,
+    "custo_ia_brl": 0.41,
+    "no_ar": 105
   },
   "ia": {
     "ligada": true,
@@ -358,7 +358,7 @@
       "anuncios": {},
       "siga_instagram": 1
     },
-    "atualizado_em": "2026-12-10T19:38:25Z",
+    "atualizado_em": "2026-12-10T19:49:25Z",
     "estado": "ok",
     "ativos_agora": 0
   },
@@ -400,6 +400,6 @@
       "estado": "aguardando_permissao",
       "codigo": 10
     },
-    "atualizado_em": "2026-12-10T19:34:30Z"
+    "atualizado_em": "2026-12-10T19:49:30Z"
   }
 }
