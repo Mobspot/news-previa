@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "gerado_em": "2026-12-11T11:21:46Z",
+  "gerado_em": "2026-12-11T11:32:06Z",
   "intervalo_s": 5,
   "agentes": [
     {
@@ -29,14 +29,14 @@
       "nome": "Jimmy",
       "estado": "ligado",
       "acao": "Jimmy recusou uma foto oficial (fora do padrão)",
-      "em": "2026-12-11T02:35:42Z"
+      "em": "2026-12-11T11:30:53Z"
     },
     {
       "id": "perry",
       "nome": "Perry",
       "estado": "ligado",
-      "acao": "Perry montou o site (sem mudança)",
-      "em": "2026-12-11T11:11:31Z"
+      "acao": "Perry publicou 1 matéria",
+      "em": "2026-12-11T11:20:32Z"
     },
     {
       "id": "krypto",
@@ -113,21 +113,21 @@
       "nome": "Chloe",
       "estado": "ligado",
       "acao": "Chloe conferiu Agência SP (Governo do Estado): nada novo",
-      "em": "2026-12-11T10:39:39Z"
+      "em": "2026-12-11T11:31:56Z"
     },
     {
       "id": "irons",
       "nome": "Irons",
       "estado": "ligado",
-      "acao": "Irons conferiu Metrô de São Paulo (Direto do Metrô e avisos): 1 novo",
-      "em": "2026-12-11T11:12:57Z"
+      "acao": "Irons conferiu Metrô de São Paulo (Direto do Metrô e avisos): nada novo",
+      "em": "2026-12-11T11:25:21Z"
     },
     {
       "id": "natasha",
       "nome": "Natasha",
       "estado": "ligado",
       "acao": "Natasha conferiu Motiva Trilhos (ViaQuatro e ViaMobilidade): nada novo",
-      "em": "2026-12-11T11:11:36Z"
+      "em": "2026-12-11T11:24:30Z"
     },
     {
       "id": "nia",
@@ -138,6 +138,16 @@
     }
   ],
   "eventos": [
+    {
+      "em": "2026-12-11T11:30:53Z",
+      "agente": "jimmy",
+      "texto": "Jimmy recusou uma foto oficial (fora do padrão)"
+    },
+    {
+      "em": "2026-12-11T11:20:32Z",
+      "agente": "perry",
+      "texto": "Perry publicou 1 matéria"
+    },
     {
       "em": "2026-12-11T11:15:42Z",
       "agente": "lex",
@@ -177,32 +187,22 @@
       "em": "2026-12-11T02:35:42Z",
       "agente": "jimmy",
       "texto": "Jimmy recusou uma foto oficial (fora do padrão)"
-    },
-    {
-      "em": "2026-12-11T01:14:43Z",
-      "agente": "jimmy",
-      "texto": "Jimmy recusou uma foto oficial (fora do padrão)"
-    },
-    {
-      "em": "2026-12-11T01:14:31Z",
-      "agente": "jimmy",
-      "texto": "Jimmy recusou uma foto oficial (fora do padrão)"
     }
   ],
   "hoje": {
-    "coletas": 181,
+    "coletas": 184,
     "itens_novos": 1,
     "textos": 1,
     "aprovadas": 1,
     "devolvidas": 0,
     "reprovadas": 0,
-    "publicadas": 0,
+    "publicadas": 1,
     "expiradas": 0,
     "quebras": 0,
     "posts_redes": 1,
-    "custo_ia_usd": 0.0723,
-    "custo_ia_brl": 0.39,
-    "no_ar": 99
+    "custo_ia_usd": 0.0756,
+    "custo_ia_brl": 0.41,
+    "no_ar": 100
   },
   "ia": {
     "ligada": true,
@@ -358,7 +358,7 @@
       "anuncios": {},
       "siga_instagram": 1
     },
-    "atualizado_em": "2026-12-11T11:21:26Z",
+    "atualizado_em": "2026-12-11T11:31:26Z",
     "estado": "ok",
     "ativos_agora": 0
   },
