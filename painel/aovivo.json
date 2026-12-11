@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "gerado_em": "2026-12-11T15:11:42Z",
+  "gerado_em": "2026-12-11T15:25:32Z",
   "intervalo_s": 5,
   "agentes": [
     {
@@ -15,14 +15,14 @@
       "nome": "Lois",
       "estado": "ligado",
       "acao": "Lois escreveu um texto",
-      "em": "2026-12-11T14:21:42Z"
+      "em": "2026-12-11T15:24:14Z"
     },
     {
       "id": "lex",
       "nome": "Lex",
       "estado": "ligado",
-      "acao": "Lex reconferiu a ficha de uma matéria",
-      "em": "2026-12-11T14:47:30Z"
+      "acao": "Lex aprovou uma matéria",
+      "em": "2026-12-11T15:24:19Z"
     },
     {
       "id": "jimmy",
@@ -35,8 +35,8 @@
       "id": "perry",
       "nome": "Perry",
       "estado": "ligado",
-      "acao": "Perry postou no Instagram e no Facebook",
-      "em": "2026-12-11T15:03:07Z"
+      "acao": "Perry montou o site (sem mudança)",
+      "em": "2026-12-11T15:10:31Z"
     },
     {
       "id": "krypto",
@@ -105,8 +105,8 @@
       "id": "cat",
       "nome": "Cat",
       "estado": "ligado",
-      "acao": "Cat conferiu Prefeitura de São Paulo (notícias de todas as secretarias): nada novo",
-      "em": "2026-12-11T14:37:06Z"
+      "acao": "Cat conferiu Prefeitura de São Paulo (notícias de todas as secretarias): 1 novo",
+      "em": "2026-12-11T15:24:05Z"
     },
     {
       "id": "chloe",
@@ -120,14 +120,14 @@
       "nome": "Irons",
       "estado": "ligado",
       "acao": "Irons conferiu Metrô de São Paulo (Direto do Metrô e avisos): nada novo",
-      "em": "2026-12-11T15:00:46Z"
+      "em": "2026-12-11T15:14:30Z"
     },
     {
       "id": "natasha",
       "nome": "Natasha",
       "estado": "ligado",
       "acao": "Natasha conferiu Motiva Trilhos (ViaQuatro e ViaMobilidade): nada novo",
-      "em": "2026-12-11T15:10:30Z"
+      "em": "2026-12-11T15:24:15Z"
     },
     {
       "id": "nia",
@@ -138,6 +138,21 @@
     }
   ],
   "eventos": [
+    {
+      "em": "2026-12-11T15:24:19Z",
+      "agente": "lex",
+      "texto": "Lex aprovou uma matéria"
+    },
+    {
+      "em": "2026-12-11T15:24:14Z",
+      "agente": "lois",
+      "texto": "Lois escreveu um texto"
+    },
+    {
+      "em": "2026-12-11T15:24:05Z",
+      "agente": "cat",
+      "texto": "Cat conferiu Prefeitura de São Paulo (notícias de todas as secretarias): 1 novo"
+    },
     {
       "em": "2026-12-11T15:05:58Z",
       "agente": "jimmy",
@@ -172,35 +187,20 @@
       "em": "2026-12-11T14:21:42Z",
       "agente": "lois",
       "texto": "Lois escreveu um texto"
-    },
-    {
-      "em": "2026-12-11T14:21:35Z",
-      "agente": "irons",
-      "texto": "Irons conferiu Metrô de São Paulo (Direto do Metrô e avisos): 1 novo"
-    },
-    {
-      "em": "2026-12-11T13:12:31Z",
-      "agente": "perry",
-      "texto": "Perry publicou 1 matéria"
-    },
-    {
-      "em": "2026-12-11T13:12:30Z",
-      "agente": "irons",
-      "texto": "Irons conferiu Metrô de São Paulo (Direto do Metrô e avisos): 1 novo"
     }
   ],
   "hoje": {
-    "coletas": 264,
-    "itens_novos": 3,
-    "textos": 2,
-    "aprovadas": 2,
+    "coletas": 267,
+    "itens_novos": 4,
+    "textos": 3,
+    "aprovadas": 3,
     "devolvidas": 0,
     "reprovadas": 0,
     "publicadas": 3,
     "expiradas": 0,
     "quebras": 1,
     "posts_redes": 2,
-    "custo_ia_usd": 0.079,
+    "custo_ia_usd": 0.08,
     "custo_ia_brl": 0.43,
     "no_ar": 100
   },
@@ -358,7 +358,7 @@
       "anuncios": {},
       "siga_instagram": 1
     },
-    "atualizado_em": "2026-12-11T15:11:27Z",
+    "atualizado_em": "2026-12-11T15:25:27Z",
     "estado": "ok",
     "ativos_agora": 0
   },
@@ -400,6 +400,6 @@
       "estado": "aguardando_permissao",
       "codigo": 10
     },
-    "atualizado_em": "2026-12-11T15:04:32Z"
+    "atualizado_em": "2026-12-11T15:19:32Z"
   }
 }
