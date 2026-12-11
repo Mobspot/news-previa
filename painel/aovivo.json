@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "gerado_em": "2026-12-11T10:20:46Z",
+  "gerado_em": "2026-12-11T10:31:46Z",
   "intervalo_s": 5,
   "agentes": [
     {
@@ -21,8 +21,8 @@
       "id": "lex",
       "nome": "Lex",
       "estado": "ligado",
-      "acao": "Lex aprovou uma matéria",
-      "em": "2026-12-10T23:35:45Z"
+      "acao": "Lex aprovou serie um post",
+      "em": "2026-12-11T10:30:40Z"
     },
     {
       "id": "jimmy",
@@ -36,7 +36,7 @@
       "nome": "Perry",
       "estado": "ligado",
       "acao": "Perry montou o site (sem mudança)",
-      "em": "2026-12-11T09:47:18Z"
+      "em": "2026-12-11T10:19:36Z"
     },
     {
       "id": "krypto",
@@ -92,7 +92,7 @@
       "nome": "Ron",
       "estado": "ligado",
       "acao": "Ron conferiu CIEE (estágio e aprendiz na Zona Sul): nada novo",
-      "em": "2026-12-11T09:47:16Z"
+      "em": "2026-12-11T10:28:30Z"
     },
     {
       "id": "pete",
@@ -106,7 +106,7 @@
       "nome": "Cat",
       "estado": "ligado",
       "acao": "Cat conferiu Prefeitura de São Paulo (notícias de todas as secretarias): nada novo",
-      "em": "2026-12-11T09:37:44Z"
+      "em": "2026-12-11T10:30:46Z"
     },
     {
       "id": "chloe",
@@ -133,11 +133,21 @@
       "id": "nia",
       "nome": "Nia",
       "estado": "ligado",
-      "acao": "Nia montou um post",
-      "em": "2026-12-10T22:00:18Z"
+      "acao": "Nia montou serie um post",
+      "em": "2026-12-11T10:30:40Z"
     }
   ],
   "eventos": [
+    {
+      "em": "2026-12-11T10:30:40Z",
+      "agente": "lex",
+      "texto": "Lex aprovou serie um post"
+    },
+    {
+      "em": "2026-12-11T10:30:40Z",
+      "agente": "nia",
+      "texto": "Nia montou serie um post"
+    },
     {
       "em": "2026-12-11T03:00:31Z",
       "agente": "perry",
@@ -177,20 +187,10 @@
       "em": "2026-12-10T23:35:45Z",
       "agente": "lex",
       "texto": "Lex aprovou uma matéria"
-    },
-    {
-      "em": "2026-12-10T23:35:41Z",
-      "agente": "lois",
-      "texto": "Lois escreveu um texto"
-    },
-    {
-      "em": "2026-12-10T23:35:34Z",
-      "agente": "steve",
-      "texto": "Steve conferiu CEJAM (processos seletivos na Zona Sul): 1 novo"
     }
   ],
   "hoje": {
-    "coletas": 161,
+    "coletas": 163,
     "itens_novos": 0,
     "textos": 0,
     "aprovadas": 0,
@@ -200,8 +200,8 @@
     "expiradas": 0,
     "quebras": 0,
     "posts_redes": 0,
-    "custo_ia_usd": 0,
-    "custo_ia_brl": 0,
+    "custo_ia_usd": 0.0716,
+    "custo_ia_brl": 0.39,
     "no_ar": 99
   },
   "ia": {
@@ -358,7 +358,7 @@
       "anuncios": {},
       "siga_instagram": 1
     },
-    "atualizado_em": "2026-12-11T10:20:26Z",
+    "atualizado_em": "2026-12-11T10:31:26Z",
     "estado": "ok",
     "ativos_agora": 0
   },
