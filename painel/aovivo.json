@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "gerado_em": "2026-12-11T21:49:44Z",
+  "gerado_em": "2026-12-11T22:01:19Z",
   "intervalo_s": 5,
   "agentes": [
     {
@@ -21,8 +21,8 @@
       "id": "lex",
       "nome": "Lex",
       "estado": "ligado",
-      "acao": "Lex aprovou uma matéria",
-      "em": "2026-12-11T15:46:28Z"
+      "acao": "Lex aprovou um post",
+      "em": "2026-12-11T22:00:28Z"
     },
     {
       "id": "jimmy",
@@ -36,7 +36,7 @@
       "nome": "Perry",
       "estado": "ligado",
       "acao": "Perry montou o site (sem mudança)",
-      "em": "2026-12-11T21:14:50Z"
+      "em": "2026-12-11T21:48:31Z"
     },
     {
       "id": "krypto",
@@ -50,7 +50,7 @@
       "nome": "Lana",
       "estado": "ligado",
       "acao": "Lana conferiu CEUs da Prefeitura (SME): nada novo",
-      "em": "2026-12-11T21:16:34Z"
+      "em": "2026-12-11T22:00:06Z"
     },
     {
       "id": "kara",
@@ -71,14 +71,14 @@
       "nome": "Jonathan",
       "estado": "ligado",
       "acao": "Jonathan conferiu Senai SP: nada novo",
-      "em": "2026-12-11T21:06:47Z"
+      "em": "2026-12-11T21:50:42Z"
     },
     {
       "id": "martha",
       "nome": "Martha",
       "estado": "ligado",
       "acao": "Martha conferiu Fundo Social de SP (Escolas de Qualificação): nada novo",
-      "em": "2026-12-11T21:14:30Z"
+      "em": "2026-12-11T21:56:30Z"
     },
     {
       "id": "steve",
@@ -99,7 +99,7 @@
       "nome": "Pete",
       "estado": "ligado",
       "acao": "Pete conferiu Subprefeituras da Zona Sul (Prefeitura de SP): nada novo",
-      "em": "2026-12-11T21:17:36Z"
+      "em": "2026-12-11T21:59:09Z"
     },
     {
       "id": "cat",
@@ -120,7 +120,7 @@
       "nome": "Irons",
       "estado": "ligado",
       "acao": "Irons conferiu Metrô de São Paulo (Direto do Metrô e avisos): nada novo",
-      "em": "2026-12-11T21:42:35Z"
+      "em": "2026-12-11T21:55:31Z"
     },
     {
       "id": "natasha",
@@ -133,11 +133,21 @@
       "id": "nia",
       "nome": "Nia",
       "estado": "ligado",
-      "acao": "Nia montou reel um post",
-      "em": "2026-12-11T15:00:34Z"
+      "acao": "Nia montou um post",
+      "em": "2026-12-11T22:00:28Z"
     }
   ],
   "eventos": [
+    {
+      "em": "2026-12-11T22:00:28Z",
+      "agente": "lex",
+      "texto": "Lex aprovou um post"
+    },
+    {
+      "em": "2026-12-11T22:00:28Z",
+      "agente": "nia",
+      "texto": "Nia montou um post"
+    },
     {
       "em": "2026-12-11T21:14:46Z",
       "agente": "jimmy",
@@ -177,20 +187,10 @@
       "em": "2026-12-11T19:01:03Z",
       "agente": "jimmy",
       "texto": "Jimmy recusou uma foto oficial (fora do padrão)"
-    },
-    {
-      "em": "2026-12-11T18:56:56Z",
-      "agente": "jimmy",
-      "texto": "Jimmy recusou uma foto oficial (fora do padrão)"
-    },
-    {
-      "em": "2026-12-11T18:39:49Z",
-      "agente": "jimmy",
-      "texto": "Jimmy recusou uma foto oficial (fora do padrão)"
     }
   ],
   "hoje": {
-    "coletas": 404,
+    "coletas": 409,
     "itens_novos": 7,
     "textos": 6,
     "aprovadas": 6,
@@ -200,8 +200,8 @@
     "expiradas": 0,
     "quebras": 1,
     "posts_redes": 2,
-    "custo_ia_usd": 0.1528,
-    "custo_ia_brl": 0.83,
+    "custo_ia_usd": 0.2243,
+    "custo_ia_brl": 1.21,
     "no_ar": 103
   },
   "ia": {
@@ -358,7 +358,7 @@
       "anuncios": {},
       "siga_instagram": 1
     },
-    "atualizado_em": "2026-12-11T21:49:29Z",
+    "atualizado_em": "2026-12-11T22:00:29Z",
     "estado": "ok",
     "ativos_agora": 0
   },
