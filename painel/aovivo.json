@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "gerado_em": "2026-12-12T09:21:45Z",
+  "gerado_em": "2026-12-12T09:31:50Z",
   "intervalo_s": 5,
   "agentes": [
     {
@@ -21,8 +21,8 @@
       "id": "lex",
       "nome": "Lex",
       "estado": "ligado",
-      "acao": "Lex aprovou uma matéria",
-      "em": "2026-12-12T09:14:40Z"
+      "acao": "Lex reconferiu a ficha de uma matéria",
+      "em": "2026-12-12T09:27:06Z"
     },
     {
       "id": "jimmy",
@@ -35,8 +35,8 @@
       "id": "perry",
       "nome": "Perry",
       "estado": "ligado",
-      "acao": "Perry montou o site (sem mudança)",
-      "em": "2026-12-12T09:08:32Z"
+      "acao": "Perry publicou 1 matéria",
+      "em": "2026-12-12T09:20:32Z"
     },
     {
       "id": "krypto",
@@ -57,7 +57,7 @@
       "nome": "Kara",
       "estado": "ligado",
       "acao": "Kara conferiu Fábricas de Cultura (unidades da Zona Sul): nada novo",
-      "em": "2026-12-12T08:43:30Z"
+      "em": "2026-12-12T09:23:32Z"
     },
     {
       "id": "lucy",
@@ -119,15 +119,15 @@
       "id": "irons",
       "nome": "Irons",
       "estado": "ligado",
-      "acao": "Irons conferiu Metrô de São Paulo (Direto do Metrô e avisos): 1 novo",
-      "em": "2026-12-12T09:14:30Z"
+      "acao": "Irons conferiu Metrô de São Paulo (Direto do Metrô e avisos): nada novo",
+      "em": "2026-12-12T09:27:06Z"
     },
     {
       "id": "natasha",
       "nome": "Natasha",
       "estado": "ligado",
       "acao": "Natasha conferiu Motiva Trilhos (ViaQuatro e ViaMobilidade): nada novo",
-      "em": "2026-12-12T09:11:30Z"
+      "em": "2026-12-12T09:25:28Z"
     },
     {
       "id": "nia",
@@ -138,6 +138,11 @@
     }
   ],
   "eventos": [
+    {
+      "em": "2026-12-12T09:20:32Z",
+      "agente": "perry",
+      "texto": "Perry publicou 1 matéria"
+    },
     {
       "em": "2026-12-12T09:14:40Z",
       "agente": "lex",
@@ -182,27 +187,22 @@
       "em": "2026-12-12T01:15:54Z",
       "agente": "jimmy",
       "texto": "Jimmy recusou uma foto oficial (fora do padrão)"
-    },
-    {
-      "em": "2026-12-11T22:03:27Z",
-      "agente": "perry",
-      "texto": "Perry postou no Instagram e no Facebook"
     }
   ],
   "hoje": {
-    "coletas": 139,
+    "coletas": 142,
     "itens_novos": 1,
     "textos": 1,
     "aprovadas": 1,
     "devolvidas": 0,
     "reprovadas": 0,
-    "publicadas": 0,
+    "publicadas": 1,
     "expiradas": 0,
     "quebras": 0,
     "posts_redes": 0,
     "custo_ia_usd": 0.0006,
     "custo_ia_brl": 0,
-    "no_ar": 98
+    "no_ar": 99
   },
   "ia": {
     "ligada": true,
@@ -350,7 +350,7 @@
       "anuncios": {},
       "siga_instagram": 1
     },
-    "atualizado_em": "2026-12-12T09:21:30Z",
+    "atualizado_em": "2026-12-12T09:31:30Z",
     "estado": "ok",
     "ativos_agora": 0
   },
