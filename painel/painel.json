@@ -1,11 +1,11 @@
 {
   "v": 1,
-  "gerado_em": "2026-12-12T18:15:28.176Z",
+  "gerado_em": "2026-12-12T18:25:31.916Z",
   "demonstracao": false,
   "local": true,
-  "monitor_atualizado_em": "2026-12-12T18:10:49Z",
+  "monitor_atualizado_em": "2026-12-12T18:20:49Z",
   "monitor_atrasado": false,
-  "ultima_coleta": "2026-12-12T18:02:30.000Z",
+  "ultima_coleta": "2026-12-12T18:15:26.000Z",
   "robos": [
     {
       "id": "ceu-sme",
@@ -54,7 +54,7 @@
       "nome": "Subprefeituras da Zona Sul (Prefeitura de SP)",
       "estado": "ok",
       "sinal": null,
-      "ultima_coleta": "2026-12-12T17:20:05.000Z"
+      "ultima_coleta": "2026-12-12T18:14:05.000Z"
     },
     {
       "id": "cejam",
@@ -82,14 +82,14 @@
       "nome": "Metrô de São Paulo (Direto do Metrô e avisos)",
       "estado": "ok",
       "sinal": null,
-      "ultima_coleta": "2026-12-12T18:02:30.000Z"
+      "ultima_coleta": "2026-12-12T18:15:26.000Z"
     },
     {
       "id": "motiva-trilhos",
       "nome": "Motiva Trilhos (ViaQuatro e ViaMobilidade)",
       "estado": "ok",
       "sinal": null,
-      "ultima_coleta": "2026-12-12T18:00:30.000Z"
+      "ultima_coleta": "2026-12-12T18:13:30.000Z"
     }
   ],
   "capturados_hoje": 1,
@@ -390,9 +390,9 @@
   ],
   "custo": {
     "periodo": "2026-12",
-    "total_brl": 13.6206,
+    "total_brl": 13.6421,
     "itens_publicados": 128,
-    "por_item_brl": 0.1064109375
+    "por_item_brl": 0.10657890625
   },
   "agentes": [
     {
@@ -413,7 +413,7 @@
       "chefe": "sam",
       "descricao": "Recebe a pauta pelo Telegram, prioriza categorias e bairros, pede ou tira matéria do ar.",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-12T18:13:30.000Z",
+      "ultima_execucao": "2026-12-12T18:24:31.000Z",
       "ultimo_trabalho": "2026-12-11T12:41:58.000Z",
       "limite_min": 10,
       "feitos": [
@@ -437,7 +437,7 @@
       "chefe": "clark",
       "descricao": "Escreve cada matéria a partir do item oficial apurado, sem inventar dado.",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-12T18:14:06.000Z",
+      "ultima_execucao": "2026-12-12T18:23:36.000Z",
       "ultimo_trabalho": "2026-12-12T09:14:36.000Z",
       "limite_min": 20,
       "feitos": [
@@ -465,7 +465,7 @@
       "chefe": "clark",
       "descricao": "Confere a matéria contra a fonte: primeiro por código, depois com IA. Aprova, devolve ou reprova.",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-12T18:14:06.000Z",
+      "ultima_execucao": "2026-12-12T18:23:36.000Z",
       "ultimo_trabalho": "2026-12-12T18:15:27.000Z",
       "limite_min": 20,
       "feitos": [
@@ -497,8 +497,8 @@
       "chefe": "clark",
       "descricao": "Procura a foto oficial ou a foto do local com licença; ilustração só em último caso.",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-12T18:14:06.000Z",
-      "ultimo_trabalho": "2026-12-12T17:20:21.000Z",
+      "ultima_execucao": "2026-12-12T18:23:36.000Z",
+      "ultimo_trabalho": "2026-12-12T18:22:46.000Z",
       "limite_min": 20,
       "feitos": [
         {
@@ -507,13 +507,13 @@
         },
         {
           "rotulo": "recusadas na conferência",
-          "n": 380
+          "n": 382
         }
       ],
       "custo": {
-        "usd": 2.282028,
-        "brl": 12.323,
-        "chamadas": 522
+        "usd": 2.285994,
+        "brl": 12.3444,
+        "chamadas": 524
       }
     },
     {
@@ -525,13 +525,13 @@
       "chefe": "clark",
       "descricao": "Roda a linha de produção item a item, monta o site e publica.",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-12T18:14:06.000Z",
-      "ultimo_trabalho": "2026-12-12T18:02:31.000Z",
+      "ultima_execucao": "2026-12-12T18:23:36.000Z",
+      "ultimo_trabalho": "2026-12-12T18:15:28.000Z",
       "limite_min": 20,
       "feitos": [
         {
           "rotulo": "voltas da linha",
-          "n": 8974
+          "n": 8978
         },
         {
           "rotulo": "edições com mudança",
@@ -561,8 +561,8 @@
       "chefe": "clark",
       "descricao": "Confere fontes, linha de produção e o próprio sistema a cada poucos minutos; abre o conserto quando algo quebra.",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-12T18:10:49.000Z",
-      "ultimo_trabalho": "2026-12-12T18:10:49.000Z",
+      "ultima_execucao": "2026-12-12T18:20:49.000Z",
+      "ultimo_trabalho": "2026-12-12T18:20:49.000Z",
       "limite_min": 25,
       "feitos": [
         {
@@ -698,13 +698,13 @@
       "fonte_id": "senai-sp",
       "categoria": "cursos",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-12T17:33:31.000Z",
-      "ultimo_trabalho": "2026-12-12T17:33:31.000Z",
+      "ultima_execucao": "2026-12-12T18:22:31.000Z",
+      "ultimo_trabalho": "2026-12-12T18:22:31.000Z",
       "limite_min": 85,
       "feitos": [
         {
           "rotulo": "coletas",
-          "n": 399
+          "n": 400
         },
         {
           "rotulo": "itens novos",
@@ -800,13 +800,13 @@
       "fonte_id": "ciee",
       "categoria": "vagas",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-12T17:37:06.000Z",
-      "ultimo_trabalho": "2026-12-12T17:37:06.000Z",
+      "ultima_execucao": "2026-12-12T18:23:35.000Z",
+      "ultimo_trabalho": "2026-12-12T18:23:35.000Z",
       "limite_min": 85,
       "feitos": [
         {
           "rotulo": "coletas",
-          "n": 383
+          "n": 384
         },
         {
           "rotulo": "itens novos",
@@ -1003,7 +1003,7 @@
       "tipo": "ia",
       "chefe": "clark",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-12T18:10:32.000Z",
+      "ultima_execucao": "2026-12-12T18:18:32.000Z",
       "ultimo_trabalho": "2026-12-12T13:03:32.000Z",
       "limite_min": 25,
       "feitos": [
@@ -1038,17 +1038,17 @@
   ],
   "ia": {
     "ligada": true,
-    "hoje_usd": 0.091319,
+    "hoje_usd": 0.095285,
     "teto_dia_usd": 5,
-    "mes_usd": 2.52234,
+    "mes_usd": 2.526306,
     "teto_mes_usd": 60
   },
   "custo_total": {
-    "usd": 4.036937,
-    "brl": 21.7995,
-    "chamadas": 1318
+    "usd": 4.040903,
+    "brl": 21.8209,
+    "chamadas": 1320
   },
-  "agentes_gerado_em": "2026-12-12T18:15:27.000Z",
+  "agentes_gerado_em": "2026-12-12T18:25:31.000Z",
   "cambio_brl_por_usd": 5.4,
   "funcoes": [
     {
