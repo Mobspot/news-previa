@@ -1,11 +1,11 @@
 {
   "v": 1,
-  "gerado_em": "2026-12-12T14:05:31.830Z",
+  "gerado_em": "2026-12-12T14:16:36.848Z",
   "demonstracao": false,
   "local": true,
-  "monitor_atualizado_em": "2026-12-12T14:05:30Z",
+  "monitor_atualizado_em": "2026-12-12T14:15:39Z",
   "monitor_atrasado": false,
-  "ultima_coleta": "2026-12-12T14:03:31.000Z",
+  "ultima_coleta": "2026-12-12T14:10:05.000Z",
   "robos": [
     {
       "id": "ceu-sme",
@@ -26,7 +26,7 @@
       "nome": "Senai SP",
       "estado": "ok",
       "sinal": null,
-      "ultima_coleta": "2026-12-12T13:18:40.000Z"
+      "ultima_coleta": "2026-12-12T14:08:37.000Z"
     },
     {
       "id": "fundo-social-sp",
@@ -54,7 +54,7 @@
       "nome": "Subprefeituras da Zona Sul (Prefeitura de SP)",
       "estado": "ok",
       "sinal": null,
-      "ultima_coleta": "2026-12-12T13:16:03.000Z"
+      "ultima_coleta": "2026-12-12T14:10:05.000Z"
     },
     {
       "id": "cejam",
@@ -413,7 +413,7 @@
       "chefe": "sam",
       "descricao": "Recebe a pauta pelo Telegram, prioriza categorias e bairros, pede ou tira matéria do ar.",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-12T14:05:30.000Z",
+      "ultima_execucao": "2026-12-12T14:15:39.000Z",
       "ultimo_trabalho": "2026-12-11T12:41:58.000Z",
       "limite_min": 10,
       "feitos": [
@@ -437,7 +437,7 @@
       "chefe": "clark",
       "descricao": "Escreve cada matéria a partir do item oficial apurado, sem inventar dado.",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-12T14:03:31.000Z",
+      "ultima_execucao": "2026-12-12T14:15:41.000Z",
       "ultimo_trabalho": "2026-12-12T09:14:36.000Z",
       "limite_min": 20,
       "feitos": [
@@ -465,8 +465,8 @@
       "chefe": "clark",
       "descricao": "Confere a matéria contra a fonte: primeiro por código, depois com IA. Aprova, devolve ou reprova.",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-12T14:03:31.000Z",
-      "ultimo_trabalho": "2026-12-12T14:05:30.000Z",
+      "ultima_execucao": "2026-12-12T14:15:41.000Z",
+      "ultimo_trabalho": "2026-12-12T14:16:35.000Z",
       "limite_min": 20,
       "feitos": [
         {
@@ -497,7 +497,7 @@
       "chefe": "clark",
       "descricao": "Procura a foto oficial ou a foto do local com licença; ilustração só em último caso.",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-12T14:03:31.000Z",
+      "ultima_execucao": "2026-12-12T14:15:41.000Z",
       "ultimo_trabalho": "2026-12-12T02:36:48.000Z",
       "limite_min": 20,
       "feitos": [
@@ -525,13 +525,13 @@
       "chefe": "clark",
       "descricao": "Roda a linha de produção item a item, monta o site e publica.",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-12T14:03:31.000Z",
-      "ultimo_trabalho": "2026-12-12T13:50:31.000Z",
+      "ultima_execucao": "2026-12-12T14:15:41.000Z",
+      "ultimo_trabalho": "2026-12-12T14:05:31.000Z",
       "limite_min": 20,
       "feitos": [
         {
           "rotulo": "voltas da linha",
-          "n": 8868
+          "n": 8873
         },
         {
           "rotulo": "edições com mudança",
@@ -561,8 +561,8 @@
       "chefe": "clark",
       "descricao": "Confere fontes, linha de produção e o próprio sistema a cada poucos minutos; abre o conserto quando algo quebra.",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-12T14:05:30.000Z",
-      "ultimo_trabalho": "2026-12-12T14:05:30.000Z",
+      "ultima_execucao": "2026-12-12T14:15:39.000Z",
+      "ultimo_trabalho": "2026-12-12T14:15:39.000Z",
       "limite_min": 25,
       "feitos": [
         {
@@ -698,13 +698,13 @@
       "fonte_id": "senai-sp",
       "categoria": "cursos",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-12T13:18:40.000Z",
-      "ultimo_trabalho": "2026-12-12T13:18:40.000Z",
+      "ultima_execucao": "2026-12-12T14:08:37.000Z",
+      "ultimo_trabalho": "2026-12-12T14:08:37.000Z",
       "limite_min": 85,
       "feitos": [
         {
           "rotulo": "coletas",
-          "n": 394
+          "n": 395
         },
         {
           "rotulo": "itens novos",
@@ -834,13 +834,13 @@
       "fonte_id": "subprefeituras-zs",
       "categoria": "servicos",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-12T13:16:03.000Z",
-      "ultimo_trabalho": "2026-12-12T13:16:03.000Z",
+      "ultima_execucao": "2026-12-12T14:10:05.000Z",
+      "ultimo_trabalho": "2026-12-12T14:10:05.000Z",
       "limite_min": 85,
       "feitos": [
         {
           "rotulo": "coletas",
-          "n": 386
+          "n": 387
         },
         {
           "rotulo": "itens novos",
@@ -937,13 +937,13 @@
       "fonte_id": "metro-sp",
       "categoria": "mobilidade",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-12T14:03:31.000Z",
-      "ultimo_trabalho": "2026-12-12T14:03:31.000Z",
+      "ultima_execucao": "2026-12-12T14:16:35.000Z",
+      "ultimo_trabalho": "2026-12-12T14:16:35.000Z",
       "limite_min": 42,
       "feitos": [
         {
           "rotulo": "coletas",
-          "n": 1276
+          "n": 1277
         },
         {
           "rotulo": "itens novos",
@@ -1003,7 +1003,7 @@
       "tipo": "ia",
       "chefe": "clark",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-12T13:59:32.000Z",
+      "ultima_execucao": "2026-12-12T14:14:32.000Z",
       "ultimo_trabalho": "2026-12-12T13:03:32.000Z",
       "limite_min": 25,
       "feitos": [
@@ -1048,7 +1048,7 @@
     "brl": 21.7006,
     "chamadas": 1311
   },
-  "agentes_gerado_em": "2026-12-12T14:05:31.000Z",
+  "agentes_gerado_em": "2026-12-12T14:16:36.000Z",
   "cambio_brl_por_usd": 5.4,
   "funcoes": [
     {
@@ -1136,7 +1136,7 @@
         "cor": "#0455A1",
         "nivel": "normal",
         "operador": "Metrô de São Paulo",
-        "lida_em": "2026-12-12T14:03:30.000Z"
+        "lida_em": "2026-12-12T14:16:30.000Z"
       },
       {
         "numero": "2",
@@ -1146,7 +1146,7 @@
         "cor": "#007E5E",
         "nivel": "normal",
         "operador": "Metrô de São Paulo",
-        "lida_em": "2026-12-12T14:03:30.000Z"
+        "lida_em": "2026-12-12T14:16:30.000Z"
       },
       {
         "numero": "4",
@@ -1186,7 +1186,7 @@
         "cor": "#D58405",
         "nivel": "alerta",
         "operador": "Metrô de São Paulo",
-        "lida_em": "2026-12-12T14:03:30.000Z"
+        "lida_em": "2026-12-12T14:16:30.000Z"
       }
     ],
     "alertas": 1
