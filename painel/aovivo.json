@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "gerado_em": "2026-12-12T15:29:05Z",
+  "gerado_em": "2026-12-12T15:42:25Z",
   "intervalo_s": 5,
   "agentes": [
     {
@@ -22,21 +22,21 @@
       "nome": "Lex",
       "estado": "ligado",
       "acao": "Lex reconferiu a ficha de uma matéria",
-      "em": "2026-12-12T15:22:31Z"
+      "em": "2026-12-12T15:35:58Z"
     },
     {
       "id": "jimmy",
       "nome": "Jimmy",
       "estado": "ligado",
       "acao": "Jimmy recusou uma foto oficial (fora do padrão)",
-      "em": "2026-12-12T15:27:47Z"
+      "em": "2026-12-12T15:35:48Z"
     },
     {
       "id": "perry",
       "nome": "Perry",
       "estado": "ligado",
       "acao": "Perry montou o site (sem mudança)",
-      "em": "2026-12-12T15:18:31Z"
+      "em": "2026-12-12T15:27:52Z"
     },
     {
       "id": "krypto",
@@ -120,14 +120,14 @@
       "nome": "Irons",
       "estado": "ligado",
       "acao": "Irons conferiu Metrô de São Paulo (Direto do Metrô e avisos): nada novo",
-      "em": "2026-12-12T15:22:30Z"
+      "em": "2026-12-12T15:35:35Z"
     },
     {
       "id": "natasha",
       "nome": "Natasha",
       "estado": "ligado",
       "acao": "Natasha conferiu Motiva Trilhos (ViaQuatro e ViaMobilidade): nada novo",
-      "em": "2026-12-12T15:23:30Z"
+      "em": "2026-12-12T15:35:58Z"
     },
     {
       "id": "nia",
@@ -138,6 +138,16 @@
     }
   ],
   "eventos": [
+    {
+      "em": "2026-12-12T15:35:48Z",
+      "agente": "jimmy",
+      "texto": "Jimmy recusou uma foto oficial (fora do padrão)"
+    },
+    {
+      "em": "2026-12-12T15:30:55Z",
+      "agente": "jimmy",
+      "texto": "Jimmy recusou uma foto oficial (fora do padrão)"
+    },
     {
       "em": "2026-12-12T15:27:47Z",
       "agente": "jimmy",
@@ -177,20 +187,10 @@
       "em": "2026-12-12T09:14:36Z",
       "agente": "lois",
       "texto": "Lois escreveu um texto"
-    },
-    {
-      "em": "2026-12-12T09:14:30Z",
-      "agente": "irons",
-      "texto": "Irons conferiu Metrô de São Paulo (Direto do Metrô e avisos): 1 novo"
-    },
-    {
-      "em": "2026-12-12T03:00:31Z",
-      "agente": "perry",
-      "texto": "Perry tirou 5 do ar"
     }
   ],
   "hoje": {
-    "coletas": 273,
+    "coletas": 275,
     "itens_novos": 1,
     "textos": 1,
     "aprovadas": 1,
@@ -200,8 +200,8 @@
     "expiradas": 0,
     "quebras": 0,
     "posts_redes": 1,
-    "custo_ia_usd": 0.0777,
-    "custo_ia_brl": 0.42,
+    "custo_ia_usd": 0.0826,
+    "custo_ia_brl": 0.45,
     "no_ar": 99
   },
   "ia": {
@@ -350,7 +350,7 @@
       "anuncios": {},
       "siga_instagram": 1
     },
-    "atualizado_em": "2026-12-12T15:28:30Z",
+    "atualizado_em": "2026-12-12T15:41:30Z",
     "estado": "ok",
     "ativos_agora": 0
   },
@@ -392,6 +392,6 @@
       "estado": "aguardando_permissao",
       "codigo": 10
     },
-    "atualizado_em": "2026-12-12T15:19:35Z"
+    "atualizado_em": "2026-12-12T15:34:35Z"
   }
 }
