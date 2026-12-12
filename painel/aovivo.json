@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "gerado_em": "2026-12-12T12:48:30Z",
+  "gerado_em": "2026-12-12T13:00:55Z",
   "intervalo_s": 5,
   "agentes": [
     {
@@ -21,8 +21,8 @@
       "id": "lex",
       "nome": "Lex",
       "estado": "ligado",
-      "acao": "Lex reconferiu a ficha de uma matéria",
-      "em": "2026-12-12T12:47:16Z"
+      "acao": "Lex aprovou serie um post",
+      "em": "2026-12-12T13:00:36Z"
     },
     {
       "id": "jimmy",
@@ -36,7 +36,7 @@
       "nome": "Perry",
       "estado": "ligado",
       "acao": "Perry montou o site (sem mudança)",
-      "em": "2026-12-12T12:34:45Z"
+      "em": "2026-12-12T12:47:18Z"
     },
     {
       "id": "krypto",
@@ -50,7 +50,7 @@
       "nome": "Lana",
       "estado": "ligado",
       "acao": "Lana conferiu CEUs da Prefeitura (SME): nada novo",
-      "em": "2026-12-12T12:08:42Z"
+      "em": "2026-12-12T12:56:18Z"
     },
     {
       "id": "kara",
@@ -64,7 +64,7 @@
       "nome": "Lucy",
       "estado": "ligado",
       "acao": "Lucy conferiu Bibliotecas municipais (Biblioteca Viva): nada novo",
-      "em": "2026-12-12T12:08:05Z"
+      "em": "2026-12-12T12:53:30Z"
     },
     {
       "id": "jonathan",
@@ -85,14 +85,14 @@
       "nome": "Steve",
       "estado": "ligado",
       "acao": "Steve conferiu CEJAM (processos seletivos na Zona Sul): nada novo",
-      "em": "2026-12-12T11:56:30Z"
+      "em": "2026-12-12T12:48:32Z"
     },
     {
       "id": "ron",
       "nome": "Ron",
       "estado": "ligado",
       "acao": "Ron conferiu CIEE (estágio e aprendiz na Zona Sul): nada novo",
-      "em": "2026-12-12T12:05:35Z"
+      "em": "2026-12-12T12:59:30Z"
     },
     {
       "id": "pete",
@@ -106,7 +106,7 @@
       "nome": "Cat",
       "estado": "ligado",
       "acao": "Cat conferiu Prefeitura de São Paulo (notícias de todas as secretarias): nada novo",
-      "em": "2026-12-12T12:11:36Z"
+      "em": "2026-12-12T12:55:06Z"
     },
     {
       "id": "chloe",
@@ -120,24 +120,34 @@
       "nome": "Irons",
       "estado": "ligado",
       "acao": "Irons conferiu Metrô de São Paulo (Direto do Metrô e avisos): nada novo",
-      "em": "2026-12-12T12:47:16Z"
+      "em": "2026-12-12T12:59:40Z"
     },
     {
       "id": "natasha",
       "nome": "Natasha",
       "estado": "ligado",
       "acao": "Natasha conferiu Motiva Trilhos (ViaQuatro e ViaMobilidade): nada novo",
-      "em": "2026-12-12T12:43:30Z"
+      "em": "2026-12-12T12:57:11Z"
     },
     {
       "id": "nia",
       "nome": "Nia",
       "estado": "ligado",
-      "acao": "Nia montou um post",
-      "em": "2026-12-11T22:00:28Z"
+      "acao": "Nia montou serie um post",
+      "em": "2026-12-12T13:00:36Z"
     }
   ],
   "eventos": [
+    {
+      "em": "2026-12-12T13:00:36Z",
+      "agente": "lex",
+      "texto": "Lex aprovou serie um post"
+    },
+    {
+      "em": "2026-12-12T13:00:36Z",
+      "agente": "nia",
+      "texto": "Nia montou serie um post"
+    },
     {
       "em": "2026-12-12T09:20:32Z",
       "agente": "perry",
@@ -177,20 +187,10 @@
       "em": "2026-12-12T01:16:21Z",
       "agente": "jimmy",
       "texto": "Jimmy recusou uma foto oficial (fora do padrão)"
-    },
-    {
-      "em": "2026-12-12T01:16:08Z",
-      "agente": "jimmy",
-      "texto": "Jimmy recusou uma foto oficial (fora do padrão)"
-    },
-    {
-      "em": "2026-12-12T01:15:54Z",
-      "agente": "jimmy",
-      "texto": "Jimmy recusou uma foto oficial (fora do padrão)"
     }
   ],
   "hoje": {
-    "coletas": 212,
+    "coletas": 219,
     "itens_novos": 1,
     "textos": 1,
     "aprovadas": 1,
@@ -200,8 +200,8 @@
     "expiradas": 0,
     "quebras": 0,
     "posts_redes": 0,
-    "custo_ia_usd": 0.0006,
-    "custo_ia_brl": 0,
+    "custo_ia_usd": 0.073,
+    "custo_ia_brl": 0.39,
     "no_ar": 99
   },
   "ia": {
@@ -350,7 +350,7 @@
       "anuncios": {},
       "siga_instagram": 1
     },
-    "atualizado_em": "2026-12-12T12:48:30Z",
+    "atualizado_em": "2026-12-12T13:00:30Z",
     "estado": "ok",
     "ativos_agora": 0
   },
@@ -392,6 +392,6 @@
       "estado": "aguardando_permissao",
       "codigo": 10
     },
-    "atualizado_em": "2026-12-12T12:34:35Z"
+    "atualizado_em": "2026-12-12T12:49:35Z"
   }
 }
