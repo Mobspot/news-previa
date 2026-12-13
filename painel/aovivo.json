@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "gerado_em": "2026-12-13T13:46:47Z",
+  "gerado_em": "2026-12-13T13:55:42Z",
   "intervalo_s": 5,
   "agentes": [
     {
@@ -15,14 +15,14 @@
       "nome": "Lois",
       "estado": "ligado",
       "acao": "Lois escreveu um texto",
-      "em": "2026-12-13T03:41:52Z"
+      "em": "2026-12-13T13:51:58Z"
     },
     {
       "id": "lex",
       "nome": "Lex",
       "estado": "ligado",
-      "acao": "Lex aprovou um post",
-      "em": "2026-12-13T13:00:59Z"
+      "acao": "Lex reprovou uma matéria",
+      "em": "2026-12-13T13:52:04Z"
     },
     {
       "id": "jimmy",
@@ -36,7 +36,7 @@
       "nome": "Perry",
       "estado": "ligado",
       "acao": "Perry montou o site (sem mudança)",
-      "em": "2026-12-13T13:10:32Z"
+      "em": "2026-12-13T13:45:36Z"
     },
     {
       "id": "krypto",
@@ -78,14 +78,14 @@
       "nome": "Martha",
       "estado": "ligado",
       "acao": "Martha conferiu Fundo Social de SP (Escolas de Qualificação): nada novo",
-      "em": "2026-12-13T12:59:30Z"
+      "em": "2026-12-13T13:54:30Z"
     },
     {
       "id": "steve",
       "nome": "Steve",
       "estado": "ligado",
       "acao": "Steve conferiu CEJAM (processos seletivos na Zona Sul): nada novo",
-      "em": "2026-12-13T13:10:30Z"
+      "em": "2026-12-13T13:51:30Z"
     },
     {
       "id": "ron",
@@ -112,8 +112,8 @@
       "id": "chloe",
       "nome": "Chloe",
       "estado": "ligado",
-      "acao": "Chloe conferiu Agência SP (Governo do Estado): nada novo",
-      "em": "2026-12-13T13:01:23Z"
+      "acao": "Chloe conferiu Agência SP (Governo do Estado): 1 novo",
+      "em": "2026-12-13T13:51:39Z"
     },
     {
       "id": "irons",
@@ -127,7 +127,7 @@
       "nome": "Natasha",
       "estado": "ligado",
       "acao": "Natasha conferiu Motiva Trilhos (ViaQuatro e ViaMobilidade): nada novo",
-      "em": "2026-12-13T13:38:30Z"
+      "em": "2026-12-13T13:52:30Z"
     },
     {
       "id": "nia",
@@ -138,6 +138,31 @@
     }
   ],
   "eventos": [
+    {
+      "em": "2026-12-13T13:52:04Z",
+      "agente": "lex",
+      "texto": "Lex reprovou uma matéria"
+    },
+    {
+      "em": "2026-12-13T13:51:58Z",
+      "agente": "lois",
+      "texto": "Lois escreveu um texto"
+    },
+    {
+      "em": "2026-12-13T13:51:53Z",
+      "agente": "lex",
+      "texto": "Lex devolveu um texto para reescrita"
+    },
+    {
+      "em": "2026-12-13T13:51:46Z",
+      "agente": "lois",
+      "texto": "Lois escreveu um texto"
+    },
+    {
+      "em": "2026-12-13T13:51:39Z",
+      "agente": "chloe",
+      "texto": "Chloe conferiu Agência SP (Governo do Estado): 1 novo"
+    },
     {
       "em": "2026-12-13T13:03:12Z",
       "agente": "perry",
@@ -162,46 +187,21 @@
       "em": "2026-12-13T03:42:10Z",
       "agente": "perry",
       "texto": "Perry publicou 1 matéria"
-    },
-    {
-      "em": "2026-12-13T03:41:57Z",
-      "agente": "lex",
-      "texto": "Lex aprovou uma matéria"
-    },
-    {
-      "em": "2026-12-13T03:41:52Z",
-      "agente": "lois",
-      "texto": "Lois escreveu um texto"
-    },
-    {
-      "em": "2026-12-13T03:41:45Z",
-      "agente": "lex",
-      "texto": "Lex devolveu um texto para reescrita"
-    },
-    {
-      "em": "2026-12-13T03:41:40Z",
-      "agente": "lois",
-      "texto": "Lois escreveu um texto"
-    },
-    {
-      "em": "2026-12-13T03:41:33Z",
-      "agente": "jonathan",
-      "texto": "Jonathan conferiu Senai SP: 1 novo"
     }
   ],
   "hoje": {
-    "coletas": 228,
-    "itens_novos": 1,
-    "textos": 2,
+    "coletas": 232,
+    "itens_novos": 2,
+    "textos": 4,
     "aprovadas": 1,
-    "devolvidas": 1,
-    "reprovadas": 0,
+    "devolvidas": 2,
+    "reprovadas": 1,
     "publicadas": 1,
     "expiradas": 0,
     "quebras": 0,
     "posts_redes": 1,
-    "custo_ia_usd": 0.1451,
-    "custo_ia_brl": 0.78,
+    "custo_ia_usd": 0.1472,
+    "custo_ia_brl": 0.79,
     "no_ar": 92
   },
   "ia": {
@@ -350,7 +350,7 @@
       "anuncios": {},
       "siga_instagram": 0
     },
-    "atualizado_em": "2026-12-13T13:46:32Z",
+    "atualizado_em": "2026-12-13T13:55:32Z",
     "estado": "ok",
     "ativos_agora": 0
   },
@@ -392,6 +392,6 @@
       "estado": "aguardando_permissao",
       "codigo": 10
     },
-    "atualizado_em": "2026-12-13T13:34:37Z"
+    "atualizado_em": "2026-12-13T13:49:37Z"
   }
 }
