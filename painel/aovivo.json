@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "gerado_em": "2026-12-13T02:41:41Z",
+  "gerado_em": "2026-12-13T03:01:41Z",
   "intervalo_s": 5,
   "agentes": [
     {
@@ -36,21 +36,21 @@
       "nome": "Perry",
       "estado": "ligado",
       "acao": "Perry montou o site (sem mudança)",
-      "em": "2026-12-13T02:08:31Z"
+      "em": "2026-12-13T02:40:28Z"
     },
     {
       "id": "krypto",
       "nome": "Krypto",
       "estado": "ligado",
-      "acao": "Krypto abriu um conserto: Motiva Trilhos (ViaQuatro e ViaMobilidade)",
-      "em": "2026-12-13T02:24:30Z"
+      "acao": "Krypto: Motiva Trilhos (ViaQuatro e ViaMobilidade) voltou ao normal",
+      "em": "2026-12-13T02:45:28Z"
     },
     {
       "id": "lana",
       "nome": "Lana",
       "estado": "ligado",
       "acao": "Lana conferiu CEUs da Prefeitura (SME): nada novo",
-      "em": "2026-12-13T02:12:05Z"
+      "em": "2026-12-13T02:58:54Z"
     },
     {
       "id": "kara",
@@ -71,7 +71,7 @@
       "nome": "Jonathan",
       "estado": "ligado",
       "acao": "Jonathan conferiu Senai SP: nada novo",
-      "em": "2026-12-13T02:02:12Z"
+      "em": "2026-12-13T02:52:38Z"
     },
     {
       "id": "martha",
@@ -92,7 +92,7 @@
       "nome": "Ron",
       "estado": "ligado",
       "acao": "Ron conferiu CIEE (estágio e aprendiz na Zona Sul): nada novo",
-      "em": "2026-12-13T02:01:11Z"
+      "em": "2026-12-13T02:54:30Z"
     },
     {
       "id": "pete",
@@ -113,21 +113,21 @@
       "nome": "Chloe",
       "estado": "ligado",
       "acao": "Chloe conferiu Agência SP (Governo do Estado): nada novo",
-      "em": "2026-12-13T01:52:36Z"
+      "em": "2026-12-13T02:41:49Z"
     },
     {
       "id": "irons",
       "nome": "Irons",
       "estado": "ligado",
       "acao": "Irons conferiu Metrô de São Paulo (Direto do Metrô e avisos): nada novo",
-      "em": "2026-12-13T02:41:21Z"
+      "em": "2026-12-13T02:54:35Z"
     },
     {
       "id": "natasha",
       "nome": "Natasha",
       "estado": "ligado",
       "acao": "Natasha conferiu Motiva Trilhos (ViaQuatro e ViaMobilidade): nada novo",
-      "em": "2026-12-13T02:35:30Z"
+      "em": "2026-12-13T02:49:30Z"
     },
     {
       "id": "nia",
@@ -138,6 +138,11 @@
     }
   ],
   "eventos": [
+    {
+      "em": "2026-12-13T02:45:28Z",
+      "agente": "krypto",
+      "texto": "Krypto: Motiva Trilhos (ViaQuatro e ViaMobilidade) voltou ao normal"
+    },
     {
       "em": "2026-12-13T02:40:27Z",
       "agente": "jimmy",
@@ -182,26 +187,21 @@
       "em": "2026-12-12T21:04:43Z",
       "agente": "jimmy",
       "texto": "Jimmy recusou uma foto oficial (fora do padrão)"
-    },
-    {
-      "em": "2026-12-12T19:46:45Z",
-      "agente": "jimmy",
-      "texto": "Jimmy recusou uma foto oficial (fora do padrão)"
     }
   ],
   "hoje": {
-    "coletas": 513,
-    "itens_novos": 1,
-    "textos": 1,
-    "aprovadas": 1,
+    "coletas": 0,
+    "itens_novos": 0,
+    "textos": 0,
+    "aprovadas": 0,
     "devolvidas": 0,
     "reprovadas": 0,
     "publicadas": 0,
     "expiradas": 0,
-    "quebras": 1,
-    "posts_redes": 2,
-    "custo_ia_usd": 0.1286,
-    "custo_ia_brl": 0.69,
+    "quebras": 0,
+    "posts_redes": 0,
+    "custo_ia_usd": 0,
+    "custo_ia_brl": 0,
     "no_ar": 98
   },
   "ia": {
@@ -210,25 +210,20 @@
   },
   "audiencia": {
     "hoje": {
-      "visitas": 2,
-      "pessoas": 2,
-      "paginas_vistas": 2,
+      "visitas": 0,
+      "pessoas": 0,
+      "paginas_vistas": 0,
       "tempo_medio_s": 0,
-      "rejeicao_pct": 100
+      "rejeicao_pct": 0
     },
     "d7": {
-      "visitas": 50,
-      "pessoas": 46,
-      "paginas_vistas": 82,
-      "tempo_medio_s": 38,
+      "visitas": 45,
+      "pessoas": 41,
+      "paginas_vistas": 66,
+      "tempo_medio_s": 25,
       "rejeicao_pct": 82
     },
     "serie_7d": [
-      {
-        "dia": "2026-12-06",
-        "paginas": 16,
-        "visitas": 5
-      },
       {
         "dia": "2026-12-07",
         "paginas": 20,
@@ -258,28 +253,25 @@
         "dia": "2026-12-12",
         "paginas": 2,
         "visitas": 2
+      },
+      {
+        "dia": "2026-12-13",
+        "paginas": 0,
+        "visitas": 0
       }
     ],
     "paginas": [
       {
         "x": "/",
-        "n": 20
+        "n": 19
       },
       {
         "x": "/painel/",
-        "n": 8
+        "n": 7
       },
       {
         "x": "/vagas/",
         "n": 5
-      },
-      {
-        "x": "/agenda/concerto-de-natal-com-orquestra-e-coro-no-capao/",
-        "n": 3
-      },
-      {
-        "x": "/agenda/",
-        "n": 3
       },
       {
         "x": "/vagas/estagio-em-contabilidade-na-vila/",
@@ -292,27 +284,35 @@
       {
         "x": "/anuncie/",
         "n": 2
+      },
+      {
+        "x": "/vagas/cejam-seleciona-enfermeiro-lider-para-hospitais-de-sao/",
+        "n": 2
+      },
+      {
+        "x": "/agenda/",
+        "n": 2
       }
     ],
     "paises": [
       {
         "x": "US",
-        "n": 15
-      },
-      {
-        "x": "BR",
         "n": 13
       },
       {
-        "x": "IE",
-        "n": 7
+        "x": "BR",
+        "n": 12
       },
       {
-        "x": "SE",
+        "x": "IE",
         "n": 6
       },
       {
         "x": "JP",
+        "n": 5
+      },
+      {
+        "x": "SE",
         "n": 5
       }
     ],
@@ -321,25 +321,25 @@
     "dispositivos": [
       {
         "x": "mobile",
-        "n": 26
+        "n": 23
       },
       {
         "x": "desktop",
-        "n": 16
+        "n": 15
       },
       {
         "x": "laptop",
-        "n": 4
+        "n": 3
       }
     ],
     "referencias": [
       {
         "x": "facebook.com",
-        "n": 17
+        "n": 16
       },
       {
         "x": "m.facebook.com",
-        "n": 9
+        "n": 6
       },
       {
         "x": "l.instagram.com",
@@ -348,9 +348,9 @@
     ],
     "cliques": {
       "anuncios": {},
-      "siga_instagram": 1
+      "siga_instagram": 0
     },
-    "atualizado_em": "2026-12-13T02:41:31Z",
+    "atualizado_em": "2026-12-13T03:01:31Z",
     "estado": "ok",
     "ativos_agora": 0
   },
@@ -392,6 +392,6 @@
       "estado": "aguardando_permissao",
       "codigo": 10
     },
-    "atualizado_em": "2026-12-13T02:34:36Z"
+    "atualizado_em": "2026-12-13T02:49:36Z"
   }
 }
