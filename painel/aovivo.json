@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "gerado_em": "2026-12-14T13:45:28Z",
+  "gerado_em": "2026-12-14T14:21:53Z",
   "intervalo_s": 5,
   "agentes": [
     {
@@ -35,43 +35,43 @@
       "id": "perry",
       "nome": "Perry",
       "estado": "ligado",
-      "acao": "Perry montou o site (sem mudança)",
-      "em": "2026-12-14T13:32:31Z"
+      "acao": "Perry publicou 1 matéria",
+      "em": "2026-12-14T13:44:19Z"
     },
     {
       "id": "krypto",
       "nome": "Krypto",
       "estado": "ligado",
-      "acao": "Krypto: Motiva Trilhos (ViaQuatro e ViaMobilidade) voltou ao normal",
-      "em": "2026-12-14T03:15:09Z"
+      "acao": "Krypto: ciclo voltou ao normal",
+      "em": "2026-12-14T13:50:40Z"
     },
     {
       "id": "lana",
       "nome": "Lana",
       "estado": "ligado",
       "acao": "Lana conferiu CEUs da Prefeitura (SME): nada novo",
-      "em": "2026-12-14T13:05:18Z"
+      "em": "2026-12-14T13:50:05Z"
     },
     {
       "id": "kara",
       "nome": "Kara",
       "estado": "ligado",
       "acao": "Kara conferiu Fábricas de Cultura (unidades da Zona Sul): nada novo",
-      "em": "2026-12-14T13:24:43Z"
+      "em": "2026-12-14T14:05:24Z"
     },
     {
       "id": "lucy",
       "nome": "Lucy",
       "estado": "ligado",
       "acao": "Lucy conferiu Bibliotecas municipais (Biblioteca Viva): nada novo",
-      "em": "2026-12-14T13:32:30Z"
+      "em": "2026-12-14T14:21:16Z"
     },
     {
       "id": "jonathan",
       "nome": "Jonathan",
       "estado": "ligado",
       "acao": "Jonathan conferiu Senai SP: nada novo",
-      "em": "2026-12-14T13:15:31Z"
+      "em": "2026-12-14T13:57:28Z"
     },
     {
       "id": "martha",
@@ -85,7 +85,7 @@
       "nome": "Steve",
       "estado": "ligado",
       "acao": "Steve conferiu CEJAM (processos seletivos na Zona Sul): nada novo",
-      "em": "2026-12-14T13:30:46Z"
+      "em": "2026-12-14T14:21:09Z"
     },
     {
       "id": "ron",
@@ -99,14 +99,14 @@
       "nome": "Pete",
       "estado": "ligado",
       "acao": "Pete conferiu Subprefeituras da Zona Sul (Prefeitura de SP): nada novo",
-      "em": "2026-12-14T13:17:05Z"
+      "em": "2026-12-14T13:57:41Z"
     },
     {
       "id": "cat",
       "nome": "Cat",
       "estado": "ligado",
       "acao": "Cat conferiu Prefeitura de São Paulo (notícias de todas as secretarias): nada novo",
-      "em": "2026-12-14T13:07:06Z"
+      "em": "2026-12-14T13:49:18Z"
     },
     {
       "id": "chloe",
@@ -120,14 +120,14 @@
       "nome": "Irons",
       "estado": "ligado",
       "acao": "Irons conferiu Metrô de São Paulo (Direto do Metrô e avisos): nada novo",
-      "em": "2026-12-14T13:42:35Z"
+      "em": "2026-12-14T14:08:30Z"
     },
     {
       "id": "natasha",
       "nome": "Natasha",
       "estado": "ligado",
       "acao": "Natasha conferiu Motiva Trilhos (ViaQuatro e ViaMobilidade): nada novo",
-      "em": "2026-12-14T13:42:30Z"
+      "em": "2026-12-14T14:08:30Z"
     },
     {
       "id": "nia",
@@ -138,6 +138,16 @@
     }
   ],
   "eventos": [
+    {
+      "em": "2026-12-14T13:50:40Z",
+      "agente": "krypto",
+      "texto": "Krypto: ciclo voltou ao normal"
+    },
+    {
+      "em": "2026-12-14T13:44:19Z",
+      "agente": "perry",
+      "texto": "Perry publicou 1 matéria"
+    },
     {
       "em": "2026-12-14T13:44:18Z",
       "agente": "jimmy",
@@ -177,32 +187,22 @@
       "em": "2026-12-14T11:30:30Z",
       "agente": "lois",
       "texto": "Lois escreveu um texto"
-    },
-    {
-      "em": "2026-12-14T11:30:19Z",
-      "agente": "lex",
-      "texto": "Lex devolveu um texto para reescrita"
-    },
-    {
-      "em": "2026-12-14T11:30:18Z",
-      "agente": "lois",
-      "texto": "Lois escreveu um texto"
     }
   ],
   "hoje": {
-    "coletas": 231,
+    "coletas": 242,
     "itens_novos": 3,
     "textos": 7,
     "aprovadas": 1,
     "devolvidas": 3,
     "reprovadas": 3,
-    "publicadas": 0,
+    "publicadas": 1,
     "expiradas": 0,
     "quebras": 1,
     "posts_redes": 1,
     "custo_ia_usd": 0.0841,
     "custo_ia_brl": 0.45,
-    "no_ar": 88
+    "no_ar": 89
   },
   "ia": {
     "ligada": true,
@@ -350,7 +350,7 @@
       "anuncios": {},
       "siga_instagram": 0
     },
-    "atualizado_em": "2026-12-14T13:44:33Z",
+    "atualizado_em": "2026-12-14T14:21:33Z",
     "estado": "ok",
     "ativos_agora": 0
   },
@@ -392,6 +392,6 @@
       "estado": "aguardando_permissao",
       "codigo": 10
     },
-    "atualizado_em": "2026-12-14T13:34:38Z"
+    "atualizado_em": "2026-12-14T14:19:38Z"
   }
 }
