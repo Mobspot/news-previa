@@ -1,11 +1,11 @@
 {
   "v": 1,
-  "gerado_em": "2026-12-14T07:42:36.728Z",
+  "gerado_em": "2026-12-14T07:52:31.768Z",
   "demonstracao": false,
   "local": true,
-  "monitor_atualizado_em": "2026-12-14T07:40:38Z",
+  "monitor_atualizado_em": "2026-12-14T07:50:47Z",
   "monitor_atrasado": false,
-  "ultima_coleta": "2026-12-14T07:39:30.000Z",
+  "ultima_coleta": "2026-12-14T07:42:35.000Z",
   "robos": [
     {
       "id": "ceu-sme",
@@ -82,7 +82,7 @@
       "nome": "Metrô de São Paulo (Direto do Metrô e avisos)",
       "estado": "ok",
       "sinal": null,
-      "ultima_coleta": "2026-12-14T07:29:08.000Z"
+      "ultima_coleta": "2026-12-14T07:42:35.000Z"
     },
     {
       "id": "motiva-trilhos",
@@ -449,7 +449,7 @@
       "chefe": "sam",
       "descricao": "Recebe a pauta pelo Telegram, prioriza categorias e bairros, pede ou tira matéria do ar.",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-14T07:42:30.000Z",
+      "ultima_execucao": "2026-12-14T07:52:30.000Z",
       "ultimo_trabalho": "2026-12-11T12:41:58.000Z",
       "limite_min": 10,
       "feitos": [
@@ -473,7 +473,7 @@
       "chefe": "clark",
       "descricao": "Escreve cada matéria a partir do item oficial apurado, sem inventar dado.",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-14T07:40:31.000Z",
+      "ultima_execucao": "2026-12-14T07:51:31.000Z",
       "ultimo_trabalho": "2026-12-14T06:07:51.000Z",
       "limite_min": 20,
       "feitos": [
@@ -501,7 +501,7 @@
       "chefe": "clark",
       "descricao": "Confere a matéria contra a fonte: primeiro por código, depois com IA. Aprova, devolve ou reprova.",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-14T07:40:31.000Z",
+      "ultima_execucao": "2026-12-14T07:51:31.000Z",
       "ultimo_trabalho": "2026-12-14T06:08:01.000Z",
       "limite_min": 20,
       "feitos": [
@@ -533,7 +533,7 @@
       "chefe": "clark",
       "descricao": "Procura a foto oficial ou a foto do local com licença; ilustração só em último caso.",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-14T07:40:31.000Z",
+      "ultima_execucao": "2026-12-14T07:51:31.000Z",
       "ultimo_trabalho": "2026-12-14T02:40:50.000Z",
       "limite_min": 20,
       "feitos": [
@@ -561,13 +561,13 @@
       "chefe": "clark",
       "descricao": "Roda a linha de produção item a item, monta o site e publica.",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-14T07:40:31.000Z",
-      "ultimo_trabalho": "2026-12-14T07:13:31.000Z",
+      "ultima_execucao": "2026-12-14T07:51:31.000Z",
+      "ultimo_trabalho": "2026-12-14T07:42:36.000Z",
       "limite_min": 20,
       "feitos": [
         {
           "rotulo": "voltas da linha",
-          "n": 10058
+          "n": 10062
         },
         {
           "rotulo": "edições com mudança",
@@ -597,8 +597,8 @@
       "chefe": "clark",
       "descricao": "Confere fontes, linha de produção e o próprio sistema a cada poucos minutos; abre o conserto quando algo quebra.",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-14T07:40:38.000Z",
-      "ultimo_trabalho": "2026-12-14T07:40:38.000Z",
+      "ultima_execucao": "2026-12-14T07:50:47.000Z",
+      "ultimo_trabalho": "2026-12-14T07:50:47.000Z",
       "limite_min": 25,
       "feitos": [
         {
@@ -665,13 +665,13 @@
       "fonte_id": "fabricas-cultura",
       "categoria": "agenda",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-14T06:59:30.000Z",
-      "ultimo_trabalho": "2026-12-14T06:59:30.000Z",
+      "ultima_execucao": "2026-12-14T07:51:30.000Z",
+      "ultimo_trabalho": "2026-12-14T07:51:30.000Z",
       "limite_min": 85,
       "feitos": [
         {
           "rotulo": "coletas",
-          "n": 437
+          "n": 438
         },
         {
           "rotulo": "itens novos",
@@ -1008,13 +1008,13 @@
       "fonte_id": "motiva-trilhos",
       "categoria": "mobilidade",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-14T07:39:30.000Z",
-      "ultimo_trabalho": "2026-12-14T07:39:30.000Z",
+      "ultima_execucao": "2026-12-14T07:52:30.000Z",
+      "ultimo_trabalho": "2026-12-14T07:52:30.000Z",
       "limite_min": 42,
       "feitos": [
         {
           "rotulo": "coletas",
-          "n": 1460
+          "n": 1461
         },
         {
           "rotulo": "itens novos",
@@ -1039,7 +1039,7 @@
       "tipo": "ia",
       "chefe": "clark",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-14T07:36:32.000Z",
+      "ultima_execucao": "2026-12-14T07:51:32.000Z",
       "ultimo_trabalho": "2026-12-13T13:03:12.000Z",
       "limite_min": 25,
       "feitos": [
@@ -1084,7 +1084,7 @@
     "brl": 23.4827,
     "chamadas": 1377
   },
-  "agentes_gerado_em": "2026-12-14T07:42:36.000Z",
+  "agentes_gerado_em": "2026-12-14T07:52:31.000Z",
   "cambio_brl_por_usd": 5.4,
   "funcoes": [
     {
@@ -1162,7 +1162,7 @@
     }
   ],
   "mobilidade": {
-    "atualizado_em": "2026-12-14T07:39:30.000Z",
+    "atualizado_em": "2026-12-14T07:42:30.000Z",
     "linhas": [
       {
         "numero": "1",
@@ -1187,22 +1187,22 @@
       {
         "numero": "4",
         "nome": "Amarela",
-        "status": "Operação Encerrada",
+        "status": "Operação Normal",
         "descricao": null,
         "cor": "#FCC540",
-        "nivel": "encerrada",
+        "nivel": "normal",
         "operador": "ViaQuatro (Motiva)",
-        "lida_em": "2026-12-14T07:39:30.000Z"
+        "lida_em": "2026-12-14T07:52:30.000Z"
       },
       {
         "numero": "5",
         "nome": "Lilás",
-        "status": "Operação Encerrada",
+        "status": "Operação Normal",
         "descricao": null,
         "cor": "#9B3894",
-        "nivel": "encerrada",
+        "nivel": "normal",
         "operador": "ViaMobilidade (Motiva)",
-        "lida_em": "2026-12-14T07:39:30.000Z"
+        "lida_em": "2026-12-14T07:52:30.000Z"
       },
       {
         "numero": "9",
@@ -1212,7 +1212,7 @@
         "cor": "#01A9A7",
         "nivel": "normal",
         "operador": "ViaMobilidade (Motiva)",
-        "lida_em": "2026-12-14T07:39:30.000Z"
+        "lida_em": "2026-12-14T07:52:30.000Z"
       },
       {
         "numero": "17",
