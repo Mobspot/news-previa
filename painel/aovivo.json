@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "gerado_em": "2026-12-14T21:56:14Z",
+  "gerado_em": "2026-12-14T22:11:44Z",
   "intervalo_s": 5,
   "agentes": [
     {
@@ -22,7 +22,7 @@
       "nome": "Lex",
       "estado": "ligado",
       "acao": "Lex reconferiu a ficha de uma matéria",
-      "em": "2026-12-14T21:50:30Z"
+      "em": "2026-12-14T22:10:30Z"
     },
     {
       "id": "jimmy",
@@ -35,8 +35,8 @@
       "id": "perry",
       "nome": "Perry",
       "estado": "ligado",
-      "acao": "Perry montou o site (sem mudança)",
-      "em": "2026-12-14T21:44:14Z"
+      "acao": "Perry postou no Instagram e no Facebook",
+      "em": "2026-12-14T22:03:02Z"
     },
     {
       "id": "krypto",
@@ -85,14 +85,14 @@
       "nome": "Steve",
       "estado": "ligado",
       "acao": "Steve conferiu CEJAM (processos seletivos na Zona Sul): nada novo",
-      "em": "2026-12-14T21:24:30Z"
+      "em": "2026-12-14T22:07:13Z"
     },
     {
       "id": "ron",
       "nome": "Ron",
       "estado": "ligado",
       "acao": "Ron conferiu CIEE (estágio e aprendiz na Zona Sul): nada novo",
-      "em": "2026-12-14T21:27:10Z"
+      "em": "2026-12-14T22:10:30Z"
     },
     {
       "id": "pete",
@@ -120,24 +120,49 @@
       "nome": "Irons",
       "estado": "ligado",
       "acao": "Irons conferiu Metrô de São Paulo (Direto do Metrô e avisos): nada novo",
-      "em": "2026-12-14T21:55:01Z"
+      "em": "2026-12-14T22:07:30Z"
     },
     {
       "id": "natasha",
       "nome": "Natasha",
       "estado": "ligado",
       "acao": "Natasha conferiu Motiva Trilhos (ViaQuatro e ViaMobilidade): nada novo",
-      "em": "2026-12-14T21:43:53Z"
+      "em": "2026-12-14T22:10:30Z"
     },
     {
       "id": "nia",
       "nome": "Nia",
       "estado": "ligado",
-      "acao": "Nia montou reel um post",
-      "em": "2026-12-14T15:00:30Z"
+      "acao": "Nia montou um post",
+      "em": "2026-12-14T22:01:38Z"
     }
   ],
   "eventos": [
+    {
+      "em": "2026-12-14T22:03:02Z",
+      "agente": "perry",
+      "texto": "Perry postou no Instagram e no Facebook"
+    },
+    {
+      "em": "2026-12-14T22:01:38Z",
+      "agente": "lex",
+      "texto": "Lex aprovou um post"
+    },
+    {
+      "em": "2026-12-14T22:01:38Z",
+      "agente": "nia",
+      "texto": "Nia montou um post"
+    },
+    {
+      "em": "2026-12-14T22:01:07Z",
+      "agente": "lex",
+      "texto": "Lex reprovou um post"
+    },
+    {
+      "em": "2026-12-14T22:01:07Z",
+      "agente": "nia",
+      "texto": "Nia montou um post"
+    },
     {
       "em": "2026-12-14T21:44:13Z",
       "agente": "lex",
@@ -162,35 +187,10 @@
       "em": "2026-12-14T21:43:39Z",
       "agente": "chloe",
       "texto": "Chloe conferiu Agência SP (Governo do Estado): 1 novo"
-    },
-    {
-      "em": "2026-12-14T21:20:45Z",
-      "agente": "jimmy",
-      "texto": "Jimmy recusou uma foto oficial (fora do padrão)"
-    },
-    {
-      "em": "2026-12-14T21:10:02Z",
-      "agente": "jimmy",
-      "texto": "Jimmy recusou uma foto oficial (fora do padrão)"
-    },
-    {
-      "em": "2026-12-14T21:09:54Z",
-      "agente": "jimmy",
-      "texto": "Jimmy recusou uma foto oficial (fora do padrão)"
-    },
-    {
-      "em": "2026-12-14T21:09:38Z",
-      "agente": "lex",
-      "texto": "Lex reprovou uma matéria"
-    },
-    {
-      "em": "2026-12-14T21:09:29Z",
-      "agente": "lois",
-      "texto": "Lois escreveu um texto"
     }
   ],
   "hoje": {
-    "coletas": 407,
+    "coletas": 412,
     "itens_novos": 16,
     "textos": 30,
     "aprovadas": 8,
@@ -199,9 +199,9 @@
     "publicadas": 8,
     "expiradas": 0,
     "quebras": 1,
-    "posts_redes": 2,
-    "custo_ia_usd": 0.1654,
-    "custo_ia_brl": 0.89,
+    "posts_redes": 3,
+    "custo_ia_usd": 0.3807,
+    "custo_ia_brl": 2.06,
     "no_ar": 95
   },
   "ia": {
@@ -210,18 +210,18 @@
   },
   "audiencia": {
     "hoje": {
-      "visitas": 2,
-      "pessoas": 2,
-      "paginas_vistas": 3,
-      "tempo_medio_s": 205,
-      "rejeicao_pct": 50
+      "visitas": 5,
+      "pessoas": 5,
+      "paginas_vistas": 6,
+      "tempo_medio_s": 82,
+      "rejeicao_pct": 80
     },
     "d7": {
-      "visitas": 34,
-      "pessoas": 33,
-      "paginas_vistas": 52,
-      "tempo_medio_s": 43,
-      "rejeicao_pct": 82
+      "visitas": 37,
+      "pessoas": 36,
+      "paginas_vistas": 55,
+      "tempo_medio_s": 39,
+      "rejeicao_pct": 84
     },
     "serie_7d": [
       {
@@ -256,8 +256,8 @@
       },
       {
         "dia": "2026-12-14",
-        "paginas": 3,
-        "visitas": 2
+        "paginas": 6,
+        "visitas": 5
       }
     ],
     "paginas": [
@@ -274,6 +274,10 @@
         "n": 5
       },
       {
+        "x": "/vagas/vaga-de-jovem-aprendiz-da-alsco-toal-em-santo/",
+        "n": 3
+      },
+      {
         "x": "/cursos/curso-de-operacao-de-empilhadeira-no-senai-santo/",
         "n": 3
       },
@@ -288,24 +292,20 @@
       {
         "x": "/vagas/cejam-seleciona-enfermeiro-lider-para-hospitais-de-sao/",
         "n": 2
-      },
-      {
-        "x": "/agenda/",
-        "n": 2
       }
     ],
     "paises": [
+      {
+        "x": "US",
+        "n": 11
+      },
       {
         "x": "BR",
         "n": 10
       },
       {
-        "x": "US",
-        "n": 10
-      },
-      {
         "x": "IE",
-        "n": 5
+        "n": 6
       },
       {
         "x": "JP",
@@ -313,7 +313,7 @@
       },
       {
         "x": "SE",
-        "n": 3
+        "n": 4
       }
     ],
     "estados": [],
@@ -321,11 +321,11 @@
     "dispositivos": [
       {
         "x": "mobile",
-        "n": 17
+        "n": 18
       },
       {
         "x": "desktop",
-        "n": 12
+        "n": 14
       },
       {
         "x": "laptop",
@@ -335,11 +335,11 @@
     "referencias": [
       {
         "x": "facebook.com",
-        "n": 12
+        "n": 14
       },
       {
         "x": "m.facebook.com",
-        "n": 4
+        "n": 5
       },
       {
         "x": "l.instagram.com",
@@ -350,7 +350,7 @@
       "anuncios": {},
       "siga_instagram": 0
     },
-    "atualizado_em": "2026-12-14T21:55:34Z",
+    "atualizado_em": "2026-12-14T22:11:34Z",
     "estado": "ok",
     "ativos_agora": 0
   },
@@ -359,10 +359,16 @@
     "usuario": "planetazonasul",
     "seguidores": 11,
     "seguindo": 19,
-    "posts": 31,
+    "posts": 32,
     "curtidas": 0,
     "comentarios": 0,
     "ultimos": [
+      {
+        "em": "2026-12-14T22:02:54+0000",
+        "curtidas": 0,
+        "comentarios": 0,
+        "link": "https://www.instagram.com/p/Dg8eyQllmzL/"
+      },
       {
         "em": "2026-12-14T15:01:46+0000",
         "curtidas": 0,
@@ -380,18 +386,12 @@
         "curtidas": 0,
         "comentarios": 0,
         "link": "https://www.instagram.com/p/Dg48NVQFgd-/"
-      },
-      {
-        "em": "2026-12-12T22:02:09+0000",
-        "curtidas": 0,
-        "comentarios": 0,
-        "link": "https://www.instagram.com/reel/Dg3VEs7iIi6/"
       }
     ],
     "insights": {
       "estado": "aguardando_permissao",
       "codigo": 10
     },
-    "atualizado_em": "2026-12-14T21:49:39Z"
+    "atualizado_em": "2026-12-14T22:04:39Z"
   }
 }
