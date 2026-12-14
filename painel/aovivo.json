@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "gerado_em": "2026-12-14T03:01:43Z",
+  "gerado_em": "2026-12-14T03:13:38Z",
   "intervalo_s": 5,
   "agentes": [
     {
@@ -35,15 +35,15 @@
       "id": "perry",
       "nome": "Perry",
       "estado": "ligado",
-      "acao": "Perry montou o site (sem mudança)",
-      "em": "2026-12-14T02:40:51Z"
+      "acao": "Perry tirou 3 do ar",
+      "em": "2026-12-14T03:00:35Z"
     },
     {
       "id": "krypto",
       "nome": "Krypto",
       "estado": "ligado",
-      "acao": "Krypto: Motiva Trilhos (ViaQuatro e ViaMobilidade) voltou ao normal",
-      "em": "2026-12-14T02:32:30Z"
+      "acao": "Krypto abriu um conserto: Motiva Trilhos (ViaQuatro e ViaMobilidade)",
+      "em": "2026-12-14T03:04:30Z"
     },
     {
       "id": "lana",
@@ -99,7 +99,7 @@
       "nome": "Pete",
       "estado": "ligado",
       "acao": "Pete conferiu Subprefeituras da Zona Sul (Prefeitura de SP): nada novo",
-      "em": "2026-12-14T02:27:52Z"
+      "em": "2026-12-14T03:13:05Z"
     },
     {
       "id": "cat",
@@ -120,14 +120,14 @@
       "nome": "Irons",
       "estado": "ligado",
       "acao": "Irons conferiu Metrô de São Paulo (Direto do Metrô e avisos): nada novo",
-      "em": "2026-12-14T02:59:35Z"
+      "em": "2026-12-14T03:12:30Z"
     },
     {
       "id": "natasha",
       "nome": "Natasha",
       "estado": "ligado",
-      "acao": "Natasha não conseguiu ler Motiva Trilhos (ViaQuatro e ViaMobilidade)",
-      "em": "2026-12-14T03:00:15Z"
+      "acao": "Natasha conferiu Motiva Trilhos (ViaQuatro e ViaMobilidade): nada novo",
+      "em": "2026-12-14T03:12:30Z"
     },
     {
       "id": "nia",
@@ -138,6 +138,16 @@
     }
   ],
   "eventos": [
+    {
+      "em": "2026-12-14T03:04:30Z",
+      "agente": "krypto",
+      "texto": "Krypto abriu um conserto: Motiva Trilhos (ViaQuatro e ViaMobilidade)"
+    },
+    {
+      "em": "2026-12-14T03:00:35Z",
+      "agente": "perry",
+      "texto": "Perry tirou 3 do ar"
+    },
     {
       "em": "2026-12-14T03:00:15Z",
       "agente": "natasha",
@@ -177,20 +187,10 @@
       "em": "2026-12-13T22:03:29Z",
       "agente": "perry",
       "texto": "Perry falhou um post"
-    },
-    {
-      "em": "2026-12-13T22:00:37Z",
-      "agente": "lex",
-      "texto": "Lex aprovou serie um post"
-    },
-    {
-      "em": "2026-12-13T22:00:37Z",
-      "agente": "nia",
-      "texto": "Nia montou serie um post"
     }
   ],
   "hoje": {
-    "coletas": 0,
+    "coletas": 3,
     "itens_novos": 0,
     "textos": 0,
     "aprovadas": 0,
@@ -198,11 +198,11 @@
     "reprovadas": 0,
     "publicadas": 0,
     "expiradas": 0,
-    "quebras": 0,
+    "quebras": 1,
     "posts_redes": 0,
     "custo_ia_usd": 0,
     "custo_ia_brl": 0,
-    "no_ar": 92
+    "no_ar": 89
   },
   "ia": {
     "ligada": true,
@@ -350,7 +350,7 @@
       "anuncios": {},
       "siga_instagram": 0
     },
-    "atualizado_em": "2026-12-14T03:01:33Z",
+    "atualizado_em": "2026-12-14T03:13:33Z",
     "estado": "ok",
     "ativos_agora": 0
   },
@@ -392,6 +392,6 @@
       "estado": "aguardando_permissao",
       "codigo": 10
     },
-    "atualizado_em": "2026-12-14T02:49:38Z"
+    "atualizado_em": "2026-12-14T03:04:38Z"
   }
 }
