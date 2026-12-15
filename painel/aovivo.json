@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "gerado_em": "2026-12-15T14:06:45Z",
+  "gerado_em": "2026-12-15T14:24:35Z",
   "intervalo_s": 5,
   "agentes": [
     {
@@ -15,14 +15,14 @@
       "nome": "Lois",
       "estado": "ligado",
       "acao": "Lois escreveu um texto",
-      "em": "2026-12-15T10:23:43Z"
+      "em": "2026-12-15T14:23:14Z"
     },
     {
       "id": "lex",
       "nome": "Lex",
       "estado": "ligado",
-      "acao": "Lex aprovou serie um post",
-      "em": "2026-12-15T10:30:38Z"
+      "acao": "Lex aprovou uma matéria",
+      "em": "2026-12-15T14:23:21Z"
     },
     {
       "id": "jimmy",
@@ -36,7 +36,7 @@
       "nome": "Perry",
       "estado": "ligado",
       "acao": "Perry montou o site (sem mudança)",
-      "em": "2026-12-15T13:29:31Z"
+      "em": "2026-12-15T14:05:36Z"
     },
     {
       "id": "krypto",
@@ -50,7 +50,7 @@
       "nome": "Lana",
       "estado": "ligado",
       "acao": "Lana conferiu CEUs da Prefeitura (SME): nada novo",
-      "em": "2026-12-15T13:37:06Z"
+      "em": "2026-12-15T14:20:05Z"
     },
     {
       "id": "kara",
@@ -64,14 +64,14 @@
       "nome": "Lucy",
       "estado": "ligado",
       "acao": "Lucy conferiu Bibliotecas municipais (Biblioteca Viva): nada novo",
-      "em": "2026-12-15T13:28:30Z"
+      "em": "2026-12-15T14:15:30Z"
     },
     {
       "id": "jonathan",
       "nome": "Jonathan",
       "estado": "ligado",
       "acao": "Jonathan conferiu Senai SP: nada novo",
-      "em": "2026-12-15T13:31:34Z"
+      "em": "2026-12-15T14:13:35Z"
     },
     {
       "id": "martha",
@@ -98,8 +98,8 @@
       "id": "pete",
       "nome": "Pete",
       "estado": "ligado",
-      "acao": "Pete conferiu Subprefeituras da Zona Sul (Prefeitura de SP): nada novo",
-      "em": "2026-12-15T13:36:05Z"
+      "acao": "Pete conferiu Subprefeituras da Zona Sul (Prefeitura de SP): 1 novo",
+      "em": "2026-12-15T14:23:05Z"
     },
     {
       "id": "cat",
@@ -120,14 +120,14 @@
       "nome": "Irons",
       "estado": "ligado",
       "acao": "Irons conferiu Metrô de São Paulo (Direto do Metrô e avisos): nada novo",
-      "em": "2026-12-15T13:55:22Z"
+      "em": "2026-12-15T14:21:35Z"
     },
     {
       "id": "natasha",
       "nome": "Natasha",
       "estado": "ligado",
       "acao": "Natasha conferiu Motiva Trilhos (ViaQuatro e ViaMobilidade): nada novo",
-      "em": "2026-12-15T13:57:17Z"
+      "em": "2026-12-15T14:23:31Z"
     },
     {
       "id": "nia",
@@ -138,6 +138,21 @@
     }
   ],
   "eventos": [
+    {
+      "em": "2026-12-15T14:23:21Z",
+      "agente": "lex",
+      "texto": "Lex aprovou uma matéria"
+    },
+    {
+      "em": "2026-12-15T14:23:14Z",
+      "agente": "lois",
+      "texto": "Lois escreveu um texto"
+    },
+    {
+      "em": "2026-12-15T14:23:05Z",
+      "agente": "pete",
+      "texto": "Pete conferiu Subprefeituras da Zona Sul (Prefeitura de SP): 1 novo"
+    },
     {
       "em": "2026-12-15T10:34:05Z",
       "agente": "perry",
@@ -172,35 +187,20 @@
       "em": "2026-12-15T10:23:51Z",
       "agente": "lex",
       "texto": "Lex aprovou uma matéria"
-    },
-    {
-      "em": "2026-12-15T10:23:43Z",
-      "agente": "lois",
-      "texto": "Lois escreveu um texto"
-    },
-    {
-      "em": "2026-12-15T10:23:35Z",
-      "agente": "ron",
-      "texto": "Ron conferiu CIEE (estágio e aprendiz na Zona Sul): 1 novo"
-    },
-    {
-      "em": "2026-12-15T03:00:21Z",
-      "agente": "perry",
-      "texto": "Perry tirou 7 do ar"
     }
   ],
   "hoje": {
-    "coletas": 240,
-    "itens_novos": 1,
-    "textos": 1,
-    "aprovadas": 1,
+    "coletas": 248,
+    "itens_novos": 2,
+    "textos": 2,
+    "aprovadas": 2,
     "devolvidas": 0,
     "reprovadas": 0,
     "publicadas": 1,
     "expiradas": 0,
     "quebras": 0,
     "posts_redes": 1,
-    "custo_ia_usd": 0.0777,
+    "custo_ia_usd": 0.0787,
     "custo_ia_brl": 0.42,
     "no_ar": 87
   },
@@ -350,7 +350,7 @@
       "anuncios": {},
       "siga_instagram": 1
     },
-    "atualizado_em": "2026-12-15T14:06:35Z",
+    "atualizado_em": "2026-12-15T14:24:35Z",
     "estado": "ok",
     "ativos_agora": 0
   },
@@ -392,6 +392,6 @@
       "estado": "aguardando_permissao",
       "codigo": 10
     },
-    "atualizado_em": "2026-12-15T14:04:40Z"
+    "atualizado_em": "2026-12-15T14:19:40Z"
   }
 }
