@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "gerado_em": "2026-12-15T22:01:40Z",
+  "gerado_em": "2026-12-15T22:11:40Z",
   "intervalo_s": 5,
   "agentes": [
     {
@@ -35,8 +35,8 @@
       "id": "perry",
       "nome": "Perry",
       "estado": "ligado",
-      "acao": "Perry montou o site (sem mudança)",
-      "em": "2026-12-15T21:45:06Z"
+      "acao": "Perry postou no Instagram e no Facebook",
+      "em": "2026-12-15T22:03:10Z"
     },
     {
       "id": "krypto",
@@ -50,14 +50,14 @@
       "nome": "Lana",
       "estado": "ligado",
       "acao": "Lana conferiu CEUs da Prefeitura (SME): nada novo",
-      "em": "2026-12-15T21:12:15Z"
+      "em": "2026-12-15T22:04:08Z"
     },
     {
       "id": "kara",
       "nome": "Kara",
       "estado": "ligado",
       "acao": "Kara conferiu Fábricas de Cultura (unidades da Zona Sul): nada novo",
-      "em": "2026-12-15T21:19:30Z"
+      "em": "2026-12-15T22:02:56Z"
     },
     {
       "id": "lucy",
@@ -85,7 +85,7 @@
       "nome": "Steve",
       "estado": "ligado",
       "acao": "Steve conferiu CEJAM (processos seletivos na Zona Sul): nada novo",
-      "em": "2026-12-15T21:24:30Z"
+      "em": "2026-12-15T22:10:34Z"
     },
     {
       "id": "ron",
@@ -120,14 +120,14 @@
       "nome": "Irons",
       "estado": "ligado",
       "acao": "Irons conferiu Metrô de São Paulo (Direto do Metrô e avisos): nada novo",
-      "em": "2026-12-15T21:53:30Z"
+      "em": "2026-12-15T22:07:09Z"
     },
     {
       "id": "natasha",
       "nome": "Natasha",
       "estado": "ligado",
       "acao": "Natasha conferiu Motiva Trilhos (ViaQuatro e ViaMobilidade): nada novo",
-      "em": "2026-12-15T21:55:28Z"
+      "em": "2026-12-15T22:08:30Z"
     },
     {
       "id": "nia",
@@ -138,6 +138,11 @@
     }
   ],
   "eventos": [
+    {
+      "em": "2026-12-15T22:03:10Z",
+      "agente": "perry",
+      "texto": "Perry postou no Instagram e no Facebook"
+    },
     {
       "em": "2026-12-15T22:00:41Z",
       "agente": "lex",
@@ -182,15 +187,10 @@
       "em": "2026-12-15T20:15:02Z",
       "agente": "lois",
       "texto": "Lois escreveu um texto"
-    },
-    {
-      "em": "2026-12-15T20:13:26Z",
-      "agente": "perry",
-      "texto": "Perry publicou 1 matéria"
     }
   ],
   "hoje": {
-    "coletas": 412,
+    "coletas": 417,
     "itens_novos": 4,
     "textos": 4,
     "aprovadas": 4,
@@ -199,7 +199,7 @@
     "publicadas": 4,
     "expiradas": 0,
     "quebras": 0,
-    "posts_redes": 2,
+    "posts_redes": 3,
     "custo_ia_usd": 0.2049,
     "custo_ia_brl": 1.11,
     "no_ar": 87
@@ -210,18 +210,18 @@
   },
   "audiencia": {
     "hoje": {
-      "visitas": 2,
-      "pessoas": 2,
-      "paginas_vistas": 5,
-      "tempo_medio_s": 537,
-      "rejeicao_pct": 50
+      "visitas": 7,
+      "pessoas": 7,
+      "paginas_vistas": 10,
+      "tempo_medio_s": 153,
+      "rejeicao_pct": 86
     },
     "d7": {
-      "visitas": 28,
-      "pessoas": 27,
-      "paginas_vistas": 36,
-      "tempo_medio_s": 60,
-      "rejeicao_pct": 89
+      "visitas": 33,
+      "pessoas": 32,
+      "paginas_vistas": 41,
+      "tempo_medio_s": 51,
+      "rejeicao_pct": 91
     },
     "serie_7d": [
       {
@@ -256,14 +256,26 @@
       },
       {
         "dia": "2026-12-15",
-        "paginas": 5,
-        "visitas": 2
+        "paginas": 10,
+        "visitas": 7
       }
     ],
     "paginas": [
       {
         "x": "/",
         "n": 6
+      },
+      {
+        "x": "/vagas/estagio-em-informatica-no-serpro-no/",
+        "n": 5
+      },
+      {
+        "x": "/vagas/vaga-de-jovem-aprendiz-da-alsco-toal-em-santo/",
+        "n": 3
+      },
+      {
+        "x": "/cursos/curso-de-operacao-de-empilhadeira-no-senai-santo/",
+        "n": 3
       },
       {
         "x": "/painel/",
@@ -274,30 +286,18 @@
         "n": 3
       },
       {
-        "x": "/cursos/curso-de-operacao-de-empilhadeira-no-senai-santo/",
-        "n": 3
-      },
-      {
         "x": "/vagas/estagio-em-contabilidade-na-vila/",
-        "n": 3
-      },
-      {
-        "x": "/vagas/vaga-de-jovem-aprendiz-da-alsco-toal-em-santo/",
         "n": 3
       },
       {
         "x": "/vagas/estagio-em-santo-amaro-visto-em-10-de-dezembro-de/",
         "n": 2
-      },
-      {
-        "x": "/privacidade/",
-        "n": 1
       }
     ],
     "paises": [
       {
         "x": "US",
-        "n": 10
+        "n": 14
       },
       {
         "x": "BR",
@@ -305,7 +305,7 @@
       },
       {
         "x": "IE",
-        "n": 5
+        "n": 6
       },
       {
         "x": "JP",
@@ -321,11 +321,11 @@
     "dispositivos": [
       {
         "x": "mobile",
-        "n": 13
+        "n": 16
       },
       {
         "x": "desktop",
-        "n": 11
+        "n": 13
       },
       {
         "x": "laptop",
@@ -335,11 +335,11 @@
     "referencias": [
       {
         "x": "facebook.com",
-        "n": 11
+        "n": 13
       },
       {
         "x": "m.facebook.com",
-        "n": 6
+        "n": 9
       },
       {
         "x": "l.instagram.com",
@@ -350,7 +350,7 @@
       "anuncios": {},
       "siga_instagram": 1
     },
-    "atualizado_em": "2026-12-15T22:01:35Z",
+    "atualizado_em": "2026-12-15T22:11:35Z",
     "estado": "ok",
     "ativos_agora": 0
   },
@@ -359,10 +359,16 @@
     "usuario": "planetazonasul",
     "seguidores": 11,
     "seguindo": 19,
-    "posts": 34,
+    "posts": 35,
     "curtidas": 0,
     "comentarios": 0,
     "ultimos": [
+      {
+        "em": "2026-12-15T22:03:00+0000",
+        "curtidas": 0,
+        "comentarios": 0,
+        "link": "https://www.instagram.com/p/Dg_Dl4YlvQq/"
+      },
       {
         "em": "2026-12-15T15:01:45+0000",
         "curtidas": 0,
@@ -380,18 +386,12 @@
         "curtidas": 0,
         "comentarios": 0,
         "link": "https://www.instagram.com/p/Dg8eyQllmzL/"
-      },
-      {
-        "em": "2026-12-14T15:01:46+0000",
-        "curtidas": 0,
-        "comentarios": 0,
-        "link": "https://www.instagram.com/reel/Dg7ukKghnWO/"
       }
     ],
     "insights": {
       "estado": "aguardando_permissao",
       "codigo": 10
     },
-    "atualizado_em": "2026-12-15T21:49:40Z"
+    "atualizado_em": "2026-12-15T22:04:40Z"
   }
 }
