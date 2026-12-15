@@ -2,13 +2,13 @@
   "v": 1,
   "codigo": "news",
   "subdominio": "news.mobspot.com.br",
-  "release": "48a7dce51906ceaed31b4158",
+  "release": "073f384b789a03b8c34c93c5",
   "template_versao": "portal-0.1.0",
   "modo": "producao",
-  "gerado_em": "2026-12-15T10:20:32.089Z",
+  "gerado_em": "2026-12-15T10:30:31.733Z",
   "demonstracao": false,
   "og_origem": "fallback-editorial",
-  "og_url": "/_releases/48a7dce51906ceaed31b4158/assets/og-a25ff16ad0aef170.png",
+  "og_url": "/_releases/073f384b789a03b8c34c93c5/assets/og-a25ff16ad0aef170.png",
   "itens": [
     {
       "id": "07420816a2262b5f",
@@ -189,6 +189,11 @@
       "id": "67f82625a0e20f21",
       "url": "/noticias/id-tech-reuniu-tecnologia-e-inovacao-no-santo-mercado-em-santo/",
       "valido_ate": "2026-12-22T12:00:00-03:00"
+    },
+    {
+      "id": "6be35a6b0d98a18d",
+      "url": "/vagas/vaga-de-estagio-no-jardim-santo/",
+      "valido_ate": "2026-12-20T23:59:59-03:00"
     },
     {
       "id": "6edf403e96250a86",
@@ -447,6 +452,7 @@
     "/cursos/",
     "/cursos/santo-amaro/",
     "/vagas/",
+    "/vagas/santo-amaro/",
     "/servicos/",
     "/noticias/",
     "/noticias/pagina/2/",
@@ -502,6 +508,7 @@
     "/noticias/bom-prato-movel-muda-de-endereco-em-cidade/",
     "/vagas/cejam-seleciona-auxiliar-de-servicos-gerais-no-jardim-angela-e-capao/",
     "/noticias/id-tech-reuniu-tecnologia-e-inovacao-no-santo-mercado-em-santo/",
+    "/vagas/vaga-de-estagio-no-jardim-santo/",
     "/noticias/operacao-no-campo-belo-remove-veiculos/",
     "/cursos/curso-de-autocad-2d-no-senai-santo-amaro/",
     "/noticias/eleicao-do-conselho-participativo-tera-votacao-on-line-em-santo/",
@@ -561,7 +568,8 @@
     "/agenda/": 4,
     "/cursos/": 7,
     "/cursos/santo-amaro/": 5,
-    "/vagas/": 11,
+    "/vagas/": 12,
+    "/vagas/santo-amaro/": 3,
     "/servicos/": 2,
     "/noticias/": 62,
     "/noticias/pagina/2/": 62,
@@ -572,7 +580,7 @@
     "/noticias/jabaquara/": 5,
     "/noticias/parelheiros/": 3,
     "/noticias/vila-mariana/": 3,
-    "/bairro/santo-amaro/": 50,
+    "/bairro/santo-amaro/": 51,
     "/bairro/cidade-dutra/": 5,
     "/bairro/jardim-sao-luis/": 4,
     "/bairro/capao-redondo/": 3,
@@ -581,18 +589,19 @@
     "/bairro/vila-mariana/": 5
   },
   "checks": {
-    "html": 117,
+    "html": 119,
     "links": "ok",
     "jsonld": "ok",
     "paginas_ralas": "ok",
     "og_bytes": 12778
   },
   "bytes_por_pagina": {
-    "index.html": 819298,
+    "index.html": 819400,
     "agenda/index.html": 396800,
     "cursos/index.html": 401149,
     "cursos/santo-amaro/index.html": 373577,
-    "vagas/index.html": 439597,
+    "vagas/index.html": 450522,
+    "vagas/santo-amaro/index.html": 354238,
     "servicos/index.html": 367362,
     "noticias/index.html": 625583,
     "noticias/pagina/2/index.html": 539415,
@@ -603,9 +612,9 @@
     "noticias/jabaquara/index.html": 408428,
     "noticias/parelheiros/index.html": 400689,
     "noticias/vila-mariana/index.html": 353842,
-    "mobilidade/index.html": 255372,
+    "mobilidade/index.html": 255159,
     "bairros/index.html": 158891,
-    "bairro/santo-amaro/index.html": 272220,
+    "bairro/santo-amaro/index.html": 278563,
     "bairro/cidade-dutra/index.html": 207797,
     "bairro/jardim-sao-luis/index.html": 206666,
     "bairro/capao-redondo/index.html": 189940,
@@ -648,6 +657,7 @@
     "noticias/bom-prato-movel-muda-de-endereco-em-cidade/index.html": 547648,
     "vagas/cejam-seleciona-auxiliar-de-servicos-gerais-no-jardim-angela-e-capao/index.html": 387071,
     "noticias/id-tech-reuniu-tecnologia-e-inovacao-no-santo-mercado-em-santo/index.html": 370916,
+    "vagas/vaga-de-estagio-no-jardim-santo/index.html": 383331,
     "noticias/operacao-no-campo-belo-remove-veiculos/index.html": 368498,
     "cursos/curso-de-autocad-2d-no-senai-santo-amaro/index.html": 516472,
     "noticias/eleicao-do-conselho-participativo-tera-votacao-on-line-em-santo/index.html": 369185,
@@ -663,7 +673,7 @@
     "noticias/certificados-que-reconhecem-sao-paulo-sao-entregues-na-subprefeitura/index.html": 369065,
     "noticias/credenciamento-para-food-trucks-no-carnaval-2027-na-regiao-do/index.html": 354844,
     "noticias/circuito-de-inovacao-ambiental-tem-participacao-de-santo/index.html": 368764,
-    "vagas/estagio-em-santo-amaro-visto-em-10-de-dezembro-de/index.html": 370934,
+    "vagas/estagio-em-santo-amaro-visto-em-10-de-dezembro-de/index.html": 383625,
     "noticias/subprefeitura-e-pm-alinham-acoes-de-seguranca-no-largo-13-em-santo/index.html": 369190,
     "noticias/operacao-sao-paulo-limpa-reforca-zeladoria-em-santo/index.html": 368428,
     "noticias/acao-de-acolhimento-atende-populacao-em-situacao-de-rua-na-avenida/index.html": 458496,
@@ -679,7 +689,7 @@
     "noticias/acoes-de-atendimento-e-limpeza-chegam-ao-jardim/index.html": 368419,
     "noticias/primavera-sound-reuniu-mais-de-85-mil-pessoas-no-autodromo-de/index.html": 372480,
     "noticias/clamor-2026-reune-atracoes-musicais-no-parque-da-genaro-no/index.html": 522202,
-    "vagas/vaga-de-jovem-aprendiz-da-alsco-toal-em-santo/index.html": 370667,
+    "vagas/vaga-de-jovem-aprendiz-da-alsco-toal-em-santo/index.html": 383358,
     "noticias/projeto-de-plantio-de-arvores-comeca-em-praca-de-santo/index.html": 554421,
     "vagas/cejam-abre-processo-seletivo-para-tecnico-de-enfermagem-na-regiao/index.html": 386657,
     "noticias/nova-ubs-vila-arriete-amplia-atendimento-na-vila/index.html": 361688,
@@ -704,11 +714,11 @@
     "exclusao-de-dados/index.html": 156293,
     "busca/index.html": 155070,
     "404.html": 154490,
-    "painel/index.html": 200855
+    "painel/index.html": 200950
   },
   "arquivos": {
     "404.html": {
-      "sha256": "a7ae9d3cadd3b52555f5098be36a03b8683e09a9d0329bdd5e4ae6734b10d29b",
+      "sha256": "d3e0dc44821738f0d27f3af3d78d9eff6050d4b83e7bdda1fdbba777cee1519e",
       "bytes": 11612
     },
     "_headers": {
@@ -716,27 +726,27 @@
       "bytes": 88
     },
     "agenda/atividade-de-graffiti-na-fabrica-de-cultura-jardim-sao/index.html": {
-      "sha256": "2c657109be4e764b7a22b48a64ff54e673b6170284d90678096d4ffd7152ef0e",
+      "sha256": "6913321561e9d4c41e253faebfa5e58c815cca360fb8f90e47275d7d3a208671",
       "bytes": 60062
     },
     "agenda/bate-papo-sobre-sonhos-na-fabrica-de-cultura-capao/index.html": {
-      "sha256": "64c44957da4c7bbc10780e396f5b63dd663559f56328778cf4414f6f25600a0f",
+      "sha256": "2e6638cce3382ac335d752d6a00560022e0f2e44d074bd82a2140fbc2cadffd9",
       "bytes": 59815
     },
     "agenda/confraternizacao-de-natal-na-fabrica-de-cultura-jardim-sao/index.html": {
-      "sha256": "d14750977faf2bb8ae6a9a4c39550be2a0c0f26fee89bd760d0988e632ea6892",
+      "sha256": "4a959a59dc61795cda5837786bfe0946c117d7211a43512002da6a3ed7b27de8",
       "bytes": 60011
     },
     "agenda/index.html": {
-      "sha256": "69f47608b610c3ea2051d1895649908fae8cb3f37a510c3fd418dbfae9f7cb7a",
+      "sha256": "019f784176ae29311052ef863584378330c220a021331324cd6efa354949a3a0",
       "bytes": 66922
     },
     "agenda/oficina-de-colagem-sobre-dadaismo-na-fabrica-de-cultura-capao/index.html": {
-      "sha256": "def3bf61be4b57efb6df8f44dc8d3bbce8a73d8c2798228f654e946ad92e6766",
+      "sha256": "e5042dee0ed9496a7f416479e7a8ebb2cdf8a6891b0762addab6fb9754b06325",
       "bytes": 59699
     },
     "anuncie/index.html": {
-      "sha256": "d7c3f8f92fdc88c3eeae0a17010389b1cdaa054a1d38b44b203c9256cb313476",
+      "sha256": "d35a1a4b3d7352cc882e38fa7b0de607c0ca99dec6a3b8325f7a70613c4a1c7f",
       "bytes": 13383
     },
     "assets/font-02194deb92d3975d.woff2": {
@@ -3355,6 +3365,10 @@
       "sha256": "277d24073a82c9cfd0935bc2151fc464f787aacce398616f1b39db9a5ef9f50f",
       "bytes": 57463
     },
+    "assets/og-item-6be35a6b0d98a18d-0e8e410127e70200.png": {
+      "sha256": "0e8e410127e70200507f5a659106dfd1ffbd259dfdea353886e29ee54cd3eeee",
+      "bytes": 41746
+    },
     "assets/og-item-6edf403e96250a86-6029eb333ec52bc0.png": {
       "sha256": "6029eb333ec52bc02f075dacd9b2f3dbead63e5f2a8d531fed57c5c6a22cbb50",
       "bytes": 47698
@@ -3555,8 +3569,8 @@
       "sha256": "e2f3fc76689ad7d12157abe5e0207eac78a8b4d105c36a623b5c6a1b98711a9a",
       "bytes": 57815
     },
-    "assets/site-8d1db10498170116.css": {
-      "sha256": "8d1db1049817011671a908bed730131563637583f34d8a6ba8478b5b9aa948a1",
+    "assets/site-3a3e5612c89d279d.css": {
+      "sha256": "3a3e5612c89d279d0d511cd76dcf66809d3580886a5d91ebce5f9631e3a66824",
       "bytes": 46624
     },
     "assets/site-da18e452a6581daa.js": {
@@ -3564,92 +3578,92 @@
       "bytes": 6334
     },
     "bairro/capao-redondo/index.html": {
-      "sha256": "2270e101b091a06b1b081b431ab65e7110eb48e8f3d8679dc6907da3913422eb",
+      "sha256": "008296bb37de06874ab9975794d4212caf224ee6ffbc28b8765a5fe94334a525",
       "bytes": 26514
     },
     "bairro/cidade-dutra/index.html": {
-      "sha256": "d59d96928e60c6155a4eef00bd50eeea27038fac628e3cb9de1ba60f68d2a5d1",
+      "sha256": "ab037df618df09786176e590ce155a006c6e4219bb858337abeedf3647a8814d",
       "bytes": 34594
     },
     "bairro/jabaquara/index.html": {
-      "sha256": "0ea488090db43f3ff2900bd9edbe5ac5fd87d2f9ed3ee70270941e9709e205d9",
+      "sha256": "99cd3b9e395eb5c36eca674f052bab16fe9650f96fe7ee9ede6e8a386090dc0c",
       "bytes": 30340
     },
     "bairro/jardim-sao-luis/index.html": {
-      "sha256": "1ffdc6f072f1d80a665642afacb6387a1cb0cb3a7aa09da73b34b1a776775979",
+      "sha256": "64b8ee4976136ba875e37353ac81386ed772d9f91ee898e156b169d56a41d074",
       "bytes": 31490
     },
     "bairro/parelheiros/index.html": {
-      "sha256": "0081e5b5d717acd660afa58b084e23c882a408f50adf0ee6413022c9f069c9cf",
+      "sha256": "da4e04ac8d421610394985f87068b5c487f56ae953a6322fb3fa4e47a403d437",
       "bytes": 26100
     },
     "bairro/santo-amaro/index.html": {
-      "sha256": "b34f767d2cdeb6b32bff8b60c233b64fef734ba1f2d56fadf260ba0b22384cdd",
-      "bytes": 58566
+      "sha256": "9f4d29ed4b3df64d6a951dd72b1efdb035fb41d1b06405d23ebc19b9f0038746",
+      "bytes": 62419
     },
     "bairro/vila-mariana/index.html": {
-      "sha256": "909f11315bb3b0edc7963abab328414c364d5f2af8afff65993b9270e1a410d3",
+      "sha256": "a9f45114946d92b4c1340430a768dd70d689d4c0528d8fc5e1e4854aa38d80e5",
       "bytes": 35012
     },
     "bairros/index.html": {
-      "sha256": "414ed3a3d16b885a6c4450bd56572873b9535bc31c4c341bf640505b1ead8940",
+      "sha256": "95322aa62e68042e51a679a740700c608429bb4dbab3f8dd651f29bec39affc3",
       "bytes": 16013
     },
     "busca/index.html": {
-      "sha256": "98cd94408787dcafd4071f1669013d4fa465ea4b527119ca3f5605b2745cd1bb",
+      "sha256": "75e440d26b222b6bd6859a0dff3ca116d767fb241a5b63ca86f92185c7e56614",
       "bytes": 12192
     },
     "busca/index.json": {
-      "sha256": "ebdf5cb2ad9419b484ba0247b3d09c1990fa2b6b0d9e1f7d124c352940c70ac6",
-      "bytes": 28538
+      "sha256": "4bee5343fa748d450e3f957a7850ccf20982087f8291ed5852c49a1cd5b09fdf",
+      "bytes": 28819
     },
     "cursos/curso-de-autocad-2d-no-senai-santo-amaro/index.html": {
-      "sha256": "1124f82272a96a2ee8db32a1c4df274b02c1f8768679efc9b4e331be4b881498",
+      "sha256": "31cd4bdacbe350dfb2e3566a56be6c7c70a82f8b191fbfed9bd535973646cd2b",
       "bytes": 74057
     },
     "cursos/curso-de-confeiteiro-aos-sabados-no-senai-santo-amaro-comeca-em-6-de-fev/index.html": {
-      "sha256": "bf8a10482f1e7cce00c25afb3497167a9742625999ca64263ed6d8dacdc860fa",
+      "sha256": "6867b201762ba44a7535c6938585fe9e998e13904ec4f8baa6b7b2f637cca33f",
       "bytes": 73773
     },
     "cursos/curso-de-confeiteiro-no-senai-santo-amaro-comeca-em-2-de-fevereiro/index.html": {
-      "sha256": "1b4a05e756df6291cb3c31d93165af13710b8facb571bfa4d21ccf93befcc6ad",
+      "sha256": "d58442d588fef01430bb15f7e96a3d03e1a8ebc6901686eebc026a92906a4689",
       "bytes": 73688
     },
     "cursos/curso-de-fabricacao-de-ovos-de-pascoa-no-senai-santo-amaro/index.html": {
-      "sha256": "35696780cd46746d82124cb43dd5ebc8ce848578420b4b5712f296d14d6c3430",
+      "sha256": "9b2a9e63722f84d5f389d7c7079a1e6b55bf9c2591ea8849f1804adafee43c54",
       "bytes": 73070
     },
     "cursos/curso-de-manutencao-em-refrigeracao-comercial-no-senai/index.html": {
-      "sha256": "f8359372a9f5c9e9fdb33cc6edd747bc82d7ba605707c57602fd820c1406779a",
+      "sha256": "313b9176516aceaa273f00721ebec3de798d98893908bd67a891f7c05ab28dc2",
       "bytes": 65235
     },
     "cursos/curso-de-mecanico-de-climatizacao-comeca-em-janeiro-no-senai/index.html": {
-      "sha256": "9cd76d65ecd45c682ba2f05846275f47709d9033e4d4ccf1c764cb75b1d7a022",
+      "sha256": "f8ee9f2045af0f9364f646a6e9fee858cf7ffee16d5f0c3c9f1477f19c7482b6",
       "bytes": 64384
     },
     "cursos/curso-de-operacao-de-empilhadeira-no-senai-santo/index.html": {
-      "sha256": "2cdea0c0ec59566ab88baa8f2e516e98b69138c73b18c4341b05e8106596451e",
+      "sha256": "838336a5ab18bf6e5298949d09da784edef12014547ac7dc46ec1cbedef97bb4",
       "bytes": 73411
     },
     "cursos/index.html": {
-      "sha256": "bc39dc0131b1fe990e14e967e0508290d7a6f2e2327397b11663c1a6a44db766",
+      "sha256": "6bae78be55583ed6c0c3cc43f1394e58599c0d80e910963f7f2ce74975ce50cb",
       "bytes": 80674
     },
     "cursos/santo-amaro/index.html": {
-      "sha256": "b2044cf3479a76a962e14296860861d82f57f337914e3ff40ef76c0563292017",
+      "sha256": "4700e84e401b0704a0ab541a3d47a0af9c0a993d5a646d2c4dbe8056f0b4bcb4",
       "bytes": 71410
     },
     "exclusao-de-dados/index.html": {
-      "sha256": "9b0068b17f06a7170b9192395fde46afcdbb0b2bab4b55212b3852eaf459ab49",
+      "sha256": "8a654b1b68d595234bf9a68614221fa77b205bff5999df814d264b8be5e94ec4",
       "bytes": 13415
     },
     "expediente/index.html": {
-      "sha256": "7a2adbd7c895c8a005f8e39fd189bb97d0eaab6286a657e9b1b1207ba1a1edaf",
+      "sha256": "407d4c8f73b8fe5ea4fa7a351c5c6a26af24356fa71ef3deaf1fb9d004e0646a",
       "bytes": 13451
     },
     "index.html": {
-      "sha256": "8ee4eccb29c55e9f530be4ad58bc72252d8036cfd22259850bc06ea02e76a831",
-      "bytes": 154807
+      "sha256": "95d051be1e9f4d79b343d35d07f297e7dda5540455bafc10f8812675fff81204",
+      "bytes": 154758
     },
     "licenses/icons.txt": {
       "sha256": "b69331bf4b9f524658f9ca25fc1c61cb558073436489f1af33b0098e50f02ef0",
@@ -3664,300 +3678,300 @@
       "bytes": 4314
     },
     "llms.txt": {
-      "sha256": "6b8afd2a7417788be86dd61db308a5604ef1f04f2afddf19813711815a7c0881",
-      "bytes": 16131
+      "sha256": "9adb0e47e6fbf1ac0b22b981ae19a3c2d20486027f31d57651af578506efda85",
+      "bytes": 16315
     },
     "mobilidade/index.html": {
-      "sha256": "85c8f540e2e24d96da4d3bdaae889b989be789c5d1c47cebebf429a3ec6bc2b8",
-      "bytes": 51381
+      "sha256": "c59488a0474dccff9578fda13f3378c965d9babe9b621d26973a72dac9357670",
+      "bytes": 51168
     },
     "noticias/acao-com-programacao-do-mes-das-mulheres-no-jardim/index.html": {
-      "sha256": "ce42685b81fb3924a3477442aa34d05e3c8dca42805deb2285b7b0f47faba61c",
+      "sha256": "86d882f2a3d4359fe72d7fc9dd1e221a5f25c2d6fa22470bd8c5c296192f327d",
       "bytes": 73401
     },
     "noticias/acao-de-acolhimento-atende-populacao-em-situacao-de-rua-na-avenida/index.html": {
-      "sha256": "cfb3ebdc0c9b2e6ade66d12832ed17e34ccc5bdf81798f1ecedf077add57e48d",
+      "sha256": "452bda462f640dda0194f033bd3280bcd4b625db586086533d322fc8f400bdbe",
       "bytes": 74157
     },
     "noticias/acoes-de-atendimento-e-limpeza-chegam-ao-jardim/index.html": {
-      "sha256": "b3452b4ccb59d855b3d32c5694e8ef40217c64b77b9daa8f614ccda1b18d9ebd",
+      "sha256": "81ca414bde6961ca50bd90b98d937da09b0524d466d1d04f76a8366cd69b4254",
       "bytes": 73051
     },
     "noticias/aniversario-de-santo-amaro-tera-corrida-e-shows-na-rua/index.html": {
-      "sha256": "863d27b84e74de045f6d5372d90f22bf113f4c1626079f3042d0a16c7a8e9f79",
+      "sha256": "52d304e469c0d08252327b0e8a974609e1309cf7fd779c1ce5ae7af22c9b4dfe",
       "bytes": 73363
     },
     "noticias/atendimento-da-junta-militar-do-ipiranga-e-transferido-para-o/index.html": {
-      "sha256": "33a6e3c2808ae5f1b127b3ccdf597955ed03be053a448f0f7b616d993efb4dde",
+      "sha256": "fc763bdbf735807a2dca355fe14bfab3dc3f3e9f6563d6f0da316a4027ef1fcb",
       "bytes": 73074
     },
     "noticias/audiencia-sobre-prolongamento-da-avenida-sera-no/index.html": {
-      "sha256": "2f49ca01f298976400d3f3d15a4de91e83d9783adce3568bac585ffcc708cd5a",
+      "sha256": "09c3e08d4ddff27327607222e624fd2b41c4f2c21c775c26f5ef4f884863dda1",
       "bytes": 73294
     },
     "noticias/autodromo-de-interlagos-mantem-atividades-durante/index.html": {
-      "sha256": "02fba36f0670378831769726213f323793e86f5d61abe07ca62558aea7759b1c",
+      "sha256": "cb8d884b92b3679311f458bf26ac9e1fe410eb2da44457282a37f86353608cc5",
       "bytes": 73110
     },
     "noticias/avenida-santo-amaro-tera-faixas-interditadas-para/index.html": {
-      "sha256": "bb2a8402de7e10d2a80aec90c9de66f32912c323f583549e237bf5964010fbd0",
+      "sha256": "222f071d6a79cf75e9455540dea58f867476765ae617df865563a0ebc426141f",
       "bytes": 73094
     },
     "noticias/balanco-de-acoes-e-entregas-de-2025-em-santo/index.html": {
-      "sha256": "c1bd4fd54383d40936b28278287aac8111d563001136a7a4bd1170e43fd18cbd",
+      "sha256": "af9121b89073deccb6c3bf98f18063110d4cab4635546d781a5eff22e00dde61",
       "bytes": 73134
     },
     "noticias/bom-prato-de-capao-redondo-e-santo-amaro-funciona-no/index.html": {
-      "sha256": "1b7169618ef0072c5f6da20d321fbb1682c727dc11df2546ce4e0e61a8e28b00",
+      "sha256": "579c1f70c6d499097fc03068654b8d55b27edef1f4cabeb34ef913517e0294d1",
       "bytes": 59006
     },
     "noticias/bom-prato-movel-muda-de-endereco-em-cidade/index.html": {
-      "sha256": "20c59fa1af829ac6de79dd935720c79b6cdabf29b84bcb5a02187bef959a56a4",
+      "sha256": "a4785d31929e118f70afc69b5eeaba5fae1536adb69e895b24d4ab3afeee9126",
       "bytes": 72437
     },
     "noticias/carnaval-de-rua-na-regiao-da-laguna-em-santo/index.html": {
-      "sha256": "38933b6f187847ba600c292361eb6bb4f25eb9dbca5477b5e9834e1420a16251",
+      "sha256": "9ff2bde3446984495cbab5cf87f1f03e7898b87eb13c683f2c683b61cceb0675",
       "bytes": 72939
     },
     "noticias/centro-de-acolhida-passa-a-funcionar-em-novo-endereco-em-santo/index.html": {
-      "sha256": "3580fa9d61611e9dd607daad7d29fe2be5024958d7f61d939900bbb2e5019890",
+      "sha256": "37240a2bc834e106d9c2964dae1dffb01b3094010e0047db48b9475aab5408ab",
       "bytes": 73455
     },
     "noticias/certificados-que-reconhecem-sao-paulo-sao-entregues-na-subprefeitura/index.html": {
-      "sha256": "a2e2b2c12af6ccc446ade9c68b9920e7453a5e399ef9d73927f4211af388caf3",
+      "sha256": "340cea6428e3b0fec3218fe38dd34c80372156da886fae295c32d4594715c223",
       "bytes": 73697
     },
     "noticias/cidade-dutra/index.html": {
-      "sha256": "bd514a12308b35e80b3ae40e171cb027b0ae30d4f9bfdfc2dde6124d24858378",
+      "sha256": "4db442160e2c945539cc83982f676231bc7398cc2d06e691305107a080ffefce",
       "bytes": 66387
     },
     "noticias/circuito-de-inovacao-ambiental-tem-participacao-de-santo/index.html": {
-      "sha256": "a95c521733db7dbd4f7211a2d3df5614f2e138069539aef22942313ce58610bc",
+      "sha256": "3596182b884bbc331255d9f2f5a7b4b3dbbc724614c2c7e098f6a5de31d32d10",
       "bytes": 73396
     },
     "noticias/circuito-oferece-oficinas-esportivas-em-vila-mascote-jardim-sabara-e/index.html": {
-      "sha256": "39920a216451a6d3b12eaa2efc8519c3036f449ede9d778caa4107a27284dab2",
+      "sha256": "a6e86ece85162433d89e2fbea723768bdf973eb1d809a81004b012ddbdc516fd",
       "bytes": 73743
     },
     "noticias/clamor-2026-reune-atracoes-musicais-no-parque-da-genaro-no/index.html": {
-      "sha256": "744f7b2f48f7fb4c7d07f97a3e4b75b51e07c54f7df3fe817e722a5d6976504e",
+      "sha256": "20a175827ea0d41993621fef2cd945a8941f85bc70efed9ce4b81c0d049f7417",
       "bytes": 73182
     },
     "noticias/credenciamento-para-food-trucks-no-carnaval-2027-na-regiao-do/index.html": {
-      "sha256": "8747efe5fbe8ef2ea31740ea1e441a2295771e3f7d153b546e60384049bfb4fc",
+      "sha256": "ff6eb246ac777b13d68009ec60e7e584bc71182cc446ed11e1399c0b988e2e97",
       "bytes": 68542
     },
     "noticias/eleicao-do-conselho-participativo-tera-votacao-on-line-em-santo/index.html": {
-      "sha256": "ba9f1591e6862ef26efc819375e7e7e53ce953d8767cc7d8b7012f32c31a6b6e",
+      "sha256": "d68040cf688ea042fcb9c44baa8cd875174c8f279927f204dc28f43a91d8f4c6",
       "bytes": 73817
     },
     "noticias/evento-sobre-os-300-anos-do-cafe-na-vila/index.html": {
-      "sha256": "149f0217a57f0b74d8f43980cc4d87c00b641e7f713c89cc6b2c1d4994fee8c6",
+      "sha256": "aa1c7bae2bf9bdd9c7d4a2177e8f160eb8044e966fb9b2a028743f49cd7d28b6",
       "bytes": 68223
     },
     "noticias/feira-de-troca-de-sementes-reune-atividades-em/index.html": {
-      "sha256": "56e3cf9077feac0f6fff7dff8cd26b2cc05d1a3ad9b2374d817026ec4ce2bfa7",
+      "sha256": "c0e907d8b013e2698fcc2b4050aa80f1ba56da54ab74f19940e013da547bb0fc",
       "bytes": 68324
     },
     "noticias/fiscalizacao-desmonta-estruturas-irregulares-em-area-publica-de-santo/index.html": {
-      "sha256": "129a273ca854cc3b632332c6d86345947587779ebc809f29a24efd2156d0d846",
+      "sha256": "464a7b581e0c2d3a1cd2a8d74bf68226ca314c48fd3267908bcbbcc17f88bac2",
       "bytes": 73931
     },
     "noticias/forum-de-tecnologia-e-inovacao-acontece-no-santo-mercado-em-santo/index.html": {
-      "sha256": "b8c563c2a247240cdcca04b6392f187f7b46f42bacdf8686966187f810d3ce23",
+      "sha256": "5b38042e24dd451d5ce966c7f8b1e42473d4146289d6b6bce059aedf71f303b4",
       "bytes": 73408
     },
     "noticias/id-tech-reuniu-tecnologia-e-inovacao-no-santo-mercado-em-santo/index.html": {
-      "sha256": "44d3c0d35f56f2c312b5f98fd47e136f1fcde4e57b2c0e61d755164dee5222ea",
+      "sha256": "ade9f01972d432cf72b6118757022b74d2e7f1d5403ed212edb102b73bd2fc0c",
       "bytes": 73372
     },
     "noticias/index.html": {
-      "sha256": "e0d3d8454b3eb464cad4165624c2dbf98fc696ad128fd69f9e4b35ea831dbcdf",
+      "sha256": "910ac14aee00286b5f2f78de0e49da15f5f3380f8cbec6259061496e3e294195",
       "bytes": 157378
     },
     "noticias/jabaquara/index.html": {
-      "sha256": "7d0a1fabf33ff5e0dfe967c2b8ede530951a5f2e745f14c6a0a10464096a555c",
+      "sha256": "e740159f78b681bbe9a9e462b991faf92ef4ce4e235bbf749ba7bee8f0a0e710",
       "bytes": 70706
     },
     "noticias/junta-militar-do-ipiranga-passara-a-atender-no-descomplica/index.html": {
-      "sha256": "290a865b812f0ee435a00d7c6ea6416f883e8d2969c954e1d32734c4890c4070",
+      "sha256": "5bcffe889004fdbafb5bcd83683ac08557e102aaf90f7b04cb2f405cc1e4e7cd",
       "bytes": 73082
     },
     "noticias/mutirao-de-limpeza-reune-voluntarios-em-santo/index.html": {
-      "sha256": "0c1a9027f88e6ca43ea907cd9f0bfec939fd1a1b614c534444097e24d116fb78",
+      "sha256": "07105b07bc55f995ac96aa7839cb47b48519e7dc74cda31c1be85a1f2a70ff12",
       "bytes": 73047
     },
     "noticias/mutirao-de-limpeza-reune-voluntarios-na-regiao-de-santo/index.html": {
-      "sha256": "b62ebc9153c97f9af808c65017c955409d15f5da7986438d81010f7190302088",
+      "sha256": "a00e64afbce5fb593adddacf08d6ef174d90740f2d8991925cc5b51a2b075050",
       "bytes": 73469
     },
     "noticias/mutirao-de-limpeza-sera-realizado-em-santo/index.html": {
-      "sha256": "ed8840a999c5fb680e5ab7b43ed505f95614f4fb9507604a87ed6c5f3a98ec45",
+      "sha256": "34daf2956ba5624539e4bb899e9845079a98808ced6c9459352910e0a3b9ead9",
       "bytes": 72924
     },
     "noticias/nova-ubs-vila-arriete-amplia-atendimento-na-vila/index.html": {
-      "sha256": "5d5946397b48d084de9f3512a6c9dfdb8ab029c52a70d8dabf4c81cdf118482f",
+      "sha256": "d8f4efb761e738cfc78f01ad7170f489062e1fd69692e501c54d0d9d46c78f95",
       "bytes": 72937
     },
     "noticias/obras-da-avenida-santo-amaro-alteram-transito-na-vila-nova/index.html": {
-      "sha256": "7f88ab676a86ce140ae316c38f6d49d659105e59652c8432352f40c68fc75ce0",
+      "sha256": "cf058d4dc016a649228959a2474f51dc1c310655ff77f2ba64977761da04ff5d",
       "bytes": 73551
     },
     "noticias/obras-da-chucri-zaidan-avancam-no-trecho-da-rua-verbo/index.html": {
-      "sha256": "e46b70e31e3ca4878702eaecb2a8371a637ea3ca8cfd0068ffbc2e39d3ae7a71",
+      "sha256": "e1cd06ee1afcd5e3fc1ee14abce6cbe0aa542ecb935e7ba1df6651050e43786b",
       "bytes": 73424
     },
     "noticias/operacao-integrada-reforca-fiscalizacao-na-avenida-roberto/index.html": {
-      "sha256": "9a328050166e89ed4d0335d3836d2056ca023a53b77c0df14112694453de0a83",
+      "sha256": "bd4812a74f227c266c313e6c75a2303c3209fbec4a68864e7fc8a165d27b2821",
       "bytes": 73266
     },
     "noticias/operacao-madrugada-mais-segura-reforca-patrulhamento-em-santo/index.html": {
-      "sha256": "a85d54a0d070eb3014138cc86b8ca8510e3666c0b94608c31ef5ae3a3f5196e2",
+      "sha256": "729280682e5e70ba88ef58cb801877202ad8bba9b2579e1a75840ea7efb3d5ec",
       "bytes": 73282
     },
     "noticias/operacao-no-campo-belo-remove-veiculos/index.html": {
-      "sha256": "40d2738b24b9326a6b609bb0da3fe3b981f1787474af80bf0ae05554f2aa16e7",
+      "sha256": "413fb822f606179fb9c86834b6e978dacce83cf23081bbc7cfde80fc6851492c",
       "bytes": 73130
     },
     "noticias/operacao-sao-paulo-limpa-reforca-zeladoria-em-santo/index.html": {
-      "sha256": "80bfea76c6aa9062c9ba373b719ebfa9d801e2a9c610124e39cd77046eb1a78e",
+      "sha256": "0dc41354007a58a6a289d356a34fa8a4188dbb3a5bbd839c663e665cc793732a",
       "bytes": 73060
     },
     "noticias/pagina/2/index.html": {
-      "sha256": "6d11484749aecc62156428c598fd74210ddee3d064e2538d67fafa9f13473c94",
+      "sha256": "3b0de8aa4d7f600bab2322f5c5085ba58c6c2d6d336be2304bda6910820f52cb",
       "bytes": 153604
     },
     "noticias/pagina/3/index.html": {
-      "sha256": "68d6f47c4c3eb20c821c9f23c9e8773338348c7092b4ca7e1bff7b92c2d29488",
+      "sha256": "0d4b1efe2199a8a7f3b22e1dfa0e89c0119bd2a99f98fd5dda99c4b96c2f9c9d",
       "bytes": 112577
     },
     "noticias/parceria-preve-melhorias-em-passarela-no-campo/index.html": {
-      "sha256": "b5802bb2677c68a8eaa6086b97f56ce4dc8dcd3831b976e303fe7d9c2675d4fa",
+      "sha256": "eb81f5e5e87aa0bf47f1a0f761731b4ffc92b54109c2b2c495db9c8af7643963",
       "bytes": 73323
     },
     "noticias/parelheiros/index.html": {
-      "sha256": "fdd10057e1b429ce3f40d2db7fbf93daa786d41bfe94bd3e7b181d669ebc7b6b",
+      "sha256": "fa17b2bb26a70dba3ae7a968a1b1d9a11a5abc5f7137f55d3e14d0ffb2d430fe",
       "bytes": 62468
     },
     "noticias/primavera-sound-reuniu-mais-de-85-mil-pessoas-no-autodromo-de/index.html": {
-      "sha256": "68642970cf409b51be086fd230b5ba47c46f55132530c412bb2915f2bc6090d5",
+      "sha256": "5286c8a3a0ad35129ae53b49310c6b243a58a3990ca1d7d61d7a7ac504f45008",
       "bytes": 72913
     },
     "noticias/programa-ambiental-destinou-mais-de-r-1-2-milhao-a-conservacao-na-zona/index.html": {
-      "sha256": "06ae17514be866fff04f5318740e6a4ed9458a3fa6929c67fefe1009de992961",
+      "sha256": "d8f9fbc57730887ace88b89f3f662a29111615cee0bdddc8d54787c83b222d56",
       "bytes": 59535
     },
     "noticias/programa-caminho-da-capacitacao-recebe-visita-em-santo/index.html": {
-      "sha256": "95e7eff89c290b6d3a3c830d5a15b9b9d58556c83448bf519727021f4886be98",
+      "sha256": "8c24f244c59aceff783a28fb92a8fe61ca70bf91eafa5207ba003fab7a70964e",
       "bytes": 73133
     },
     "noticias/programa-mananciais-apresenta-projetos-da-zona-sul-em-seminario-em/index.html": {
-      "sha256": "3d248c3daab5ba1e7d097f5cfed60e4e9edf5687dff4678c5d4feb7e19d9a9f8",
+      "sha256": "8e6e875e7d2ee614474ad67c06caa335a575420acef9e2c4d62e2f02f7988f4b",
       "bytes": 64384
     },
     "noticias/programa-mananciais-da-zona-sul-participa-de-encontro-em/index.html": {
-      "sha256": "e16cf188d0a5d0a9c884ad5adb63ce42017ab2bc3d101d5f6b2efc955024cc80",
+      "sha256": "0cd085c4a9b362b8b6839f9b4814868396344ac63014c5dbbf5aa544957bc42f",
       "bytes": 68783
     },
     "noticias/programa-mananciais-e-finalista-subprefeitura-de-parelheiros-divulga/index.html": {
-      "sha256": "250d7649303962897818b53ef0f1551d68701b5d6c6efb5315e5c174aa8ed2a8",
+      "sha256": "b0dd93f798c6ce8c7648bdfd2708084d324e50ca1baba9814efb1eb049a10eca",
       "bytes": 68654
     },
     "noticias/programacao-de-carnaval-tera-blocos-em-santo-amaro-nos-dias-14-e-15-de/index.html": {
-      "sha256": "951d58e783a50c1d821f5b41cbccaf57c76fb3748105747951faab8ed77ca448",
+      "sha256": "fd8df04f3178daab1c1f6f1e46ae047271112707f9d29c459867c864c29b12b3",
       "bytes": 73643
     },
     "noticias/programacao-gratuita-celebra-aniversario-de-santo/index.html": {
-      "sha256": "bb8655175fc65d4b35e4556714b5d424ad3c6cdf67db96f3c408d50657513043",
+      "sha256": "e2ed9f72d8f7ef116be458b7ff82734652e59d9732d33ce33f883fffb3228406",
       "bytes": 73212
     },
     "noticias/projeto-de-plantio-de-arvores-comeca-em-praca-de-santo/index.html": {
-      "sha256": "5e98b1d9fe9f456fa665978ccec4e73d577fd6bfbf71c24cdee70a9c750f22f2",
+      "sha256": "07a05aaf90d0c14ab590bfe9e1b0e998fa30ff1cae182ae9cafb1e1f310ae16a",
       "bytes": 73311
     },
     "noticias/projeto-do-jardim-da-uniao-recebe-mencao-honrosa-em-bienal-no/index.html": {
-      "sha256": "496311fbc2a2083dcc3f80052da080a76e38ce8a8f2b3e8ca05da5578cd94bb6",
+      "sha256": "fe68b51aea53b78d45f3d13a86c3ad239be8d708347a25f01b2d31e604d13b2a",
       "bytes": 64287
     },
     "noticias/projeto-perto-de-voce-tera-4-edicao-no-jardim/index.html": {
-      "sha256": "70cee8860acdb95d316bbcaffd3dfac87ecb9abf613bd579dd7823338fcd88fd",
+      "sha256": "9ffa201d6f01de19b25c7eb18c72fe99683d8e01fecc0dab25830a309ba216be",
       "bytes": 73403
     },
     "noticias/resultado-da-eleicao-do-conselho-participativo-do-jabaquara-e/index.html": {
-      "sha256": "4b65109a8028d504e7bd9103888ef2354822e6a6a98b787cc8695d109bbaa4c9",
+      "sha256": "7d41a22307a86568d3dc788ba7d5f4b47f486737b3ffd78a76314bb4e26ee6eb",
       "bytes": 73296
     },
     "noticias/santo-amaro-alinha-acoes-para-atendimento-a-populacao-em-situacao-de/index.html": {
-      "sha256": "be05248c70fe997310f5dff6e166a3f9fcb71303553c98d0692e7e9b53dfde8f",
+      "sha256": "6166b8bdb9c7c300b765bb6defbef3a81dcf469438edd592e7bcbbb22d2ecf80",
       "bytes": 74061
     },
     "noticias/santo-amaro-avanca-no-ranking-municipal-apos-200-dias-de/index.html": {
-      "sha256": "76a7e761fc7a973967eb64869942da78ea0a93d8cfbc7cdb7bb9288c6982dd1d",
+      "sha256": "6e82e893ffb9103bda2faab5a346f3d712e56daa40f6024a569fd04a770ed5d8",
       "bytes": 73419
     },
     "noticias/santo-amaro-sobe-no-ranking-municipal-de/index.html": {
-      "sha256": "799fe4caced4eeec3c3bd64eb176b2d25daea0c71a201b62a6843b666d4ad4b5",
+      "sha256": "49dd5351ed510be968aea80221a3b49e613880f5406535763224639b097263c4",
       "bytes": 72832
     },
     "noticias/santo-amaro/index.html": {
-      "sha256": "9ec52be526d7bf8f5ab312bd49119b8c11ab9c58b5c1e537be73b26cba0d2f8b",
+      "sha256": "f0ef0126317fa8bccc6e89c807791289fff2eeb3f6b1f16254e2859b6544d3f1",
       "bytes": 151746
     },
     "noticias/santo-amaro/pagina/2/index.html": {
-      "sha256": "7051e09f58e3809c8a3df67783f8d41a2af157a4aa3edf24e144ea7e9178d461",
+      "sha256": "ff0c0b600767615acf5f3508bb5e487be6223a0479744dcbe9da921468d03c96",
       "bytes": 133293
     },
     "noticias/saude-digital-sp-oferece-teleconsultas-gratuitas-em-santo/index.html": {
-      "sha256": "594b787902bbeaff6926171275ea7553f0d3ee05f62600460732f6d25aa2c8ff",
+      "sha256": "992735d818c52481e640717c9c282440d2620685ffa676552d8a55e6f598247c",
       "bytes": 73489
     },
     "noticias/semana-cultural-territorio-em-movimento-acontece-em-santo/index.html": {
-      "sha256": "94b5a8c30f53a85cfe54d42afd16c724be4c24b09d0d717600ed496f15eb63f6",
+      "sha256": "c5aa39ce3b6445785075fedff9205386727a2eb580421fc4fbc3168db6dadd15",
       "bytes": 73375
     },
     "noticias/semana-do-brincar-tera-mais-de-780-atividades-na-zona/index.html": {
-      "sha256": "a00aa5fdaafc41e7862534f700b281a992841b0db8e42ae63db8709385ce9c80",
+      "sha256": "21e20f407646c0af65ad8d83b2251857e2e554602018f8b01c1b88985761df9c",
       "bytes": 73008
     },
     "noticias/subprefeitura-de-santo-amaro-debate-seguranca-e/index.html": {
-      "sha256": "c2a34ce53d2fd1722ee122908fada2c747c255d6b5b058466dbc7ef024e762f3",
+      "sha256": "c46701b7ec4612d629804ae4ac789f65fccdefbb90626368428e82ad483d6b5c",
       "bytes": 73600
     },
     "noticias/subprefeitura-de-santo-amaro-divulga-consulta-online-do-orcamento/index.html": {
-      "sha256": "9c2f282184252644a0547afe8cfbbedf27345a1e43caeaeb861e245f90d56588",
+      "sha256": "e8c5657a70ed85bca29791535dcf333c2726d683b07b2293f13bbe1d956ffb9e",
       "bytes": 73674
     },
     "noticias/subprefeitura-de-santo-amaro-divulga-votacao-do-orcamento/index.html": {
-      "sha256": "67fcfee4aba3ef7fa599960beef6c95ab807a8748970275c773d9ff735a90d3a",
+      "sha256": "8ae8199d704c61638cf3f6ff8dda68e3119dbf541b42d04e5253e59e3d582a34",
       "bytes": 73451
     },
     "noticias/subprefeitura-do-jabaquara-reune-informacoes-sobre-programa-de/index.html": {
-      "sha256": "939487675124e0cc34aeae27c4b76ba69f624a7c4f263e428f6682386e0d5dd1",
+      "sha256": "a137c24160784b98a0336b6201bf5cac4d72dbe833b411fb890e4a3a71e7390b",
       "bytes": 73265
     },
     "noticias/subprefeitura-e-pm-alinham-acoes-de-seguranca-no-largo-13-em-santo/index.html": {
-      "sha256": "a692bcf876520b10be46d78fac33bcbcc3128219ebc8e427ae823214f7118a2a",
+      "sha256": "6ae6be1e03df26bcfbed433744f53381f35e69ef9799f3a344926a7b4d11dc60",
       "bytes": 73822
     },
     "noticias/transporte-tera-operacao-especial-para-o-primavera-sound-em/index.html": {
-      "sha256": "36de32d900dbb7b522587f15237c4400a30e753befb66d7a9e62d0b8555036e6",
+      "sha256": "87e2d7fd5c243d4969410f615a1c7f55b950adf772a2dc17d1442e4a32d779e0",
       "bytes": 73434
     },
     "noticias/vacinacao-gratuita-no-santo-mercado-em-santo/index.html": {
-      "sha256": "bfb770fded6d12460ca2fa80d2584b95c69fb47e1198df6110528f7c521f10f2",
+      "sha256": "3acc1d10b76097b3c0dff5a1188d887ed114eae0ba99dea583fcea65257cb27b",
       "bytes": 72585
     },
     "noticias/vila-mariana/index.html": {
-      "sha256": "8f4a8fb5b8cb63674fdcd59bc379f904a226ecbf66bf84db687e5cf8aaa49aa4",
+      "sha256": "51960f30c0ccdd8319533114feaf2f660b8f0ef6ece4f30c5237db268c047c76",
       "bytes": 62310
     },
     "noticias/visitas-guiadas-gratuitas-ao-cafezal-do-instituto-biologico-na-vila/index.html": {
-      "sha256": "bb1d71397ec414c4e4a4c76ec9b144dc03423d6acd961533f77bbbb144f70821",
+      "sha256": "a9d7e239820c6bf7a14c9704e9aeb043b04a1b3057f6af6dc1143a15b532d0e8",
       "bytes": 68742
     },
     "painel.json": {
-      "sha256": "78f7776c120f94f5949dbc72e9271485b3d7593ebc440fcdb5545fd74a1c3259",
-      "bytes": 37393
+      "sha256": "a54fb735b9fe3efed52f5f92fe0ff1794106c778aae02e5bf8a49c27c5019dc7",
+      "bytes": 37250
     },
     "painel/aovivo-render.js": {
       "sha256": "703286b4e2e9b0643e185387e3d8c46cf590b2247e9c854a59a76f21f4d4c3d6",
@@ -3968,8 +3982,8 @@
       "bytes": 1914
     },
     "painel/aovivo.json": {
-      "sha256": "b9ff7a429d74ad64263e86b55457303d95dabaa156faebe083c1c88ba38e3cdb",
-      "bytes": 8628
+      "sha256": "83123eb36140b31c86ce07685ccb2e84098749857a97ad1c820312dfe72a2712",
+      "bytes": 8705
     },
     "painel/config.json": {
       "sha256": "ec13b768872ffb19e0746c7d86b733178276ec463faa7c3df88090e918eeab43",
@@ -4008,8 +4022,8 @@
       "bytes": 4314
     },
     "painel/index.html": {
-      "sha256": "e01e3a868e3fc566039ce0413e606b05629d67eab5affacf717e26a06ebef9aa",
-      "bytes": 57977
+      "sha256": "fc6089cce706ac7e8f0eeec3e34847fb793efa402b8328b7e6cad6e3c3b05d79",
+      "bytes": 58072
     },
     "painel/painel.css": {
       "sha256": "3959e5fbaed3439acc045005a652f80410f07d0d5ad2c3947354841045ae39ad",
@@ -4020,15 +4034,15 @@
       "bytes": 1891
     },
     "painel/painel.json": {
-      "sha256": "78f7776c120f94f5949dbc72e9271485b3d7593ebc440fcdb5545fd74a1c3259",
-      "bytes": 37393
+      "sha256": "a54fb735b9fe3efed52f5f92fe0ff1794106c778aae02e5bf8a49c27c5019dc7",
+      "bytes": 37250
     },
     "painel/render.js": {
       "sha256": "1499259dc8e655bd93a7e7a916f9a05bf9f836b63fca6130f65671f808e73500",
       "bytes": 23204
     },
     "privacidade/index.html": {
-      "sha256": "53a026667bf78236a40943cfc15ebee283adff1691229a148dfaab8c9312dd42",
+      "sha256": "da0efc70f800a5e5cb1ed1075feddddaba2465d9c8710b180bff11f0668c9cd1",
       "bytes": 15532
     },
     "robots.txt": {
@@ -4036,67 +4050,75 @@
       "bytes": 72
     },
     "servicos/index.html": {
-      "sha256": "345c08b842bbdd74f06655e6cd827df76d9fdfebefe4f27ef33f977f8c5a11cb",
+      "sha256": "f923b19e5fae33019ac0e9789063794e8a3e3bcf14e7d7432c501e55fa17f733",
       "bytes": 57512
     },
     "servicos/paraoficina-movel-atende-em-interlagos-em-6-de/index.html": {
-      "sha256": "4919cdde16500a99013988037c1684d9a2c457282b9251bf3d77ce813748d80d",
+      "sha256": "2ab2a2097e632e7e1670eca5251f2fb23902ed274e362eacac2ece736aa71f7a",
       "bytes": 58844
     },
     "servicos/paraoficina-movel-faz-reparos-na-unidade-campo-limpo-em-5-de/index.html": {
-      "sha256": "f2c46e66a6b0b44df72156e2691688cbacd1932b9968e39e848c657eab2094f6",
+      "sha256": "101ff51d5dab2c07d980501c5ac714807b3e95e3472a6e461aef63252d80ec7e",
       "bytes": 58937
     },
     "sitemap.xml": {
-      "sha256": "84b3218eaa3e054268059577e5e0e6bd95d78128fa35ec5e0899237c159a9a33",
-      "bytes": 11819
+      "sha256": "22007815ebc0050e7058c0d4293b8f4db3fcaae6f7cf01dbbc346d8cad08bafe",
+      "bytes": 11975
     },
     "vagas/cejam-abre-processo-seletivo-para-tecnico-de-enfermagem-na-regiao/index.html": {
-      "sha256": "8a74fb061efbd5438e34b666533cf399d66d9eee4f6815555cffcfcd94b522e3",
+      "sha256": "e8b207c4a984294ae9fdbaecf408595e488dca71b767da611410fe1a2c980c5f",
       "bytes": 74554
     },
     "vagas/cejam-abre-selecao-para-dermatologista-na-regiao-sul-de-sao/index.html": {
-      "sha256": "a1ab7b45ec7754030710c33fad9133393bfaab1556aec815acbddf5b4b08ce11",
+      "sha256": "e331f72595ff3658d4f0ea716ced02b0e2d0315e7717ce6e647983e3cf052fbc",
       "bytes": 74929
     },
     "vagas/cejam-abre-selecao-para-encarregado-de-obra-no-jardim-angela-e-capao/index.html": {
-      "sha256": "3a5359e8169645ed7862db8bc8a7eaab604e06ea3d1038188e44e3c086b378fc",
+      "sha256": "8ab98b6672b0ecf462350b412308d645e1bd3ffae81a430cdc3081c0caeacb57",
       "bytes": 75210
     },
     "vagas/cejam-seleciona-auxiliar-de-servicos-gerais-no-jardim-angela-e-capao/index.html": {
-      "sha256": "9e56d498589d9ef9fbe2cc2359574883099e70f7f257d282898900c6d994aaae",
+      "sha256": "fbb65151c5691cb0d815f7c0b0050aede052044a4e4b81b81a98187b778794b0",
       "bytes": 74968
     },
     "vagas/estagio-administrativo-na-vila-clementino-pelo/index.html": {
-      "sha256": "ff6f62889dc68a04ead8429f684edd5a9fe2eb38d397bba15c14b90f3967357b",
+      "sha256": "19c5c3a6661cfa333eeb97dcdeb927e0420a145640250aeaa07d4d502abdc928",
       "bytes": 63915
     },
     "vagas/estagio-em-contabilidade-na-vila/index.html": {
-      "sha256": "96eb4ff5342c18c6cb13409e0f2624866d5c6c359b1588269c85d996cee0ee2b",
+      "sha256": "fd0ea7d6b4b963d0b17bfe172f3e0bea21d1fe4cdee24455518fa883fbe665b9",
       "bytes": 58400
     },
     "vagas/estagio-em-santo-amaro-visto-em-10-de-dezembro-de/index.html": {
-      "sha256": "8ecef945b045afe0efaaa9da3a2e2d9b3c520200c15e3c9b7963fbba8850b558",
-      "bytes": 63625
+      "sha256": "0199959c64a653111ef7c5076922d512f8f2bac86d5c8715a0fdb035d0465aa0",
+      "bytes": 67848
     },
     "vagas/index.html": {
-      "sha256": "13f4d32349e20c345efc66ca02d2b838fcdcf437ace2b78e8c4c78a16de26882",
-      "bytes": 97507
+      "sha256": "cdac725272d5758384588a271d2bc10e816aad1620effe3800ed8609ae7cf8e8",
+      "bytes": 101788
+    },
+    "vagas/santo-amaro/index.html": {
+      "sha256": "b2ed1cded0ba39138c66915564fd212eb0b1295be9694cc84b6090f3a368400c",
+      "bytes": 61178
     },
     "vagas/vaga-de-estagio-em-instituto-de-idiomas-na-vila/index.html": {
-      "sha256": "0da9c64c96c1711190e04870f4bc6bd11318aaa96e4d9d737ccc9e932a0ae21d",
+      "sha256": "1fc37771cbb5e76fbf36c4e42a6cd9bb1718328790bf233f9af8397882a0821c",
       "bytes": 63722
     },
+    "vagas/vaga-de-estagio-no-jardim-santo/index.html": {
+      "sha256": "0e560659d1e7e0e95aac40526ff0dd417074c71e1ae62a4382e3f06a1f6fe335",
+      "bytes": 67554
+    },
     "vagas/vaga-de-jovem-aprendiz-da-alsco-toal-em-santo/index.html": {
-      "sha256": "e703cac7902c12926cff3536bee855aa943f79dd9622029b35c557ed1ee2525d",
-      "bytes": 63358
+      "sha256": "d3a5ff47a1a92c86286c29454d0847880b906e1d942bbdd6eafa46cafa974ef9",
+      "bytes": 67581
     },
     "vagas/vaga-de-jovem-aprendiz-em/index.html": {
-      "sha256": "067e6f3af7ad750638abc53a3e416c04fdf007af23828b022ba403c5c1b6b619",
+      "sha256": "92b3c599d0b8b729f7f4bc15b2dbbf13479432cdd4c5ff99cf57ba15ba204ea8",
       "bytes": 62842
     },
     "vagas/vaga-de-jovem-aprendiz-na-vila-da/index.html": {
-      "sha256": "8e21dcb194c80d771ece81eedddd56e4642eff5a6b4ab81bcc86684ac9c4744a",
+      "sha256": "c6b8220c9ddc4e23ebc3934021e04d6107b4c922ea301ef6948b668e3fb63e60",
       "bytes": 62887
     }
   }
