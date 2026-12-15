@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "gerado_em": "2026-12-15T14:34:50Z",
+  "gerado_em": "2026-12-15T14:46:40Z",
   "intervalo_s": 5,
   "agentes": [
     {
@@ -35,8 +35,8 @@
       "id": "perry",
       "nome": "Perry",
       "estado": "ligado",
-      "acao": "Perry publicou 1 matéria",
-      "em": "2026-12-15T14:23:26Z"
+      "acao": "Perry tirou 1 do ar",
+      "em": "2026-12-15T14:33:44Z"
     },
     {
       "id": "krypto",
@@ -106,7 +106,7 @@
       "nome": "Cat",
       "estado": "ligado",
       "acao": "Cat conferiu Prefeitura de São Paulo (notícias de todas as secretarias): nada novo",
-      "em": "2026-12-15T13:46:10Z"
+      "em": "2026-12-15T14:41:07Z"
     },
     {
       "id": "chloe",
@@ -120,14 +120,14 @@
       "nome": "Irons",
       "estado": "ligado",
       "acao": "Irons conferiu Metrô de São Paulo (Direto do Metrô e avisos): nada novo",
-      "em": "2026-12-15T14:33:43Z"
+      "em": "2026-12-15T14:46:23Z"
     },
     {
       "id": "natasha",
       "nome": "Natasha",
       "estado": "ligado",
       "acao": "Natasha conferiu Motiva Trilhos (ViaQuatro e ViaMobilidade): nada novo",
-      "em": "2026-12-15T14:23:31Z"
+      "em": "2026-12-15T14:37:30Z"
     },
     {
       "id": "nia",
@@ -138,6 +138,11 @@
     }
   ],
   "eventos": [
+    {
+      "em": "2026-12-15T14:33:44Z",
+      "agente": "perry",
+      "texto": "Perry tirou 1 do ar"
+    },
     {
       "em": "2026-12-15T14:23:26Z",
       "agente": "perry",
@@ -182,15 +187,10 @@
       "em": "2026-12-15T10:24:22Z",
       "agente": "jimmy",
       "texto": "Jimmy pôs a imagem de uma matéria"
-    },
-    {
-      "em": "2026-12-15T10:24:09Z",
-      "agente": "jimmy",
-      "texto": "Jimmy recusou uma foto oficial (fora do padrão)"
     }
   ],
   "hoje": {
-    "coletas": 253,
+    "coletas": 256,
     "itens_novos": 2,
     "textos": 2,
     "aprovadas": 2,
@@ -202,7 +202,7 @@
     "posts_redes": 1,
     "custo_ia_usd": 0.0787,
     "custo_ia_brl": 0.42,
-    "no_ar": 88
+    "no_ar": 87
   },
   "ia": {
     "ligada": true,
@@ -350,7 +350,7 @@
       "anuncios": {},
       "siga_instagram": 1
     },
-    "atualizado_em": "2026-12-15T14:34:35Z",
+    "atualizado_em": "2026-12-15T14:46:35Z",
     "estado": "ok",
     "ativos_agora": 0
   },
