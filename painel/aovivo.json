@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "gerado_em": "2026-12-15T01:25:34Z",
+  "gerado_em": "2026-12-15T01:35:04Z",
   "intervalo_s": 5,
   "agentes": [
     {
@@ -21,8 +21,8 @@
       "id": "lex",
       "nome": "Lex",
       "estado": "ligado",
-      "acao": "Lex reconferiu a ficha de uma matéria",
-      "em": "2026-12-14T22:50:30Z"
+      "acao": "Lex despublicou",
+      "em": "2026-12-15T01:33:44Z"
     },
     {
       "id": "jimmy",
@@ -35,8 +35,8 @@
       "id": "perry",
       "nome": "Perry",
       "estado": "ligado",
-      "acao": "Perry montou o site (sem mudança)",
-      "em": "2026-12-15T01:15:35Z"
+      "acao": "Perry tirou 1 do ar",
+      "em": "2026-12-15T01:32:20Z"
     },
     {
       "id": "krypto",
@@ -64,7 +64,7 @@
       "nome": "Lucy",
       "estado": "ligado",
       "acao": "Lucy conferiu Bibliotecas municipais (Biblioteca Viva): nada novo",
-      "em": "2026-12-15T00:43:30Z"
+      "em": "2026-12-15T01:25:56Z"
     },
     {
       "id": "jonathan",
@@ -78,14 +78,14 @@
       "nome": "Martha",
       "estado": "ligado",
       "acao": "Martha conferiu Fundo Social de SP (Escolas de Qualificação): nada novo",
-      "em": "2026-12-15T00:44:31Z"
+      "em": "2026-12-15T01:33:55Z"
     },
     {
       "id": "steve",
       "nome": "Steve",
       "estado": "ligado",
       "acao": "Steve conferiu CEJAM (processos seletivos na Zona Sul): nada novo",
-      "em": "2026-12-15T00:35:51Z"
+      "em": "2026-12-15T01:26:30Z"
     },
     {
       "id": "ron",
@@ -120,14 +120,14 @@
       "nome": "Irons",
       "estado": "ligado",
       "acao": "Irons conferiu Metrô de São Paulo (Direto do Metrô e avisos): nada novo",
-      "em": "2026-12-15T01:14:30Z"
+      "em": "2026-12-15T01:28:11Z"
     },
     {
       "id": "natasha",
       "nome": "Natasha",
       "estado": "ligado",
       "acao": "Natasha conferiu Motiva Trilhos (ViaQuatro e ViaMobilidade): nada novo",
-      "em": "2026-12-15T01:17:16Z"
+      "em": "2026-12-15T01:31:01Z"
     },
     {
       "id": "nia",
@@ -138,6 +138,16 @@
     }
   ],
   "eventos": [
+    {
+      "em": "2026-12-15T01:33:44Z",
+      "agente": "lex",
+      "texto": "Lex despublicou"
+    },
+    {
+      "em": "2026-12-15T01:32:20Z",
+      "agente": "perry",
+      "texto": "Perry tirou 1 do ar"
+    },
     {
       "em": "2026-12-15T01:19:43Z",
       "agente": "clark",
@@ -177,20 +187,10 @@
       "em": "2026-12-14T21:44:13Z",
       "agente": "lex",
       "texto": "Lex reprovou uma matéria"
-    },
-    {
-      "em": "2026-12-14T21:44:07Z",
-      "agente": "lois",
-      "texto": "Lois escreveu um texto"
-    },
-    {
-      "em": "2026-12-14T21:43:56Z",
-      "agente": "lex",
-      "texto": "Lex devolveu um texto para reescrita"
     }
   ],
   "hoje": {
-    "coletas": 481,
+    "coletas": 486,
     "itens_novos": 16,
     "textos": 30,
     "aprovadas": 8,
@@ -202,7 +202,7 @@
     "posts_redes": 3,
     "custo_ia_usd": 0.3814,
     "custo_ia_brl": 2.06,
-    "no_ar": 94
+    "no_ar": 93
   },
   "ia": {
     "ligada": true,
@@ -350,7 +350,7 @@
       "anuncios": {},
       "siga_instagram": 0
     },
-    "atualizado_em": "2026-12-15T01:25:34Z",
+    "atualizado_em": "2026-12-15T01:34:34Z",
     "estado": "ok",
     "ativos_agora": 0
   },
@@ -392,6 +392,6 @@
       "estado": "aguardando_permissao",
       "codigo": 10
     },
-    "atualizado_em": "2026-12-15T01:19:39Z"
+    "atualizado_em": "2026-12-15T01:34:39Z"
   }
 }
