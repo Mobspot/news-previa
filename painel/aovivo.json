@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "gerado_em": "2026-12-16T07:02:36Z",
+  "gerado_em": "2026-12-16T07:33:21Z",
   "intervalo_s": 5,
   "agentes": [
     {
@@ -15,14 +15,14 @@
       "nome": "Lois",
       "estado": "ligado",
       "acao": "Lois escreveu um texto",
-      "em": "2026-12-15T20:15:02Z"
+      "em": "2026-12-16T07:31:50Z"
     },
     {
       "id": "lex",
       "nome": "Lex",
       "estado": "ligado",
-      "acao": "Lex aprovou um post",
-      "em": "2026-12-15T22:00:41Z"
+      "acao": "Lex aprovou uma matéria",
+      "em": "2026-12-16T07:31:55Z"
     },
     {
       "id": "jimmy",
@@ -36,7 +36,7 @@
       "nome": "Perry",
       "estado": "ligado",
       "acao": "Perry montou o site (sem mudança)",
-      "em": "2026-12-16T06:40:31Z"
+      "em": "2026-12-16T07:01:31Z"
     },
     {
       "id": "krypto",
@@ -50,7 +50,7 @@
       "nome": "Lana",
       "estado": "ligado",
       "acao": "Lana conferiu CEUs da Prefeitura (SME): nada novo",
-      "em": "2026-12-16T06:45:05Z"
+      "em": "2026-12-16T07:30:06Z"
     },
     {
       "id": "kara",
@@ -64,7 +64,7 @@
       "nome": "Lucy",
       "estado": "ligado",
       "acao": "Lucy conferiu Bibliotecas municipais (Biblioteca Viva): nada novo",
-      "em": "2026-12-16T06:35:45Z"
+      "em": "2026-12-16T07:16:30Z"
     },
     {
       "id": "jonathan",
@@ -84,22 +84,22 @@
       "id": "steve",
       "nome": "Steve",
       "estado": "ligado",
-      "acao": "Steve conferiu CEJAM (processos seletivos na Zona Sul): nada novo",
-      "em": "2026-12-16T06:35:30Z"
+      "acao": "Steve conferiu CEJAM (processos seletivos na Zona Sul): 1 novo",
+      "em": "2026-12-16T07:31:31Z"
     },
     {
       "id": "ron",
       "nome": "Ron",
       "estado": "ligado",
       "acao": "Ron conferiu CIEE (estágio e aprendiz na Zona Sul): nada novo",
-      "em": "2026-12-16T06:38:30Z"
+      "em": "2026-12-16T07:24:30Z"
     },
     {
       "id": "pete",
       "nome": "Pete",
       "estado": "ligado",
       "acao": "Pete conferiu Subprefeituras da Zona Sul (Prefeitura de SP): nada novo",
-      "em": "2026-12-16T06:21:05Z"
+      "em": "2026-12-16T07:07:06Z"
     },
     {
       "id": "cat",
@@ -113,21 +113,21 @@
       "nome": "Chloe",
       "estado": "ligado",
       "acao": "Chloe conferiu Agência SP (Governo do Estado): nada novo",
-      "em": "2026-12-16T06:23:36Z"
+      "em": "2026-12-16T07:18:36Z"
     },
     {
       "id": "irons",
       "nome": "Irons",
       "estado": "ligado",
       "acao": "Irons conferiu Metrô de São Paulo (Direto do Metrô e avisos): nada novo",
-      "em": "2026-12-16T06:52:30Z"
+      "em": "2026-12-16T07:33:00Z"
     },
     {
       "id": "natasha",
       "nome": "Natasha",
       "estado": "ligado",
       "acao": "Natasha conferiu Motiva Trilhos (ViaQuatro e ViaMobilidade): nada novo",
-      "em": "2026-12-16T07:01:30Z"
+      "em": "2026-12-16T07:28:30Z"
     },
     {
       "id": "nia",
@@ -138,6 +138,31 @@
     }
   ],
   "eventos": [
+    {
+      "em": "2026-12-16T07:31:55Z",
+      "agente": "lex",
+      "texto": "Lex aprovou uma matéria"
+    },
+    {
+      "em": "2026-12-16T07:31:50Z",
+      "agente": "lois",
+      "texto": "Lois escreveu um texto"
+    },
+    {
+      "em": "2026-12-16T07:31:39Z",
+      "agente": "lex",
+      "texto": "Lex devolveu um texto para reescrita"
+    },
+    {
+      "em": "2026-12-16T07:31:39Z",
+      "agente": "lois",
+      "texto": "Lois escreveu um texto"
+    },
+    {
+      "em": "2026-12-16T07:31:31Z",
+      "agente": "steve",
+      "texto": "Steve conferiu CEJAM (processos seletivos na Zona Sul): 1 novo"
+    },
     {
       "em": "2026-12-16T03:00:36Z",
       "agente": "perry",
@@ -162,46 +187,21 @@
       "em": "2026-12-15T22:00:41Z",
       "agente": "nia",
       "texto": "Nia montou um post"
-    },
-    {
-      "em": "2026-12-15T21:11:07Z",
-      "agente": "jimmy",
-      "texto": "Jimmy recusou uma foto oficial (fora do padrão)"
-    },
-    {
-      "em": "2026-12-15T21:10:57Z",
-      "agente": "jimmy",
-      "texto": "Jimmy recusou uma foto oficial (fora do padrão)"
-    },
-    {
-      "em": "2026-12-15T20:23:37Z",
-      "agente": "perry",
-      "texto": "Perry publicou 1 matéria"
-    },
-    {
-      "em": "2026-12-15T20:15:46Z",
-      "agente": "jimmy",
-      "texto": "Jimmy pôs a imagem de uma matéria"
-    },
-    {
-      "em": "2026-12-15T20:15:32Z",
-      "agente": "jimmy",
-      "texto": "Jimmy recusou uma foto oficial (fora do padrão)"
     }
   ],
   "hoje": {
-    "coletas": 88,
-    "itens_novos": 0,
-    "textos": 0,
-    "aprovadas": 0,
-    "devolvidas": 0,
+    "coletas": 99,
+    "itens_novos": 1,
+    "textos": 2,
+    "aprovadas": 1,
+    "devolvidas": 1,
     "reprovadas": 0,
     "publicadas": 0,
     "expiradas": 0,
     "quebras": 0,
     "posts_redes": 0,
-    "custo_ia_usd": 0,
-    "custo_ia_brl": 0,
+    "custo_ia_usd": 0.0016,
+    "custo_ia_brl": 0.01,
     "no_ar": 83
   },
   "ia": {
@@ -350,7 +350,7 @@
       "anuncios": {},
       "siga_instagram": 1
     },
-    "atualizado_em": "2026-12-16T07:02:36Z",
+    "atualizado_em": "2026-12-16T07:32:36Z",
     "estado": "ok",
     "ativos_agora": 0
   },
@@ -392,6 +392,6 @@
       "estado": "aguardando_permissao",
       "codigo": 10
     },
-    "atualizado_em": "2026-12-16T06:49:41Z"
+    "atualizado_em": "2026-12-16T07:19:41Z"
   }
 }
