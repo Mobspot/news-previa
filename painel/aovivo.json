@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "gerado_em": "2026-12-16T10:31:41Z",
+  "gerado_em": "2026-12-16T10:40:36Z",
   "intervalo_s": 5,
   "agentes": [
     {
@@ -35,8 +35,8 @@
       "id": "perry",
       "nome": "Perry",
       "estado": "ligado",
-      "acao": "Perry montou o site (sem mudança)",
-      "em": "2026-12-16T10:07:11Z"
+      "acao": "Perry postou no Instagram e no Facebook",
+      "em": "2026-12-16T10:33:13Z"
     },
     {
       "id": "krypto",
@@ -57,7 +57,7 @@
       "nome": "Kara",
       "estado": "ligado",
       "acao": "Kara conferiu Fábricas de Cultura (unidades da Zona Sul): nada novo",
-      "em": "2026-12-16T09:57:15Z"
+      "em": "2026-12-16T10:38:30Z"
     },
     {
       "id": "lucy",
@@ -85,14 +85,14 @@
       "nome": "Steve",
       "estado": "ligado",
       "acao": "Steve conferiu CEJAM (processos seletivos na Zona Sul): nada novo",
-      "em": "2026-12-16T09:46:30Z"
+      "em": "2026-12-16T10:32:18Z"
     },
     {
       "id": "ron",
       "nome": "Ron",
       "estado": "ligado",
       "acao": "Ron conferiu CIEE (estágio e aprendiz na Zona Sul): nada novo",
-      "em": "2026-12-16T09:54:30Z"
+      "em": "2026-12-16T10:39:30Z"
     },
     {
       "id": "pete",
@@ -127,7 +127,7 @@
       "nome": "Natasha",
       "estado": "ligado",
       "acao": "Natasha conferiu Motiva Trilhos (ViaQuatro e ViaMobilidade): nada novo",
-      "em": "2026-12-16T10:19:30Z"
+      "em": "2026-12-16T10:31:46Z"
     },
     {
       "id": "nia",
@@ -138,6 +138,11 @@
     }
   ],
   "eventos": [
+    {
+      "em": "2026-12-16T10:33:13Z",
+      "agente": "perry",
+      "texto": "Perry postou no Instagram e no Facebook"
+    },
     {
       "em": "2026-12-16T10:31:29Z",
       "agente": "lex",
@@ -182,15 +187,10 @@
       "em": "2026-12-16T08:59:49Z",
       "agente": "lex",
       "texto": "Lex aprovou uma matéria"
-    },
-    {
-      "em": "2026-12-16T08:59:42Z",
-      "agente": "lois",
-      "texto": "Lois escreveu um texto"
     }
   ],
   "hoje": {
-    "coletas": 161,
+    "coletas": 165,
     "itens_novos": 2,
     "textos": 3,
     "aprovadas": 2,
@@ -199,7 +199,7 @@
     "publicadas": 2,
     "expiradas": 0,
     "quebras": 0,
-    "posts_redes": 0,
+    "posts_redes": 1,
     "custo_ia_usd": 0.2228,
     "custo_ia_brl": 1.2,
     "no_ar": 85
@@ -210,17 +210,17 @@
   },
   "audiencia": {
     "hoje": {
-      "visitas": 1,
-      "pessoas": 1,
-      "paginas_vistas": 1,
+      "visitas": 3,
+      "pessoas": 3,
+      "paginas_vistas": 3,
       "tempo_medio_s": 0,
       "rejeicao_pct": 100
     },
     "d7": {
-      "visitas": 32,
-      "pessoas": 31,
-      "paginas_vistas": 40,
-      "tempo_medio_s": 53,
+      "visitas": 34,
+      "pessoas": 33,
+      "paginas_vistas": 42,
+      "tempo_medio_s": 50,
       "rejeicao_pct": 91
     },
     "serie_7d": [
@@ -256,8 +256,8 @@
       },
       {
         "dia": "2026-12-16",
-        "paginas": 1,
-        "visitas": 1
+        "paginas": 3,
+        "visitas": 3
       }
     ],
     "paginas": [
@@ -270,14 +270,6 @@
         "n": 5
       },
       {
-        "x": "/cursos/curso-de-operacao-de-empilhadeira-no-senai-santo/",
-        "n": 3
-      },
-      {
-        "x": "/vagas/",
-        "n": 3
-      },
-      {
         "x": "/vagas/vaga-de-jovem-aprendiz-da-alsco-toal-em-santo/",
         "n": 3
       },
@@ -287,6 +279,14 @@
       },
       {
         "x": "/vagas/estagio-em-contabilidade-na-vila/",
+        "n": 3
+      },
+      {
+        "x": "/vagas/",
+        "n": 3
+      },
+      {
+        "x": "/cursos/curso-de-operacao-de-empilhadeira-no-senai-santo/",
         "n": 3
       },
       {
@@ -305,14 +305,14 @@
       },
       {
         "x": "IE",
-        "n": 5
-      },
-      {
-        "x": "JP",
-        "n": 3
+        "n": 6
       },
       {
         "x": "SE",
+        "n": 4
+      },
+      {
+        "x": "JP",
         "n": 3
       }
     ],
@@ -321,7 +321,7 @@
     "dispositivos": [
       {
         "x": "mobile",
-        "n": 16
+        "n": 18
       },
       {
         "x": "desktop",
@@ -339,7 +339,7 @@
       },
       {
         "x": "m.facebook.com",
-        "n": 9
+        "n": 11
       },
       {
         "x": "l.instagram.com",
@@ -350,7 +350,7 @@
       "anuncios": {},
       "siga_instagram": 1
     },
-    "atualizado_em": "2026-12-16T10:31:36Z",
+    "atualizado_em": "2026-12-16T10:40:36Z",
     "estado": "ok",
     "ativos_agora": 0
   },
@@ -359,10 +359,16 @@
     "usuario": "planetazonasul",
     "seguidores": 11,
     "seguindo": 20,
-    "posts": 35,
+    "posts": 36,
     "curtidas": 0,
     "comentarios": 0,
     "ultimos": [
+      {
+        "em": "2026-12-16T10:33:03+0000",
+        "curtidas": 0,
+        "comentarios": 0,
+        "link": "https://www.instagram.com/p/DhAZbWrjuTb/"
+      },
       {
         "em": "2026-12-15T22:03:00+0000",
         "curtidas": 0,
@@ -380,18 +386,12 @@
         "curtidas": 0,
         "comentarios": 0,
         "link": "https://www.instagram.com/p/Dg90t2NDmdE/"
-      },
-      {
-        "em": "2026-12-14T22:02:54+0000",
-        "curtidas": 0,
-        "comentarios": 0,
-        "link": "https://www.instagram.com/p/Dg8eyQllmzL/"
       }
     ],
     "insights": {
       "estado": "aguardando_permissao",
       "codigo": 10
     },
-    "atualizado_em": "2026-12-16T10:19:41Z"
+    "atualizado_em": "2026-12-16T10:34:41Z"
   }
 }

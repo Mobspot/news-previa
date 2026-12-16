@@ -1,11 +1,11 @@
 {
   "v": 1,
-  "gerado_em": "2026-12-16T10:30:31.884Z",
+  "gerado_em": "2026-12-16T10:39:31.750Z",
   "demonstracao": false,
   "local": true,
-  "monitor_atualizado_em": "2026-12-16T10:21:30Z",
+  "monitor_atualizado_em": "2026-12-16T10:31:30Z",
   "monitor_atrasado": false,
-  "ultima_coleta": "2026-12-16T10:19:30.000Z",
+  "ultima_coleta": "2026-12-16T10:30:09.000Z",
   "robos": [
     {
       "id": "ceu-sme",
@@ -19,7 +19,7 @@
       "nome": "Bibliotecas municipais (Biblioteca Viva)",
       "estado": "quebrado",
       "sinal": "silencio",
-      "ultima_coleta": "2026-12-16T09:42:30.000Z"
+      "ultima_coleta": "2026-12-16T10:30:09.000Z"
     },
     {
       "id": "senai-sp",
@@ -54,7 +54,7 @@
       "nome": "Subprefeituras da Zona Sul (Prefeitura de SP)",
       "estado": "ok",
       "sinal": null,
-      "ultima_coleta": "2026-12-16T09:45:05.000Z"
+      "ultima_coleta": "2026-12-16T10:27:41.000Z"
     },
     {
       "id": "cejam",
@@ -82,7 +82,7 @@
       "nome": "Metrô de São Paulo (Direto do Metrô e avisos)",
       "estado": "ok",
       "sinal": null,
-      "ultima_coleta": "2026-12-16T10:16:30.000Z"
+      "ultima_coleta": "2026-12-16T10:29:39.000Z"
     },
     {
       "id": "motiva-trilhos",
@@ -434,9 +434,9 @@
   ],
   "custo": {
     "periodo": "2026-12",
-    "total_brl": 18.8916,
+    "total_brl": 19.6797,
     "itens_publicados": 142,
-    "por_item_brl": 0.13303943661971832
+    "por_item_brl": 0.13858943661971831
   },
   "agentes": [
     {
@@ -457,7 +457,7 @@
       "chefe": "sam",
       "descricao": "Recebe a pauta pelo Telegram, prioriza categorias e bairros, pede ou tira matéria do ar.",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-16T10:29:30.000Z",
+      "ultima_execucao": "2026-12-16T10:39:30.000Z",
       "ultimo_trabalho": "2026-12-15T01:19:43.000Z",
       "limite_min": 10,
       "feitos": [
@@ -481,7 +481,7 @@
       "chefe": "clark",
       "descricao": "Escreve cada matéria a partir do item oficial apurado, sem inventar dado.",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-16T10:30:10.000Z",
+      "ultima_execucao": "2026-12-16T10:38:31.000Z",
       "ultimo_trabalho": "2026-12-16T08:59:42.000Z",
       "limite_min": 20,
       "feitos": [
@@ -509,7 +509,7 @@
       "chefe": "clark",
       "descricao": "Confere a matéria contra a fonte: primeiro por código, depois com IA. Aprova, devolve ou reprova.",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-16T10:30:10.000Z",
+      "ultima_execucao": "2026-12-16T10:38:31.000Z",
       "ultimo_trabalho": "2026-12-16T08:59:49.000Z",
       "limite_min": 20,
       "feitos": [
@@ -527,9 +527,9 @@
         }
       ],
       "custo": {
-        "usd": 0.14021,
-        "brl": 0.7571,
-        "chamadas": 362
+        "usd": 0.140642,
+        "brl": 0.7595,
+        "chamadas": 364
       }
     },
     {
@@ -541,7 +541,7 @@
       "chefe": "clark",
       "descricao": "Procura a foto oficial ou a foto do local com licença; ilustração só em último caso.",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-16T10:30:10.000Z",
+      "ultima_execucao": "2026-12-16T10:38:31.000Z",
       "ultimo_trabalho": "2026-12-16T09:00:23.000Z",
       "limite_min": 20,
       "feitos": [
@@ -569,13 +569,13 @@
       "chefe": "clark",
       "descricao": "Roda a linha de produção item a item, monta o site e publica.",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-16T10:30:10.000Z",
-      "ultimo_trabalho": "2026-12-16T10:07:11.000Z",
+      "ultima_execucao": "2026-12-16T10:38:31.000Z",
+      "ultimo_trabalho": "2026-12-16T10:30:31.000Z",
       "limite_min": 20,
       "feitos": [
         {
           "rotulo": "voltas da linha",
-          "n": 11556
+          "n": 11560
         },
         {
           "rotulo": "edições com mudança",
@@ -605,8 +605,8 @@
       "chefe": "clark",
       "descricao": "Confere fontes, linha de produção e o próprio sistema a cada poucos minutos; abre o conserto quando algo quebra.",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-16T10:21:30.000Z",
-      "ultimo_trabalho": "2026-12-16T10:21:30.000Z",
+      "ultima_execucao": "2026-12-16T10:31:30.000Z",
+      "ultimo_trabalho": "2026-12-16T10:31:30.000Z",
       "limite_min": 25,
       "feitos": [
         {
@@ -673,13 +673,13 @@
       "fonte_id": "fabricas-cultura",
       "categoria": "agenda",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-16T09:57:15.000Z",
-      "ultimo_trabalho": "2026-12-16T09:57:15.000Z",
+      "ultima_execucao": "2026-12-16T10:38:30.000Z",
+      "ultimo_trabalho": "2026-12-16T10:38:30.000Z",
       "limite_min": 85,
       "feitos": [
         {
           "rotulo": "coletas",
-          "n": 502
+          "n": 503
         },
         {
           "rotulo": "itens novos",
@@ -810,13 +810,13 @@
       "fonte_id": "cejam",
       "categoria": "vagas",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-16T09:46:30.000Z",
-      "ultimo_trabalho": "2026-12-16T09:46:30.000Z",
+      "ultima_execucao": "2026-12-16T10:32:18.000Z",
+      "ultimo_trabalho": "2026-12-16T10:32:18.000Z",
       "limite_min": 85,
       "feitos": [
         {
           "rotulo": "coletas",
-          "n": 495
+          "n": 496
         },
         {
           "rotulo": "itens novos",
@@ -844,13 +844,13 @@
       "fonte_id": "ciee",
       "categoria": "vagas",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-16T09:54:30.000Z",
-      "ultimo_trabalho": "2026-12-16T09:54:30.000Z",
+      "ultima_execucao": "2026-12-16T10:39:30.000Z",
+      "ultimo_trabalho": "2026-12-16T10:39:30.000Z",
       "limite_min": 85,
       "feitos": [
         {
           "rotulo": "coletas",
-          "n": 493
+          "n": 494
         },
         {
           "rotulo": "itens novos",
@@ -1016,13 +1016,13 @@
       "fonte_id": "motiva-trilhos",
       "categoria": "mobilidade",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-16T10:19:30.000Z",
-      "ultimo_trabalho": "2026-12-16T10:19:30.000Z",
+      "ultima_execucao": "2026-12-16T10:31:46.000Z",
+      "ultimo_trabalho": "2026-12-16T10:31:46.000Z",
       "limite_min": 42,
       "feitos": [
         {
           "rotulo": "coletas",
-          "n": 1688
+          "n": 1689
         },
         {
           "rotulo": "itens novos",
@@ -1047,17 +1047,17 @@
       "tipo": "ia",
       "chefe": "clark",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-16T10:30:12.000Z",
-      "ultimo_trabalho": "2026-12-15T22:03:10.000Z",
+      "ultima_execucao": "2026-12-16T10:38:33.000Z",
+      "ultimo_trabalho": "2026-12-16T10:33:13.000Z",
       "limite_min": 25,
       "feitos": [
         {
           "rotulo": "posts publicados",
-          "n": 35
+          "n": 36
         },
         {
           "rotulo": "posts barrados pelo Lex",
-          "n": 4
+          "n": 5
         },
         {
           "rotulo": "directs respondidos",
@@ -1069,30 +1069,30 @@
         }
       ],
       "custo": {
-        "usd": 0.011777,
-        "brl": 0.0636,
-        "chamadas": 34
+        "usd": 0.012049,
+        "brl": 0.0651,
+        "chamadas": 35
       },
       "ultimo_post": {
-        "titulo": "Estágio em informática no Serpro, no Socorro",
-        "url": "https://www.instagram.com/p/Dg_Dl4YlvQq/",
-        "em": "2026-12-15T22:03:10.000Z"
+        "titulo": "Estágio em Secretariado em Santo Amaro",
+        "url": "https://www.instagram.com/p/DhAZbWrjuTb/",
+        "em": "2026-12-16T10:33:13.000Z"
       }
     }
   ],
   "ia": {
     "ligada": true,
-    "hoje_usd": 0.076865,
+    "hoje_usd": 0.222805,
     "teto_dia_usd": 5,
-    "mes_usd": 3.498453,
+    "mes_usd": 3.644393,
     "teto_mes_usd": 60
   },
   "custo_total": {
-    "usd": 5.01305,
-    "brl": 27.0705,
-    "chamadas": 1508
+    "usd": 5.15899,
+    "brl": 27.8585,
+    "chamadas": 1516
   },
-  "agentes_gerado_em": "2026-12-16T10:30:31.000Z",
+  "agentes_gerado_em": "2026-12-16T10:39:31.000Z",
   "cambio_brl_por_usd": 5.4,
   "funcoes": [
     {
@@ -1170,7 +1170,7 @@
     }
   ],
   "mobilidade": {
-    "atualizado_em": "2026-12-16T10:19:30.000Z",
+    "atualizado_em": "2026-12-16T10:29:30.000Z",
     "linhas": [
       {
         "numero": "1",
@@ -1200,7 +1200,7 @@
         "cor": "#FCC540",
         "nivel": "normal",
         "operador": "ViaQuatro (Motiva)",
-        "lida_em": "2026-12-16T10:19:30.000Z"
+        "lida_em": "2026-12-16T10:31:46.000Z"
       },
       {
         "numero": "5",
@@ -1210,7 +1210,7 @@
         "cor": "#9B3894",
         "nivel": "normal",
         "operador": "ViaMobilidade (Motiva)",
-        "lida_em": "2026-12-16T10:19:30.000Z"
+        "lida_em": "2026-12-16T10:31:46.000Z"
       },
       {
         "numero": "9",
@@ -1220,7 +1220,7 @@
         "cor": "#01A9A7",
         "nivel": "normal",
         "operador": "ViaMobilidade (Motiva)",
-        "lida_em": "2026-12-16T10:19:30.000Z"
+        "lida_em": "2026-12-16T10:31:46.000Z"
       },
       {
         "numero": "17",
@@ -1236,8 +1236,16 @@
     "alertas": 0
   },
   "reprovadas": {
-    "total": 66,
+    "total": 67,
     "itens": [
+      {
+        "em": "2026-12-16T10:31:03.688Z",
+        "fonte": "CEJAM (processo seletivo)",
+        "motivo": "O texto afirmava algo que a fonte oficial não diz",
+        "post": true,
+        "titulo": "CEJAM seleciona técnico de gesso para o Hospital Campo Limpo",
+        "categoria": "vagas"
+      },
       {
         "em": "2026-12-14T22:01:07.323Z",
         "fonte": "CIEE",
@@ -1374,13 +1382,6 @@
         "motivo": "O texto afirmava algo que a fonte oficial não diz",
         "titulo": "Estágio das 9h às 13h na Bebê Do Brás, em Santo Amaro",
         "categoria": "vagas"
-      },
-      {
-        "em": "2026-12-09T19:43:27.809Z",
-        "fonte": "Fonte não registrada",
-        "motivo": "Não era da Zona Sul",
-        "titulo": "Falta de água: situação em Salto e bairros citados na Zona Sul",
-        "categoria": "noticias"
       }
     ]
   }
