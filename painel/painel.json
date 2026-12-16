@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "gerado_em": "2026-12-16T15:00:31.673Z",
+  "gerado_em": "2026-12-16T15:09:43.914Z",
   "demonstracao": false,
   "local": true,
   "monitor_atualizado_em": "2026-12-16T15:00:30Z",
@@ -434,9 +434,9 @@
   ],
   "custo": {
     "periodo": "2026-12",
-    "total_brl": 20.0767,
+    "total_brl": 20.0937,
     "itens_publicados": 142,
-    "por_item_brl": 0.14138521126760561
+    "por_item_brl": 0.14150492957746477
   },
   "agentes": [
     {
@@ -457,7 +457,7 @@
       "chefe": "sam",
       "descricao": "Recebe a pauta pelo Telegram, prioriza categorias e bairros, pede ou tira matéria do ar.",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-16T14:59:31.000Z",
+      "ultima_execucao": "2026-12-16T15:08:30.000Z",
       "ultimo_trabalho": "2026-12-15T01:19:43.000Z",
       "limite_min": 10,
       "feitos": [
@@ -481,7 +481,7 @@
       "chefe": "clark",
       "descricao": "Escreve cada matéria a partir do item oficial apurado, sem inventar dado.",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-16T14:59:31.000Z",
+      "ultima_execucao": "2026-12-16T15:05:37.000Z",
       "ultimo_trabalho": "2026-12-16T12:49:19.000Z",
       "limite_min": 20,
       "feitos": [
@@ -509,7 +509,7 @@
       "chefe": "clark",
       "descricao": "Confere a matéria contra a fonte: primeiro por código, depois com IA. Aprova, devolve ou reprova.",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-16T14:59:31.000Z",
+      "ultima_execucao": "2026-12-16T15:05:37.000Z",
       "ultimo_trabalho": "2026-12-16T12:49:29.000Z",
       "limite_min": 20,
       "feitos": [
@@ -527,9 +527,9 @@
         }
       ],
       "custo": {
-        "usd": 0.142464,
-        "brl": 0.7693,
-        "chamadas": 366
+        "usd": 0.14269,
+        "brl": 0.7705,
+        "chamadas": 367
       }
     },
     {
@@ -541,7 +541,7 @@
       "chefe": "clark",
       "descricao": "Procura a foto oficial ou a foto do local com licença; ilustração só em último caso.",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-16T14:59:31.000Z",
+      "ultima_execucao": "2026-12-16T15:05:37.000Z",
       "ultimo_trabalho": "2026-12-16T09:00:23.000Z",
       "limite_min": 20,
       "feitos": [
@@ -569,13 +569,13 @@
       "chefe": "clark",
       "descricao": "Roda a linha de produção item a item, monta o site e publica.",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-16T14:59:31.000Z",
-      "ultimo_trabalho": "2026-12-16T14:30:31.000Z",
+      "ultima_execucao": "2026-12-16T15:05:37.000Z",
+      "ultimo_trabalho": "2026-12-16T15:00:31.000Z",
       "limite_min": 20,
       "feitos": [
         {
           "rotulo": "voltas da linha",
-          "n": 11691
+          "n": 11694
         },
         {
           "rotulo": "edições com mudança",
@@ -605,8 +605,8 @@
       "chefe": "clark",
       "descricao": "Confere fontes, linha de produção e o próprio sistema a cada poucos minutos; abre o conserto quando algo quebra.",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-16T14:50:30.000Z",
-      "ultimo_trabalho": "2026-12-16T14:50:30.000Z",
+      "ultima_execucao": "2026-12-16T15:00:30.000Z",
+      "ultimo_trabalho": "2026-12-16T15:00:30.000Z",
       "limite_min": 25,
       "feitos": [
         {
@@ -639,13 +639,13 @@
       "fonte_id": "ceu-sme",
       "categoria": "agenda",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-16T14:21:05.000Z",
-      "ultimo_trabalho": "2026-12-16T14:21:05.000Z",
+      "ultima_execucao": "2026-12-16T15:05:06.000Z",
+      "ultimo_trabalho": "2026-12-16T15:05:06.000Z",
       "limite_min": 85,
       "feitos": [
         {
           "rotulo": "coletas",
-          "n": 519
+          "n": 520
         },
         {
           "rotulo": "itens novos",
@@ -981,13 +981,13 @@
       "fonte_id": "metro-sp",
       "categoria": "mobilidade",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-16T14:57:30.000Z",
-      "ultimo_trabalho": "2026-12-16T14:57:30.000Z",
+      "ultima_execucao": "2026-12-16T15:09:42.000Z",
+      "ultimo_trabalho": "2026-12-16T15:09:42.000Z",
       "limite_min": 42,
       "feitos": [
         {
           "rotulo": "coletas",
-          "n": 1711
+          "n": 1712
         },
         {
           "rotulo": "itens novos",
@@ -1047,7 +1047,7 @@
       "tipo": "ia",
       "chefe": "clark",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-16T14:59:34.000Z",
+      "ultima_execucao": "2026-12-16T15:07:10.000Z",
       "ultimo_trabalho": "2026-12-16T10:33:13.000Z",
       "limite_min": 25,
       "feitos": [
@@ -1057,7 +1057,7 @@
         },
         {
           "rotulo": "posts barrados pelo Lex",
-          "n": 5
+          "n": 6
         },
         {
           "rotulo": "directs respondidos",
@@ -1082,17 +1082,17 @@
   ],
   "ia": {
     "ligada": true,
-    "hoje_usd": 0.296323,
+    "hoje_usd": 0.299474,
     "teto_dia_usd": 5,
-    "mes_usd": 3.717911,
+    "mes_usd": 3.721062,
     "teto_mes_usd": 60
   },
   "custo_total": {
-    "usd": 5.232508,
-    "brl": 28.2555,
-    "chamadas": 1522
+    "usd": 5.235659,
+    "brl": 28.2726,
+    "chamadas": 1524
   },
-  "agentes_gerado_em": "2026-12-16T15:00:31.000Z",
+  "agentes_gerado_em": "2026-12-16T15:09:43.000Z",
   "cambio_brl_por_usd": 5.4,
   "funcoes": [
     {
@@ -1180,7 +1180,7 @@
         "cor": "#0455A1",
         "nivel": "normal",
         "operador": "Metrô de São Paulo",
-        "lida_em": "2026-12-16T14:57:06.000Z"
+        "lida_em": "2026-12-16T15:09:37.000Z"
       },
       {
         "numero": "2",
@@ -1190,7 +1190,7 @@
         "cor": "#007E5E",
         "nivel": "normal",
         "operador": "Metrô de São Paulo",
-        "lida_em": "2026-12-16T14:57:06.000Z"
+        "lida_em": "2026-12-16T15:09:37.000Z"
       },
       {
         "numero": "4",
@@ -1230,14 +1230,22 @@
         "cor": "#D58405",
         "nivel": "especial",
         "operador": "Metrô de São Paulo",
-        "lida_em": "2026-12-16T14:57:06.000Z"
+        "lida_em": "2026-12-16T15:09:37.000Z"
       }
     ],
     "alertas": 0
   },
   "reprovadas": {
-    "total": 68,
+    "total": 69,
     "itens": [
+      {
+        "em": "2026-12-16T15:00:45.195Z",
+        "fonte": "CIEE",
+        "motivo": "O texto afirmava algo que a fonte oficial não diz",
+        "post": true,
+        "titulo": "Estágio em comunicação na Chácara Santo Antônio",
+        "categoria": "vagas"
+      },
       {
         "em": "2026-12-16T12:49:29.428Z",
         "fonte": "Fonte não registrada",
@@ -1373,14 +1381,6 @@
         "motivo": "O texto afirmava algo que a fonte oficial não diz",
         "post": true,
         "titulo": "Estágio de ensino médio, das 14h15 às 19h30, em Mirandópolis",
-        "categoria": "vagas"
-      },
-      {
-        "em": "2026-12-10T15:00:23.386Z",
-        "fonte": "CIEE",
-        "motivo": "O texto afirmava algo que a fonte oficial não diz",
-        "post": true,
-        "titulo": "Estágio em Marketing na Vila Clementino",
         "categoria": "vagas"
       }
     ]
