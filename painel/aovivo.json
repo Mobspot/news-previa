@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "gerado_em": "2026-12-17T15:11:38Z",
+  "gerado_em": "2026-12-17T15:43:48Z",
   "intervalo_s": 5,
   "agentes": [
     {
@@ -35,8 +35,8 @@
       "id": "perry",
       "nome": "Perry",
       "estado": "ligado",
-      "acao": "Perry postou no Instagram e no Facebook",
-      "em": "2026-12-17T15:03:52Z"
+      "acao": "Perry montou o site (sem mudança)",
+      "em": "2026-12-17T15:10:31Z"
     },
     {
       "id": "krypto",
@@ -50,21 +50,21 @@
       "nome": "Lana",
       "estado": "ligado",
       "acao": "Lana conferiu CEUs da Prefeitura (SME): nada novo",
-      "em": "2026-12-17T14:33:05Z"
+      "em": "2026-12-17T15:21:18Z"
     },
     {
       "id": "kara",
       "nome": "Kara",
-      "estado": "ligado",
+      "estado": "atrasado",
       "acao": "Kara não conseguiu ler Fábricas de Cultura (unidades da Zona Sul)",
-      "em": "2026-12-17T14:42:36Z"
+      "em": "2026-12-17T15:30:22Z"
     },
     {
       "id": "lucy",
       "nome": "Lucy",
       "estado": "ligado",
       "acao": "Lucy conferiu Bibliotecas municipais (Biblioteca Viva): nada novo",
-      "em": "2026-12-17T14:38:30Z"
+      "em": "2026-12-17T15:29:30Z"
     },
     {
       "id": "jonathan",
@@ -85,28 +85,28 @@
       "nome": "Steve",
       "estado": "ligado",
       "acao": "Steve conferiu CEJAM (processos seletivos na Zona Sul): nada novo",
-      "em": "2026-12-17T14:54:30Z"
+      "em": "2026-12-17T15:42:30Z"
     },
     {
       "id": "ron",
       "nome": "Ron",
       "estado": "ligado",
       "acao": "Ron conferiu CIEE (estágio e aprendiz na Zona Sul): nada novo",
-      "em": "2026-12-17T14:42:30Z"
+      "em": "2026-12-17T15:31:30Z"
     },
     {
       "id": "pete",
       "nome": "Pete",
       "estado": "ligado",
-      "acao": "Pete conferiu Subprefeituras da Zona Sul (Prefeitura de SP): 1 novo",
-      "em": "2026-12-17T14:30:57Z"
+      "acao": "Pete conferiu Subprefeituras da Zona Sul (Prefeitura de SP): nada novo",
+      "em": "2026-12-17T15:21:01Z"
     },
     {
       "id": "cat",
       "nome": "Cat",
       "estado": "ligado",
       "acao": "Cat conferiu Prefeitura de São Paulo (notícias de todas as secretarias): nada novo",
-      "em": "2026-12-17T14:51:06Z"
+      "em": "2026-12-17T15:33:06Z"
     },
     {
       "id": "chloe",
@@ -120,14 +120,14 @@
       "nome": "Irons",
       "estado": "ligado",
       "acao": "Irons conferiu Metrô de São Paulo (Direto do Metrô e avisos): nada novo",
-      "em": "2026-12-17T15:03:22Z"
+      "em": "2026-12-17T15:42:30Z"
     },
     {
       "id": "natasha",
       "nome": "Natasha",
       "estado": "ligado",
       "acao": "Natasha conferiu Motiva Trilhos (ViaQuatro e ViaMobilidade): nada novo",
-      "em": "2026-12-17T15:10:35Z"
+      "em": "2026-12-17T15:36:30Z"
     },
     {
       "id": "nia",
@@ -138,6 +138,11 @@
     }
   ],
   "eventos": [
+    {
+      "em": "2026-12-17T15:30:22Z",
+      "agente": "kara",
+      "texto": "Kara não conseguiu ler Fábricas de Cultura (unidades da Zona Sul)"
+    },
     {
       "em": "2026-12-17T15:03:52Z",
       "agente": "perry",
@@ -182,15 +187,10 @@
       "em": "2026-12-17T14:30:57Z",
       "agente": "pete",
       "texto": "Pete conferiu Subprefeituras da Zona Sul (Prefeitura de SP): 1 novo"
-    },
-    {
-      "em": "2026-12-17T12:45:33Z",
-      "agente": "perry",
-      "texto": "Perry tirou 1 do ar"
     }
   ],
   "hoje": {
-    "coletas": 261,
+    "coletas": 272,
     "itens_novos": 4,
     "textos": 5,
     "aprovadas": 4,
@@ -350,7 +350,7 @@
       "anuncios": {},
       "siga_instagram": 1
     },
-    "atualizado_em": "2026-12-17T15:11:38Z",
+    "atualizado_em": "2026-12-17T15:43:38Z",
     "estado": "ok",
     "ativos_agora": 0
   },
@@ -392,6 +392,6 @@
       "estado": "aguardando_permissao",
       "codigo": 10
     },
-    "atualizado_em": "2026-12-17T15:04:43Z"
+    "atualizado_em": "2026-12-17T15:34:43Z"
   }
 }
