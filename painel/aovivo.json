@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "gerado_em": "2026-12-17T04:51:38Z",
+  "gerado_em": "2026-12-17T05:26:38Z",
   "intervalo_s": 5,
   "agentes": [
     {
@@ -36,14 +36,14 @@
       "nome": "Perry",
       "estado": "ligado",
       "acao": "Perry montou o site (sem mudança)",
-      "em": "2026-12-17T04:16:10Z"
+      "em": "2026-12-17T04:50:31Z"
     },
     {
       "id": "krypto",
       "nome": "Krypto",
       "estado": "ligado",
-      "acao": "Krypto: Motiva Trilhos (ViaQuatro e ViaMobilidade) voltou ao normal",
-      "em": "2026-12-17T04:31:32Z"
+      "acao": "Krypto: Prefeitura de São Paulo (notícias de todas as secretarias) voltou ao normal",
+      "em": "2026-12-17T05:02:29Z"
     },
     {
       "id": "lana",
@@ -57,21 +57,21 @@
       "nome": "Kara",
       "estado": "ligado",
       "acao": "Kara conferiu Fábricas de Cultura (unidades da Zona Sul): nada novo",
-      "em": "2026-12-17T04:16:31Z"
+      "em": "2026-12-17T05:08:39Z"
     },
     {
       "id": "lucy",
       "nome": "Lucy",
       "estado": "ligado",
       "acao": "Lucy conferiu Bibliotecas municipais (Biblioteca Viva): nada novo",
-      "em": "2026-12-17T04:28:30Z"
+      "em": "2026-12-17T05:20:21Z"
     },
     {
       "id": "jonathan",
       "nome": "Jonathan",
       "estado": "ligado",
       "acao": "Jonathan conferiu Senai SP: nada novo",
-      "em": "2026-12-17T04:07:09Z"
+      "em": "2026-12-17T04:59:32Z"
     },
     {
       "id": "martha",
@@ -85,7 +85,7 @@
       "nome": "Steve",
       "estado": "ligado",
       "acao": "Steve conferiu CEJAM (processos seletivos na Zona Sul): nada novo",
-      "em": "2026-12-17T04:29:50Z"
+      "em": "2026-12-17T05:15:23Z"
     },
     {
       "id": "ron",
@@ -98,36 +98,36 @@
       "id": "pete",
       "nome": "Pete",
       "estado": "ligado",
-      "acao": "Pete não conseguiu ler Subprefeituras da Zona Sul (Prefeitura de SP)",
-      "em": "2026-12-17T04:13:35Z"
+      "acao": "Pete conferiu Subprefeituras da Zona Sul (Prefeitura de SP): nada novo",
+      "em": "2026-12-17T05:00:55Z"
     },
     {
       "id": "cat",
       "nome": "Cat",
-      "estado": "atrasado",
-      "acao": "Cat não conseguiu ler Prefeitura de São Paulo (notícias de todas as secretarias)",
-      "em": "2026-12-17T04:00:30Z"
+      "estado": "ligado",
+      "acao": "Cat conferiu Prefeitura de São Paulo (notícias de todas as secretarias): nada novo",
+      "em": "2026-12-17T04:51:59Z"
     },
     {
       "id": "chloe",
       "nome": "Chloe",
       "estado": "ligado",
       "acao": "Chloe conferiu Agência SP (Governo do Estado): nada novo",
-      "em": "2026-12-17T04:09:36Z"
+      "em": "2026-12-17T05:01:03Z"
     },
     {
       "id": "irons",
       "nome": "Irons",
       "estado": "ligado",
       "acao": "Irons conferiu Metrô de São Paulo (Direto do Metrô e avisos): nada novo",
-      "em": "2026-12-17T04:50:53Z"
+      "em": "2026-12-17T05:16:35Z"
     },
     {
       "id": "natasha",
       "nome": "Natasha",
       "estado": "ligado",
       "acao": "Natasha conferiu Motiva Trilhos (ViaQuatro e ViaMobilidade): nada novo",
-      "em": "2026-12-17T04:40:30Z"
+      "em": "2026-12-17T05:20:32Z"
     },
     {
       "id": "nia",
@@ -138,6 +138,16 @@
     }
   ],
   "eventos": [
+    {
+      "em": "2026-12-17T05:02:29Z",
+      "agente": "krypto",
+      "texto": "Krypto: Prefeitura de São Paulo (notícias de todas as secretarias) voltou ao normal"
+    },
+    {
+      "em": "2026-12-17T05:02:29Z",
+      "agente": "krypto",
+      "texto": "Krypto: Subprefeituras da Zona Sul (Prefeitura de SP) voltou ao normal"
+    },
     {
       "em": "2026-12-17T04:31:32Z",
       "agente": "krypto",
@@ -177,20 +187,10 @@
       "em": "2026-12-17T03:11:28Z",
       "agente": "perry",
       "texto": "Perry publicou 1 matéria"
-    },
-    {
-      "em": "2026-12-17T03:11:28Z",
-      "agente": "jimmy",
-      "texto": "Jimmy pôs a imagem de uma matéria"
-    },
-    {
-      "em": "2026-12-17T03:11:17Z",
-      "agente": "jimmy",
-      "texto": "Jimmy recusou uma foto oficial (fora do padrão)"
     }
   ],
   "hoje": {
-    "coletas": 37,
+    "coletas": 49,
     "itens_novos": 1,
     "textos": 2,
     "aprovadas": 1,
@@ -350,7 +350,7 @@
       "anuncios": {},
       "siga_instagram": 1
     },
-    "atualizado_em": "2026-12-17T04:51:38Z",
+    "atualizado_em": "2026-12-17T05:26:38Z",
     "estado": "ok",
     "ativos_agora": 0
   },
@@ -392,6 +392,6 @@
       "estado": "aguardando_permissao",
       "codigo": 10
     },
-    "atualizado_em": "2026-12-17T04:49:43Z"
+    "atualizado_em": "2026-12-17T05:19:43Z"
   }
 }
