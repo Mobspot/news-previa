@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "gerado_em": "2026-12-17T03:12:37Z",
+  "gerado_em": "2026-12-17T03:44:37Z",
   "intervalo_s": 5,
   "agentes": [
     {
@@ -35,8 +35,8 @@
       "id": "perry",
       "nome": "Perry",
       "estado": "ligado",
-      "acao": "Perry tirou 4 do ar",
-      "em": "2026-12-17T03:00:45Z"
+      "acao": "Perry publicou 1 matéria",
+      "em": "2026-12-17T03:11:28Z"
     },
     {
       "id": "krypto",
@@ -57,21 +57,21 @@
       "nome": "Kara",
       "estado": "ligado",
       "acao": "Kara conferiu Fábricas de Cultura (unidades da Zona Sul): nada novo",
-      "em": "2026-12-17T02:31:39Z"
+      "em": "2026-12-17T03:23:30Z"
     },
     {
       "id": "lucy",
       "nome": "Lucy",
       "estado": "ligado",
       "acao": "Lucy conferiu Bibliotecas municipais (Biblioteca Viva): nada novo",
-      "em": "2026-12-17T02:49:30Z"
+      "em": "2026-12-17T03:43:49Z"
     },
     {
       "id": "jonathan",
       "nome": "Jonathan",
       "estado": "ligado",
       "acao": "Jonathan conferiu Senai SP: nada novo",
-      "em": "2026-12-17T02:24:03Z"
+      "em": "2026-12-17T03:14:46Z"
     },
     {
       "id": "martha",
@@ -85,7 +85,7 @@
       "nome": "Steve",
       "estado": "ligado",
       "acao": "Steve conferiu CEJAM (processos seletivos na Zona Sul): nada novo",
-      "em": "2026-12-17T02:45:41Z"
+      "em": "2026-12-17T03:40:30Z"
     },
     {
       "id": "ron",
@@ -99,7 +99,7 @@
       "nome": "Pete",
       "estado": "ligado",
       "acao": "Pete conferiu Subprefeituras da Zona Sul (Prefeitura de SP): nada novo",
-      "em": "2026-12-17T02:32:10Z"
+      "em": "2026-12-17T03:27:05Z"
     },
     {
       "id": "cat",
@@ -113,21 +113,21 @@
       "nome": "Chloe",
       "estado": "ligado",
       "acao": "Chloe conferiu Agência SP (Governo do Estado): nada novo",
-      "em": "2026-12-17T02:41:36Z"
+      "em": "2026-12-17T03:24:36Z"
     },
     {
       "id": "irons",
       "nome": "Irons",
       "estado": "ligado",
       "acao": "Irons conferiu Metrô de São Paulo (Direto do Metrô e avisos): nada novo",
-      "em": "2026-12-17T03:02:30Z"
+      "em": "2026-12-17T03:43:30Z"
     },
     {
       "id": "natasha",
       "nome": "Natasha",
       "estado": "ligado",
       "acao": "Natasha conferiu Motiva Trilhos (ViaQuatro e ViaMobilidade): nada novo",
-      "em": "2026-12-17T03:06:21Z"
+      "em": "2026-12-17T03:34:30Z"
     },
     {
       "id": "nia",
@@ -138,6 +138,11 @@
     }
   ],
   "eventos": [
+    {
+      "em": "2026-12-17T03:11:28Z",
+      "agente": "perry",
+      "texto": "Perry publicou 1 matéria"
+    },
     {
       "em": "2026-12-17T03:11:28Z",
       "agente": "jimmy",
@@ -182,27 +187,22 @@
       "em": "2026-12-17T02:49:50Z",
       "agente": "jimmy",
       "texto": "Jimmy recusou uma foto oficial (fora do padrão)"
-    },
-    {
-      "em": "2026-12-16T22:02:05Z",
-      "agente": "perry",
-      "texto": "Perry postou no Instagram e no Facebook"
     }
   ],
   "hoje": {
-    "coletas": 6,
+    "coletas": 17,
     "itens_novos": 1,
     "textos": 2,
     "aprovadas": 1,
     "devolvidas": 1,
     "reprovadas": 0,
-    "publicadas": 0,
+    "publicadas": 1,
     "expiradas": 0,
     "quebras": 0,
     "posts_redes": 0,
     "custo_ia_usd": 0.007,
     "custo_ia_brl": 0.04,
-    "no_ar": 84
+    "no_ar": 85
   },
   "ia": {
     "ligada": true,
@@ -350,7 +350,7 @@
       "anuncios": {},
       "siga_instagram": 1
     },
-    "atualizado_em": "2026-12-17T03:12:37Z",
+    "atualizado_em": "2026-12-17T03:44:37Z",
     "estado": "ok",
     "ativos_agora": 0
   },
@@ -392,6 +392,6 @@
       "estado": "aguardando_permissao",
       "codigo": 10
     },
-    "atualizado_em": "2026-12-17T03:04:42Z"
+    "atualizado_em": "2026-12-17T03:34:42Z"
   }
 }
