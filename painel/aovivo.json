@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "gerado_em": "2026-12-17T08:00:38Z",
+  "gerado_em": "2026-12-17T08:09:58Z",
   "intervalo_s": 5,
   "agentes": [
     {
@@ -35,8 +35,8 @@
       "id": "perry",
       "nome": "Perry",
       "estado": "ligado",
-      "acao": "Perry montou o site (sem mudança)",
-      "em": "2026-12-17T07:50:34Z"
+      "acao": "Perry publicou 1 matéria",
+      "em": "2026-12-17T07:59:31Z"
     },
     {
       "id": "krypto",
@@ -50,7 +50,7 @@
       "nome": "Lana",
       "estado": "ligado",
       "acao": "Lana conferiu CEUs da Prefeitura (SME): nada novo",
-      "em": "2026-12-17T07:18:41Z"
+      "em": "2026-12-17T08:06:18Z"
     },
     {
       "id": "kara",
@@ -71,7 +71,7 @@
       "nome": "Jonathan",
       "estado": "ligado",
       "acao": "Jonathan conferiu Senai SP: nada novo",
-      "em": "2026-12-17T07:22:41Z"
+      "em": "2026-12-17T08:01:32Z"
     },
     {
       "id": "martha",
@@ -113,14 +113,14 @@
       "nome": "Chloe",
       "estado": "ligado",
       "acao": "Chloe conferiu Agência SP (Governo do Estado): nada novo",
-      "em": "2026-12-17T07:24:36Z"
+      "em": "2026-12-17T08:06:21Z"
     },
     {
       "id": "irons",
       "nome": "Irons",
       "estado": "ligado",
-      "acao": "Irons conferiu Metrô de São Paulo (Direto do Metrô e avisos): 1 novo",
-      "em": "2026-12-17T07:55:41Z"
+      "acao": "Irons conferiu Metrô de São Paulo (Direto do Metrô e avisos): nada novo",
+      "em": "2026-12-17T08:08:48Z"
     },
     {
       "id": "natasha",
@@ -138,6 +138,11 @@
     }
   ],
   "eventos": [
+    {
+      "em": "2026-12-17T07:59:31Z",
+      "agente": "perry",
+      "texto": "Perry publicou 1 matéria"
+    },
     {
       "em": "2026-12-17T07:55:51Z",
       "agente": "lex",
@@ -182,27 +187,22 @@
       "em": "2026-12-17T04:13:55Z",
       "agente": "natasha",
       "texto": "Natasha não conseguiu ler Motiva Trilhos (ViaQuatro e ViaMobilidade)"
-    },
-    {
-      "em": "2026-12-17T04:13:35Z",
-      "agente": "pete",
-      "texto": "Pete não conseguiu ler Subprefeituras da Zona Sul (Prefeitura de SP)"
     }
   ],
   "hoje": {
-    "coletas": 106,
+    "coletas": 110,
     "itens_novos": 2,
     "textos": 3,
     "aprovadas": 2,
     "devolvidas": 1,
     "reprovadas": 0,
-    "publicadas": 1,
+    "publicadas": 2,
     "expiradas": 0,
     "quebras": 3,
     "posts_redes": 0,
     "custo_ia_usd": 0.0076,
     "custo_ia_brl": 0.04,
-    "no_ar": 85
+    "no_ar": 86
   },
   "ia": {
     "ligada": true,
@@ -350,7 +350,7 @@
       "anuncios": {},
       "siga_instagram": 1
     },
-    "atualizado_em": "2026-12-17T08:00:38Z",
+    "atualizado_em": "2026-12-17T08:09:38Z",
     "estado": "ok",
     "ativos_agora": 0
   },
@@ -392,6 +392,6 @@
       "estado": "aguardando_permissao",
       "codigo": 10
     },
-    "atualizado_em": "2026-12-17T07:49:43Z"
+    "atualizado_em": "2026-12-17T08:04:43Z"
   }
 }
