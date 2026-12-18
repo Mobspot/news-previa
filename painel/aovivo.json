@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "gerado_em": "2026-12-18T18:06:36Z",
+  "gerado_em": "2026-12-18T18:15:36Z",
   "intervalo_s": 5,
   "agentes": [
     {
@@ -15,14 +15,14 @@
       "nome": "Lois",
       "estado": "ligado",
       "acao": "Lois escreveu um texto",
-      "em": "2026-12-18T15:59:15Z"
+      "em": "2026-12-18T18:14:23Z"
     },
     {
       "id": "lex",
       "nome": "Lex",
       "estado": "ligado",
-      "acao": "Lex reprovou uma matéria",
-      "em": "2026-12-18T15:59:23Z"
+      "acao": "Lex aprovou uma matéria",
+      "em": "2026-12-18T18:14:31Z"
     },
     {
       "id": "jimmy",
@@ -35,8 +35,8 @@
       "id": "perry",
       "nome": "Perry",
       "estado": "ligado",
-      "acao": "Perry montou o site (sem mudança)",
-      "em": "2026-12-18T17:35:51Z"
+      "acao": "Perry tirou 1 do ar",
+      "em": "2026-12-18T18:05:31Z"
     },
     {
       "id": "krypto",
@@ -85,7 +85,7 @@
       "nome": "Steve",
       "estado": "ligado",
       "acao": "Steve conferiu CEJAM (processos seletivos na Zona Sul): nada novo",
-      "em": "2026-12-18T17:27:06Z"
+      "em": "2026-12-18T18:10:30Z"
     },
     {
       "id": "ron",
@@ -139,70 +139,70 @@
   ],
   "eventos": [
     {
+      "em": "2026-12-18T18:14:31Z",
+      "agente": "lex",
+      "texto": "Lex aprovou uma matéria"
+    },
+    {
+      "em": "2026-12-18T18:14:23Z",
+      "agente": "lois",
+      "texto": "Lois escreveu um texto"
+    },
+    {
+      "em": "2026-12-18T18:14:08Z",
+      "agente": "lex",
+      "texto": "Lex devolveu um texto para reescrita"
+    },
+    {
+      "em": "2026-12-18T18:13:57Z",
+      "agente": "lois",
+      "texto": "Lois escreveu um texto"
+    },
+    {
+      "em": "2026-12-18T18:10:50Z",
+      "agente": "lex",
+      "texto": "Lex reprovou uma matéria"
+    },
+    {
+      "em": "2026-12-18T18:10:46Z",
+      "agente": "lois",
+      "texto": "Lois escreveu um texto"
+    },
+    {
+      "em": "2026-12-18T18:10:40Z",
+      "agente": "lex",
+      "texto": "Lex devolveu um texto para reescrita"
+    },
+    {
+      "em": "2026-12-18T18:10:36Z",
+      "agente": "lois",
+      "texto": "Lois escreveu um texto"
+    },
+    {
       "em": "2026-12-18T18:06:31Z",
       "agente": "natasha",
       "texto": "Natasha conferiu Motiva Trilhos (ViaQuatro e ViaMobilidade): 1 novo"
     },
     {
-      "em": "2026-12-18T17:42:30Z",
-      "agente": "kara",
-      "texto": "Kara não conseguiu ler Fábricas de Cultura (unidades da Zona Sul)"
-    },
-    {
-      "em": "2026-12-18T17:35:46Z",
-      "agente": "jimmy",
-      "texto": "Jimmy recusou uma foto oficial (fora do padrão)"
-    },
-    {
-      "em": "2026-12-18T16:55:31Z",
+      "em": "2026-12-18T18:05:31Z",
       "agente": "perry",
       "texto": "Perry tirou 1 do ar"
-    },
-    {
-      "em": "2026-12-18T16:48:30Z",
-      "agente": "kara",
-      "texto": "Kara não conseguiu ler Fábricas de Cultura (unidades da Zona Sul)"
-    },
-    {
-      "em": "2026-12-18T16:04:35Z",
-      "agente": "kara",
-      "texto": "Kara não conseguiu ler Fábricas de Cultura (unidades da Zona Sul)"
-    },
-    {
-      "em": "2026-12-18T15:59:23Z",
-      "agente": "lex",
-      "texto": "Lex reprovou uma matéria"
-    },
-    {
-      "em": "2026-12-18T15:59:15Z",
-      "agente": "lois",
-      "texto": "Lois escreveu um texto"
-    },
-    {
-      "em": "2026-12-18T15:59:04Z",
-      "agente": "lex",
-      "texto": "Lex devolveu um texto para reescrita"
-    },
-    {
-      "em": "2026-12-18T15:58:52Z",
-      "agente": "lois",
-      "texto": "Lois escreveu um texto"
     }
   ],
   "hoje": {
-    "coletas": 306,
+    "coletas": 307,
     "itens_novos": 4,
-    "textos": 4,
-    "aprovadas": 1,
-    "devolvidas": 1,
-    "reprovadas": 2,
+    "textos": 8,
+    "aprovadas": 2,
+    "devolvidas": 3,
+    "reprovadas": 3,
     "publicadas": 1,
     "expiradas": 0,
     "quebras": 1,
     "posts_redes": 1,
-    "custo_ia_usd": 0.0123,
-    "custo_ia_brl": 0.07,
-    "no_ar": 83
+    "custo_ia_usd": 0.018,
+    "custo_ia_brl": 0.1,
+    "no_ar": 82
   },
   "ia": {
     "ligada": true,
@@ -346,7 +346,7 @@
       "anuncios": {},
       "siga_instagram": 1
     },
-    "atualizado_em": "2026-12-18T18:06:31Z",
+    "atualizado_em": "2026-12-18T18:15:31Z",
     "estado": "ok",
     "ativos_agora": 0
   },
