@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "gerado_em": "2026-12-18T18:15:36Z",
+  "gerado_em": "2026-12-18T18:25:41Z",
   "intervalo_s": 5,
   "agentes": [
     {
@@ -21,8 +21,8 @@
       "id": "lex",
       "nome": "Lex",
       "estado": "ligado",
-      "acao": "Lex aprovou uma matéria",
-      "em": "2026-12-18T18:14:31Z"
+      "acao": "Lex reprovou quente um post",
+      "em": "2026-12-18T18:24:40Z"
     },
     {
       "id": "jimmy",
@@ -35,8 +35,8 @@
       "id": "perry",
       "nome": "Perry",
       "estado": "ligado",
-      "acao": "Perry tirou 1 do ar",
-      "em": "2026-12-18T18:05:31Z"
+      "acao": "Perry publicou 1 matéria",
+      "em": "2026-12-18T18:14:32Z"
     },
     {
       "id": "krypto",
@@ -92,7 +92,7 @@
       "nome": "Ron",
       "estado": "ligado",
       "acao": "Ron conferiu CIEE (estágio e aprendiz na Zona Sul): nada novo",
-      "em": "2026-12-18T17:40:45Z"
+      "em": "2026-12-18T18:24:35Z"
     },
     {
       "id": "pete",
@@ -120,14 +120,14 @@
       "nome": "Irons",
       "estado": "ligado",
       "acao": "Irons conferiu Metrô de São Paulo (Direto do Metrô e avisos): nada novo",
-      "em": "2026-12-18T18:02:53Z"
+      "em": "2026-12-18T18:16:30Z"
     },
     {
       "id": "natasha",
       "nome": "Natasha",
       "estado": "ligado",
-      "acao": "Natasha conferiu Motiva Trilhos (ViaQuatro e ViaMobilidade): 1 novo",
-      "em": "2026-12-18T18:06:31Z"
+      "acao": "Natasha conferiu Motiva Trilhos (ViaQuatro e ViaMobilidade): nada novo",
+      "em": "2026-12-18T18:20:30Z"
     },
     {
       "id": "nia",
@@ -138,6 +138,16 @@
     }
   ],
   "eventos": [
+    {
+      "em": "2026-12-18T18:24:40Z",
+      "agente": "lex",
+      "texto": "Lex reprovou quente um post"
+    },
+    {
+      "em": "2026-12-18T18:14:32Z",
+      "agente": "perry",
+      "texto": "Perry publicou 1 matéria"
+    },
     {
       "em": "2026-12-18T18:14:31Z",
       "agente": "lex",
@@ -177,32 +187,22 @@
       "em": "2026-12-18T18:10:36Z",
       "agente": "lois",
       "texto": "Lois escreveu um texto"
-    },
-    {
-      "em": "2026-12-18T18:06:31Z",
-      "agente": "natasha",
-      "texto": "Natasha conferiu Motiva Trilhos (ViaQuatro e ViaMobilidade): 1 novo"
-    },
-    {
-      "em": "2026-12-18T18:05:31Z",
-      "agente": "perry",
-      "texto": "Perry tirou 1 do ar"
     }
   ],
   "hoje": {
-    "coletas": 307,
+    "coletas": 310,
     "itens_novos": 4,
     "textos": 8,
     "aprovadas": 2,
     "devolvidas": 3,
     "reprovadas": 3,
-    "publicadas": 1,
+    "publicadas": 2,
     "expiradas": 0,
     "quebras": 1,
     "posts_redes": 1,
     "custo_ia_usd": 0.018,
     "custo_ia_brl": 0.1,
-    "no_ar": 82
+    "no_ar": 83
   },
   "ia": {
     "ligada": true,
@@ -346,7 +346,7 @@
       "anuncios": {},
       "siga_instagram": 1
     },
-    "atualizado_em": "2026-12-18T18:15:31Z",
+    "atualizado_em": "2026-12-18T18:25:31Z",
     "estado": "ok",
     "ativos_agora": 0
   },
@@ -388,6 +388,6 @@
       "estado": "aguardando_permissao",
       "codigo": 10
     },
-    "atualizado_em": "2026-12-18T18:06:31Z"
+    "atualizado_em": "2026-12-18T18:21:31Z"
   }
 }
