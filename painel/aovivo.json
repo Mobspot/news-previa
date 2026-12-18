@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "gerado_em": "2026-12-18T03:11:39Z",
+  "gerado_em": "2026-12-18T03:43:39Z",
   "intervalo_s": 5,
   "agentes": [
     {
@@ -35,8 +35,8 @@
       "id": "perry",
       "nome": "Perry",
       "estado": "ligado",
-      "acao": "Perry montou o site (sem mudança)",
-      "em": "2026-12-18T02:59:31Z"
+      "acao": "Perry tirou 1 do ar",
+      "em": "2026-12-18T03:10:31Z"
     },
     {
       "id": "krypto",
@@ -57,14 +57,14 @@
       "nome": "Kara",
       "estado": "atrasado",
       "acao": "Kara não conseguiu ler Fábricas de Cultura (unidades da Zona Sul)",
-      "em": "2026-12-18T02:51:53Z"
+      "em": "2026-12-18T03:35:44Z"
     },
     {
       "id": "lucy",
       "nome": "Lucy",
       "estado": "ligado",
       "acao": "Lucy conferiu Bibliotecas municipais (Biblioteca Viva): nada novo",
-      "em": "2026-12-18T02:52:30Z"
+      "em": "2026-12-18T03:34:30Z"
     },
     {
       "id": "jonathan",
@@ -78,14 +78,14 @@
       "nome": "Martha",
       "estado": "ligado",
       "acao": "Martha conferiu Fundo Social de SP (Escolas de Qualificação): nada novo",
-      "em": "2026-12-18T02:51:17Z"
+      "em": "2026-12-18T03:32:30Z"
     },
     {
       "id": "steve",
       "nome": "Steve",
       "estado": "ligado",
       "acao": "Steve conferiu CEJAM (processos seletivos na Zona Sul): nada novo",
-      "em": "2026-12-18T02:59:30Z"
+      "em": "2026-12-18T03:43:29Z"
     },
     {
       "id": "ron",
@@ -99,7 +99,7 @@
       "nome": "Pete",
       "estado": "ligado",
       "acao": "Pete conferiu Subprefeituras da Zona Sul (Prefeitura de SP): nada novo",
-      "em": "2026-12-18T02:42:10Z"
+      "em": "2026-12-18T03:29:05Z"
     },
     {
       "id": "cat",
@@ -113,21 +113,21 @@
       "nome": "Chloe",
       "estado": "ligado",
       "acao": "Chloe conferiu Agência SP (Governo do Estado): nada novo",
-      "em": "2026-12-18T02:59:36Z"
+      "em": "2026-12-18T03:42:36Z"
     },
     {
       "id": "irons",
       "nome": "Irons",
       "estado": "ligado",
       "acao": "Irons conferiu Metrô de São Paulo (Direto do Metrô e avisos): nada novo",
-      "em": "2026-12-18T03:10:30Z"
+      "em": "2026-12-18T03:37:30Z"
     },
     {
       "id": "natasha",
       "nome": "Natasha",
       "estado": "ligado",
       "acao": "Natasha conferiu Motiva Trilhos (ViaQuatro e ViaMobilidade): nada novo",
-      "em": "2026-12-18T03:02:39Z"
+      "em": "2026-12-18T03:42:30Z"
     },
     {
       "id": "nia",
@@ -138,6 +138,16 @@
     }
   ],
   "eventos": [
+    {
+      "em": "2026-12-18T03:35:44Z",
+      "agente": "kara",
+      "texto": "Kara não conseguiu ler Fábricas de Cultura (unidades da Zona Sul)"
+    },
+    {
+      "em": "2026-12-18T03:10:31Z",
+      "agente": "perry",
+      "texto": "Perry tirou 1 do ar"
+    },
     {
       "em": "2026-12-18T02:52:52Z",
       "agente": "jimmy",
@@ -177,20 +187,10 @@
       "em": "2026-12-17T22:24:13Z",
       "agente": "kara",
       "texto": "Kara não conseguiu ler Fábricas de Cultura (unidades da Zona Sul)"
-    },
-    {
-      "em": "2026-12-17T22:04:04Z",
-      "agente": "perry",
-      "texto": "Perry postou no Instagram e no Facebook"
-    },
-    {
-      "em": "2026-12-17T22:00:53Z",
-      "agente": "lex",
-      "texto": "Lex aprovou serie um post"
     }
   ],
   "hoje": {
-    "coletas": 5,
+    "coletas": 15,
     "itens_novos": 0,
     "textos": 0,
     "aprovadas": 0,
@@ -202,7 +202,7 @@
     "posts_redes": 0,
     "custo_ia_usd": 0,
     "custo_ia_brl": 0,
-    "no_ar": 85
+    "no_ar": 84
   },
   "ia": {
     "ligada": true,
@@ -210,18 +210,18 @@
   },
   "audiencia": {
     "hoje": {
-      "visitas": 0,
-      "pessoas": 0,
-      "paginas_vistas": 0,
+      "visitas": 1,
+      "pessoas": 1,
+      "paginas_vistas": 1,
       "tempo_medio_s": 0,
-      "rejeicao_pct": 0
+      "rejeicao_pct": 100
     },
     "d7": {
-      "visitas": 26,
-      "pessoas": 26,
-      "paginas_vistas": 30,
-      "tempo_medio_s": 57,
-      "rejeicao_pct": 92
+      "visitas": 27,
+      "pessoas": 27,
+      "paginas_vistas": 31,
+      "tempo_medio_s": 55,
+      "rejeicao_pct": 93
     },
     "serie_7d": [
       {
@@ -256,22 +256,18 @@
       },
       {
         "dia": "2026-12-18",
-        "paginas": 0,
-        "visitas": 0
+        "paginas": 1,
+        "visitas": 1
       }
     ],
     "paginas": [
       {
         "x": "/",
-        "n": 5
+        "n": 6
       },
       {
         "x": "/vagas/estagio-em-informatica-no-serpro-no/",
         "n": 5
-      },
-      {
-        "x": "/vagas/estagio-em-informatica-no-serpro-no-socorro-visto-em-17-de/",
-        "n": 3
       },
       {
         "x": "/cursos/curso-de-operacao-de-empilhadeira-no-senai-santo/",
@@ -282,15 +278,19 @@
         "n": 3
       },
       {
+        "x": "/vagas/estagio-em-informatica-no-serpro-no-socorro-visto-em-17-de/",
+        "n": 3
+      },
+      {
         "x": "/vagas/estagio-em-secretariado-em-santo/",
         "n": 2
       },
       {
-        "x": "/vagas/capao-redondo/",
+        "x": "/vagas/santo-amaro/",
         "n": 1
       },
       {
-        "x": "/vagas/vila-mariana/",
+        "x": "/vagas/saude/",
         "n": 1
       }
     ],
@@ -300,16 +300,16 @@
         "n": 15
       },
       {
+        "x": "BR",
+        "n": 4
+      },
+      {
         "x": "IE",
         "n": 4
       },
       {
         "x": "SE",
         "n": 4
-      },
-      {
-        "x": "BR",
-        "n": 3
       }
     ],
     "estados": [],
@@ -317,7 +317,7 @@
     "dispositivos": [
       {
         "x": "mobile",
-        "n": 13
+        "n": 14
       },
       {
         "x": "desktop",
@@ -346,7 +346,7 @@
       "anuncios": {},
       "siga_instagram": 1
     },
-    "atualizado_em": "2026-12-18T03:11:39Z",
+    "atualizado_em": "2026-12-18T03:43:39Z",
     "estado": "ok",
     "ativos_agora": 0
   },
@@ -388,6 +388,6 @@
       "estado": "aguardando_permissao",
       "codigo": 10
     },
-    "atualizado_em": "2026-12-18T03:04:44Z"
+    "atualizado_em": "2026-12-18T03:34:44Z"
   }
 }
