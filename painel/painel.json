@@ -1,11 +1,11 @@
 {
   "v": 1,
-  "gerado_em": "2026-12-19T12:55:39.889Z",
+  "gerado_em": "2026-12-19T13:05:31.714Z",
   "demonstracao": false,
   "local": true,
-  "monitor_atualizado_em": "2026-12-19T12:50:38Z",
+  "monitor_atualizado_em": "2026-12-19T13:00:39Z",
   "monitor_atrasado": false,
-  "ultima_coleta": "2026-12-19T12:49:30.000Z",
+  "ultima_coleta": "2026-12-19T13:00:19.000Z",
   "robos": [
     {
       "id": "ceu-sme",
@@ -19,7 +19,7 @@
       "nome": "Bibliotecas municipais (Biblioteca Viva)",
       "estado": "quebrado",
       "sinal": "silencio",
-      "ultima_coleta": "2026-12-19T12:13:30.000Z"
+      "ultima_coleta": "2026-12-19T12:54:30.000Z"
     },
     {
       "id": "senai-sp",
@@ -33,7 +33,7 @@
       "nome": "Fundo Social de SP (Escolas de Qualificação)",
       "estado": "ok",
       "sinal": null,
-      "ultima_coleta": "2026-12-19T12:05:28.000Z"
+      "ultima_coleta": "2026-12-19T12:59:30.000Z"
     },
     {
       "id": "agencia-sp",
@@ -54,7 +54,7 @@
       "nome": "Subprefeituras da Zona Sul (Prefeitura de SP)",
       "estado": "ok",
       "sinal": null,
-      "ultima_coleta": "2026-12-19T12:10:05.000Z"
+      "ultima_coleta": "2026-12-19T12:57:28.000Z"
     },
     {
       "id": "cejam",
@@ -82,7 +82,7 @@
       "nome": "Metrô de São Paulo (Direto do Metrô e avisos)",
       "estado": "ok",
       "sinal": null,
-      "ultima_coleta": "2026-12-19T12:46:35.000Z"
+      "ultima_coleta": "2026-12-19T13:00:19.000Z"
     },
     {
       "id": "motiva-trilhos",
@@ -486,9 +486,9 @@
   ],
   "custo": {
     "periodo": "2026-12",
-    "total_brl": 22.3156,
+    "total_brl": 23.0896,
     "itens_publicados": 158,
-    "por_item_brl": 0.1412379746835443
+    "por_item_brl": 0.1461367088607595
   },
   "agentes": [
     {
@@ -509,7 +509,7 @@
       "chefe": "sam",
       "descricao": "Recebe a pauta pelo Telegram, prioriza categorias e bairros, pede ou tira matéria do ar.",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-19T12:54:30.000Z",
+      "ultima_execucao": "2026-12-19T13:05:30.000Z",
       "ultimo_trabalho": "2026-12-15T01:19:43.000Z",
       "limite_min": 10,
       "feitos": [
@@ -533,7 +533,7 @@
       "chefe": "clark",
       "descricao": "Escreve cada matéria a partir do item oficial apurado, sem inventar dado.",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-19T12:54:31.000Z",
+      "ultima_execucao": "2026-12-19T13:02:31.000Z",
       "ultimo_trabalho": "2026-12-19T12:48:18.000Z",
       "limite_min": 20,
       "feitos": [
@@ -561,8 +561,8 @@
       "chefe": "clark",
       "descricao": "Confere a matéria contra a fonte: primeiro por código, depois com IA. Aprova, devolve ou reprova.",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-19T12:54:31.000Z",
-      "ultimo_trabalho": "2026-12-19T12:48:27.000Z",
+      "ultima_execucao": "2026-12-19T13:02:31.000Z",
+      "ultimo_trabalho": "2026-12-19T13:00:19.000Z",
       "limite_min": 20,
       "feitos": [
         {
@@ -579,9 +579,9 @@
         }
       ],
       "custo": {
-        "usd": 0.15345,
-        "brl": 0.8286,
-        "chamadas": 394
+        "usd": 0.153671,
+        "brl": 0.8298,
+        "chamadas": 395
       }
     },
     {
@@ -593,7 +593,7 @@
       "chefe": "clark",
       "descricao": "Procura a foto oficial ou a foto do local com licença; ilustração só em último caso.",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-19T12:54:31.000Z",
+      "ultima_execucao": "2026-12-19T13:02:31.000Z",
       "ultimo_trabalho": "2026-12-19T11:06:27.000Z",
       "limite_min": 20,
       "feitos": [
@@ -621,13 +621,13 @@
       "chefe": "clark",
       "descricao": "Roda a linha de produção item a item, monta o site e publica.",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-19T12:54:31.000Z",
-      "ultimo_trabalho": "2026-12-19T12:46:36.000Z",
+      "ultima_execucao": "2026-12-19T13:02:31.000Z",
+      "ultimo_trabalho": "2026-12-19T12:55:39.000Z",
       "limite_min": 20,
       "feitos": [
         {
           "rotulo": "voltas da linha",
-          "n": 13707
+          "n": 13713
         },
         {
           "rotulo": "edições com mudança",
@@ -657,8 +657,8 @@
       "chefe": "clark",
       "descricao": "Confere fontes, linha de produção e o próprio sistema a cada poucos minutos; abre o conserto quando algo quebra.",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-19T12:50:38.000Z",
-      "ultimo_trabalho": "2026-12-19T12:50:38.000Z",
+      "ultima_execucao": "2026-12-19T13:00:39.000Z",
+      "ultimo_trabalho": "2026-12-19T13:00:39.000Z",
       "limite_min": 25,
       "feitos": [
         {
@@ -830,13 +830,13 @@
       "fonte_id": "fundo-social-sp",
       "categoria": "cursos",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-19T12:05:28.000Z",
-      "ultimo_trabalho": "2026-12-19T12:05:28.000Z",
+      "ultima_execucao": "2026-12-19T12:59:30.000Z",
+      "ultimo_trabalho": "2026-12-19T12:59:30.000Z",
       "limite_min": 85,
       "feitos": [
         {
           "rotulo": "coletas",
-          "n": 605
+          "n": 606
         },
         {
           "rotulo": "itens novos",
@@ -932,13 +932,13 @@
       "fonte_id": "subprefeituras-zs",
       "categoria": "servicos",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-19T12:10:05.000Z",
-      "ultimo_trabalho": "2026-12-19T12:10:05.000Z",
+      "ultima_execucao": "2026-12-19T12:57:28.000Z",
+      "ultimo_trabalho": "2026-12-19T12:57:28.000Z",
       "limite_min": 85,
       "feitos": [
         {
           "rotulo": "coletas",
-          "n": 593
+          "n": 594
         },
         {
           "rotulo": "itens novos",
@@ -1035,13 +1035,13 @@
       "fonte_id": "metro-sp",
       "categoria": "mobilidade",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-19T12:46:35.000Z",
-      "ultimo_trabalho": "2026-12-19T12:46:35.000Z",
+      "ultima_execucao": "2026-12-19T13:00:19.000Z",
+      "ultimo_trabalho": "2026-12-19T13:00:19.000Z",
       "limite_min": 42,
       "feitos": [
         {
           "rotulo": "coletas",
-          "n": 2023
+          "n": 2024
         },
         {
           "rotulo": "itens novos",
@@ -1070,13 +1070,13 @@
       "fonte_id": "motiva-trilhos",
       "categoria": "mobilidade",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-19T12:49:30.000Z",
-      "ultimo_trabalho": "2026-12-19T12:49:30.000Z",
+      "ultima_execucao": "2026-12-19T13:02:30.000Z",
+      "ultimo_trabalho": "2026-12-19T13:02:30.000Z",
       "limite_min": 42,
       "feitos": [
         {
           "rotulo": "coletas",
-          "n": 2024
+          "n": 2025
         },
         {
           "rotulo": "itens novos",
@@ -1101,7 +1101,7 @@
       "tipo": "ia",
       "chefe": "clark",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-19T12:54:32.000Z",
+      "ultima_execucao": "2026-12-19T13:02:32.000Z",
       "ultimo_trabalho": "2026-12-18T10:32:34.000Z",
       "limite_min": 25,
       "feitos": [
@@ -1111,7 +1111,7 @@
         },
         {
           "rotulo": "posts barrados pelo Lex",
-          "n": 6
+          "n": 7
         },
         {
           "rotulo": "directs respondidos",
@@ -1123,9 +1123,9 @@
         }
       ],
       "custo": {
-        "usd": 0.012735,
-        "brl": 0.0688,
-        "chamadas": 37
+        "usd": 0.013061,
+        "brl": 0.0705,
+        "chamadas": 38
       },
       "ultimo_post": {
         "titulo": "Reel: Vagas em Vila Mariana",
@@ -1136,17 +1136,17 @@
   ],
   "ia": {
     "ligada": true,
-    "hoje_usd": 0.009881,
+    "hoje_usd": 0.153209,
     "teto_dia_usd": 5,
-    "mes_usd": 4.132518,
+    "mes_usd": 4.275846,
     "teto_mes_usd": 60
   },
   "custo_total": {
-    "usd": 5.647115,
-    "brl": 30.4944,
-    "chamadas": 1652
+    "usd": 5.790443,
+    "brl": 31.2684,
+    "chamadas": 1658
   },
-  "agentes_gerado_em": "2026-12-19T12:55:39.000Z",
+  "agentes_gerado_em": "2026-12-19T13:05:31.000Z",
   "cambio_brl_por_usd": 5.4,
   "funcoes": [
     {
@@ -1224,7 +1224,7 @@
     }
   ],
   "mobilidade": {
-    "atualizado_em": "2026-12-19T12:46:30.000Z",
+    "atualizado_em": "2026-12-19T13:00:19.000Z",
     "linhas": [
       {
         "numero": "1",
@@ -1234,7 +1234,7 @@
         "cor": "#0455A1",
         "nivel": "normal",
         "operador": "Metrô de São Paulo",
-        "lida_em": "2026-12-19T12:46:30.000Z"
+        "lida_em": "2026-12-19T13:00:19.000Z"
       },
       {
         "numero": "2",
@@ -1244,7 +1244,7 @@
         "cor": "#007E5E",
         "nivel": "normal",
         "operador": "Metrô de São Paulo",
-        "lida_em": "2026-12-19T12:46:30.000Z"
+        "lida_em": "2026-12-19T13:00:19.000Z"
       },
       {
         "numero": "4",
@@ -1254,7 +1254,7 @@
         "cor": "#FCC540",
         "nivel": "normal",
         "operador": "ViaQuatro (Motiva)",
-        "lida_em": "2026-12-19T12:49:30.000Z"
+        "lida_em": "2026-12-19T13:02:30.000Z"
       },
       {
         "numero": "5",
@@ -1264,7 +1264,7 @@
         "cor": "#9B3894",
         "nivel": "normal",
         "operador": "ViaMobilidade (Motiva)",
-        "lida_em": "2026-12-19T12:49:30.000Z"
+        "lida_em": "2026-12-19T13:02:30.000Z"
       },
       {
         "numero": "9",
@@ -1274,7 +1274,7 @@
         "cor": "#01A9A7",
         "nivel": "normal",
         "operador": "ViaMobilidade (Motiva)",
-        "lida_em": "2026-12-19T12:49:30.000Z"
+        "lida_em": "2026-12-19T13:02:30.000Z"
       },
       {
         "numero": "17",
@@ -1284,14 +1284,22 @@
         "cor": "#D58405",
         "nivel": "alerta",
         "operador": "Metrô de São Paulo",
-        "lida_em": "2026-12-19T12:46:30.000Z"
+        "lida_em": "2026-12-19T13:00:19.000Z"
       }
     ],
     "alertas": 1
   },
   "reprovadas": {
-    "total": 73,
+    "total": 74,
     "itens": [
+      {
+        "em": "2026-12-19T13:01:00.590Z",
+        "fonte": "CIEE",
+        "motivo": "O texto afirmava algo que a fonte oficial não diz",
+        "post": true,
+        "titulo": "Vaga de estágio para ensino médio em Paraisópolis",
+        "categoria": "vagas"
+      },
       {
         "em": "2026-12-19T12:48:27.761Z",
         "fonte": "Agência SP (Governo do Estado)",
@@ -1426,13 +1434,6 @@
         "fonte": "Fonte não registrada",
         "motivo": "Não era da Zona Sul",
         "titulo": "Alagamentos e Zona Sul: bairros sem confirmação e o que se sabe",
-        "categoria": "noticias"
-      },
-      {
-        "em": "2026-12-13T13:52:04.984Z",
-        "fonte": "Agência SP (Governo do Estado)",
-        "motivo": "O texto afirmava algo que a fonte oficial não diz",
-        "titulo": "Dezembro Laranja alerta para câncer de pele no AME Interlagos",
         "categoria": "noticias"
       }
     ]
