@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "gerado_em": "2026-12-19T10:59:47Z",
+  "gerado_em": "2026-12-19T11:09:17Z",
   "intervalo_s": 5,
   "agentes": [
     {
@@ -15,28 +15,28 @@
       "nome": "Lois",
       "estado": "ligado",
       "acao": "Lois escreveu um texto",
-      "em": "2026-12-19T09:10:17Z"
+      "em": "2026-12-19T11:05:49Z"
     },
     {
       "id": "lex",
       "nome": "Lex",
       "estado": "ligado",
-      "acao": "Lex reconferiu a ficha de uma matéria",
-      "em": "2026-12-19T10:58:40Z"
+      "acao": "Lex aprovou uma matéria",
+      "em": "2026-12-19T11:05:55Z"
     },
     {
       "id": "jimmy",
       "nome": "Jimmy",
       "estado": "ligado",
-      "acao": "Jimmy recusou uma foto oficial (fora do padrão)",
-      "em": "2026-12-19T02:57:27Z"
+      "acao": "Jimmy pôs a imagem de uma matéria",
+      "em": "2026-12-19T11:06:27Z"
     },
     {
       "id": "perry",
       "nome": "Perry",
       "estado": "ligado",
       "acao": "Perry montou o site (sem mudança)",
-      "em": "2026-12-19T10:45:02Z"
+      "em": "2026-12-19T10:58:41Z"
     },
     {
       "id": "krypto",
@@ -91,8 +91,8 @@
       "id": "ron",
       "nome": "Ron",
       "estado": "ligado",
-      "acao": "Ron conferiu CIEE (estágio e aprendiz na Zona Sul): nada novo",
-      "em": "2026-12-19T10:18:28Z"
+      "acao": "Ron conferiu CIEE (estágio e aprendiz na Zona Sul): 1 novo",
+      "em": "2026-12-19T11:05:40Z"
     },
     {
       "id": "pete",
@@ -106,7 +106,7 @@
       "nome": "Cat",
       "estado": "ligado",
       "acao": "Cat conferiu Prefeitura de São Paulo (notícias de todas as secretarias): nada novo",
-      "em": "2026-12-19T10:06:09Z"
+      "em": "2026-12-19T11:00:17Z"
     },
     {
       "id": "chloe",
@@ -127,7 +127,7 @@
       "nome": "Natasha",
       "estado": "ligado",
       "acao": "Natasha conferiu Motiva Trilhos (ViaQuatro e ViaMobilidade): nada novo",
-      "em": "2026-12-19T10:49:30Z"
+      "em": "2026-12-19T11:02:30Z"
     },
     {
       "id": "nia",
@@ -138,6 +138,36 @@
     }
   ],
   "eventos": [
+    {
+      "em": "2026-12-19T11:06:27Z",
+      "agente": "jimmy",
+      "texto": "Jimmy pôs a imagem de uma matéria"
+    },
+    {
+      "em": "2026-12-19T11:06:27Z",
+      "agente": "jimmy",
+      "texto": "Jimmy recusou uma foto oficial (fora do padrão)"
+    },
+    {
+      "em": "2026-12-19T11:06:15Z",
+      "agente": "jimmy",
+      "texto": "Jimmy recusou uma foto oficial (fora do padrão)"
+    },
+    {
+      "em": "2026-12-19T11:05:55Z",
+      "agente": "lex",
+      "texto": "Lex aprovou uma matéria"
+    },
+    {
+      "em": "2026-12-19T11:05:49Z",
+      "agente": "lois",
+      "texto": "Lois escreveu um texto"
+    },
+    {
+      "em": "2026-12-19T11:05:40Z",
+      "agente": "ron",
+      "texto": "Ron conferiu CIEE (estágio e aprendiz na Zona Sul): 1 novo"
+    },
     {
       "em": "2026-12-19T10:54:30Z",
       "agente": "kara",
@@ -157,51 +187,21 @@
       "em": "2026-12-19T09:10:22Z",
       "agente": "perry",
       "texto": "Perry publicou 1 matéria"
-    },
-    {
-      "em": "2026-12-19T09:10:21Z",
-      "agente": "lex",
-      "texto": "Lex aprovou uma matéria"
-    },
-    {
-      "em": "2026-12-19T09:10:17Z",
-      "agente": "lois",
-      "texto": "Lois escreveu um texto"
-    },
-    {
-      "em": "2026-12-19T09:10:10Z",
-      "agente": "irons",
-      "texto": "Irons conferiu Metrô de São Paulo (Direto do Metrô e avisos): 1 novo"
-    },
-    {
-      "em": "2026-12-19T08:25:25Z",
-      "agente": "kara",
-      "texto": "Kara não conseguiu ler Fábricas de Cultura (unidades da Zona Sul)"
-    },
-    {
-      "em": "2026-12-19T07:41:30Z",
-      "agente": "kara",
-      "texto": "Kara não conseguiu ler Fábricas de Cultura (unidades da Zona Sul)"
-    },
-    {
-      "em": "2026-12-19T06:52:35Z",
-      "agente": "kara",
-      "texto": "Kara não conseguiu ler Fábricas de Cultura (unidades da Zona Sul)"
     }
   ],
   "hoje": {
-    "coletas": 160,
-    "itens_novos": 1,
-    "textos": 1,
-    "aprovadas": 1,
+    "coletas": 163,
+    "itens_novos": 2,
+    "textos": 2,
+    "aprovadas": 2,
     "devolvidas": 0,
     "reprovadas": 0,
     "publicadas": 1,
     "expiradas": 0,
     "quebras": 0,
     "posts_redes": 0,
-    "custo_ia_usd": 0.0006,
-    "custo_ia_brl": 0,
+    "custo_ia_usd": 0.0081,
+    "custo_ia_brl": 0.04,
     "no_ar": 85
   },
   "ia": {
@@ -346,7 +346,7 @@
       "anuncios": {},
       "siga_instagram": 1
     },
-    "atualizado_em": "2026-12-19T10:59:32Z",
+    "atualizado_em": "2026-12-19T11:08:32Z",
     "estado": "ok",
     "ativos_agora": 0
   },
@@ -388,6 +388,6 @@
       "estado": "aguardando_permissao",
       "codigo": 10
     },
-    "atualizado_em": "2026-12-19T10:51:32Z"
+    "atualizado_em": "2026-12-19T11:06:32Z"
   }
 }
