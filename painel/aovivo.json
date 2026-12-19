@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "gerado_em": "2026-12-19T18:36:27Z",
+  "gerado_em": "2026-12-19T18:47:02Z",
   "intervalo_s": 5,
   "agentes": [
     {
@@ -22,21 +22,21 @@
       "nome": "Lex",
       "estado": "ligado",
       "acao": "Lex reconferiu a ficha de uma matéria",
-      "em": "2026-12-19T18:26:30Z"
+      "em": "2026-12-19T18:39:44Z"
     },
     {
       "id": "jimmy",
       "nome": "Jimmy",
       "estado": "ligado",
       "acao": "Jimmy recusou uma foto oficial (fora do padrão)",
-      "em": "2026-12-19T18:35:20Z"
+      "em": "2026-12-19T18:45:57Z"
     },
     {
       "id": "perry",
       "nome": "Perry",
       "estado": "ligado",
       "acao": "Perry montou o site (sem mudança)",
-      "em": "2026-12-19T18:26:31Z"
+      "em": "2026-12-19T18:35:20Z"
     },
     {
       "id": "krypto",
@@ -64,7 +64,7 @@
       "nome": "Lucy",
       "estado": "ligado",
       "acao": "Lucy conferiu Bibliotecas municipais (Biblioteca Viva): nada novo",
-      "em": "2026-12-19T17:55:29Z"
+      "em": "2026-12-19T18:41:30Z"
     },
     {
       "id": "jonathan",
@@ -78,7 +78,7 @@
       "nome": "Martha",
       "estado": "ligado",
       "acao": "Martha conferiu Fundo Social de SP (Escolas de Qualificação): nada novo",
-      "em": "2026-12-19T17:52:30Z"
+      "em": "2026-12-19T18:40:00Z"
     },
     {
       "id": "steve",
@@ -99,14 +99,14 @@
       "nome": "Pete",
       "estado": "ligado",
       "acao": "Pete conferiu Subprefeituras da Zona Sul (Prefeitura de SP): nada novo",
-      "em": "2026-12-19T17:54:29Z"
+      "em": "2026-12-19T18:46:12Z"
     },
     {
       "id": "cat",
       "nome": "Cat",
       "estado": "ligado",
       "acao": "Cat conferiu Prefeitura de São Paulo (notícias de todas as secretarias): nada novo",
-      "em": "2026-12-19T17:49:05Z"
+      "em": "2026-12-19T18:40:06Z"
     },
     {
       "id": "chloe",
@@ -120,14 +120,14 @@
       "nome": "Irons",
       "estado": "ligado",
       "acao": "Irons conferiu Metrô de São Paulo (Direto do Metrô e avisos): nada novo",
-      "em": "2026-12-19T18:26:30Z"
+      "em": "2026-12-19T18:39:44Z"
     },
     {
       "id": "natasha",
       "nome": "Natasha",
       "estado": "ligado",
       "acao": "Natasha conferiu Motiva Trilhos (ViaQuatro e ViaMobilidade): nada novo",
-      "em": "2026-12-19T18:24:30Z"
+      "em": "2026-12-19T18:38:30Z"
     },
     {
       "id": "nia",
@@ -138,6 +138,11 @@
     }
   ],
   "eventos": [
+    {
+      "em": "2026-12-19T18:45:57Z",
+      "agente": "jimmy",
+      "texto": "Jimmy recusou uma foto oficial (fora do padrão)"
+    },
     {
       "em": "2026-12-19T18:35:20Z",
       "agente": "jimmy",
@@ -182,26 +187,21 @@
       "em": "2026-12-19T14:30:47Z",
       "agente": "jimmy",
       "texto": "Jimmy recusou uma foto oficial (fora do padrão)"
-    },
-    {
-      "em": "2026-12-19T13:59:35Z",
-      "agente": "kara",
-      "texto": "Kara não conseguiu ler Fábricas de Cultura (unidades da Zona Sul)"
     }
   ],
   "hoje": {
-    "coletas": 312,
+    "coletas": 318,
     "itens_novos": 3,
     "textos": 3,
     "aprovadas": 2,
     "devolvidas": 0,
     "reprovadas": 1,
-    "publicadas": 2,
+    "publicadas": 1,
     "expiradas": 0,
     "quebras": 0,
     "posts_redes": 0,
-    "custo_ia_usd": 0.1608,
-    "custo_ia_brl": 0.87,
+    "custo_ia_usd": 0.1628,
+    "custo_ia_brl": 0.88,
     "no_ar": 85
   },
   "ia": {
@@ -346,7 +346,7 @@
       "anuncios": {},
       "siga_instagram": 1
     },
-    "atualizado_em": "2026-12-19T18:35:32Z",
+    "atualizado_em": "2026-12-19T18:46:32Z",
     "estado": "ok",
     "ativos_agora": 0
   },
@@ -388,6 +388,6 @@
       "estado": "aguardando_permissao",
       "codigo": 10
     },
-    "atualizado_em": "2026-12-19T18:21:32Z"
+    "atualizado_em": "2026-12-19T18:36:32Z"
   }
 }
