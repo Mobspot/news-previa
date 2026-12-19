@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "gerado_em": "2026-12-19T15:36:42Z",
+  "gerado_em": "2026-12-19T15:46:47Z",
   "intervalo_s": 5,
   "agentes": [
     {
@@ -22,7 +22,7 @@
       "nome": "Lex",
       "estado": "ligado",
       "acao": "Lex reconferiu a ficha de uma matéria",
-      "em": "2026-12-19T15:28:06Z"
+      "em": "2026-12-19T15:42:30Z"
     },
     {
       "id": "jimmy",
@@ -35,8 +35,8 @@
       "id": "perry",
       "nome": "Perry",
       "estado": "ligado",
-      "acao": "Perry tirou 1 do ar",
-      "em": "2026-12-19T15:25:40Z"
+      "acao": "Perry montou o site (sem mudança)",
+      "em": "2026-12-19T15:35:36Z"
     },
     {
       "id": "krypto",
@@ -57,7 +57,7 @@
       "nome": "Kara",
       "estado": "atrasado",
       "acao": "Kara não conseguiu ler Fábricas de Cultura (unidades da Zona Sul)",
-      "em": "2026-12-19T14:50:21Z"
+      "em": "2026-12-19T15:38:30Z"
     },
     {
       "id": "lucy",
@@ -120,14 +120,14 @@
       "nome": "Irons",
       "estado": "ligado",
       "acao": "Irons conferiu Metrô de São Paulo (Direto do Metrô e avisos): nada novo",
-      "em": "2026-12-19T15:28:06Z"
+      "em": "2026-12-19T15:42:30Z"
     },
     {
       "id": "natasha",
       "nome": "Natasha",
       "estado": "ligado",
       "acao": "Natasha conferiu Motiva Trilhos (ViaQuatro e ViaMobilidade): nada novo",
-      "em": "2026-12-19T15:27:44Z"
+      "em": "2026-12-19T15:42:30Z"
     },
     {
       "id": "nia",
@@ -138,6 +138,11 @@
     }
   ],
   "eventos": [
+    {
+      "em": "2026-12-19T15:38:30Z",
+      "agente": "kara",
+      "texto": "Kara não conseguiu ler Fábricas de Cultura (unidades da Zona Sul)"
+    },
     {
       "em": "2026-12-19T15:25:40Z",
       "agente": "perry",
@@ -182,15 +187,10 @@
       "em": "2026-12-19T12:48:18Z",
       "agente": "lois",
       "texto": "Lois escreveu um texto"
-    },
-    {
-      "em": "2026-12-19T12:48:04Z",
-      "agente": "chloe",
-      "texto": "Chloe conferiu Agência SP (Governo do Estado): 1 novo"
     }
   ],
   "hoje": {
-    "coletas": 255,
+    "coletas": 257,
     "itens_novos": 3,
     "textos": 3,
     "aprovadas": 2,
@@ -346,7 +346,7 @@
       "anuncios": {},
       "siga_instagram": 1
     },
-    "atualizado_em": "2026-12-19T15:36:32Z",
+    "atualizado_em": "2026-12-19T15:46:32Z",
     "estado": "ok",
     "ativos_agora": 0
   },
