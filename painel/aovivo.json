@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "gerado_em": "2026-12-20T03:01:58Z",
+  "gerado_em": "2026-12-20T03:11:23Z",
   "intervalo_s": 5,
   "agentes": [
     {
@@ -35,8 +35,8 @@
       "id": "perry",
       "nome": "Perry",
       "estado": "ligado",
-      "acao": "Perry montou o site (sem mudança)",
-      "em": "2026-12-20T02:37:08Z"
+      "acao": "Perry tirou 3 do ar",
+      "em": "2026-12-20T03:00:51Z"
     },
     {
       "id": "krypto",
@@ -50,7 +50,7 @@
       "nome": "Lana",
       "estado": "ligado",
       "acao": "Lana conferiu CEUs da Prefeitura (SME): nada novo",
-      "em": "2026-12-20T02:27:05Z"
+      "em": "2026-12-20T03:10:18Z"
     },
     {
       "id": "kara",
@@ -71,14 +71,14 @@
       "nome": "Jonathan",
       "estado": "ligado",
       "acao": "Jonathan conferiu Senai SP: nada novo",
-      "em": "2026-12-20T02:12:33Z"
+      "em": "2026-12-20T03:03:33Z"
     },
     {
       "id": "martha",
       "nome": "Martha",
       "estado": "ligado",
       "acao": "Martha conferiu Fundo Social de SP (Escolas de Qualificação): nada novo",
-      "em": "2026-12-20T02:29:30Z"
+      "em": "2026-12-20T03:11:04Z"
     },
     {
       "id": "steve",
@@ -127,7 +127,7 @@
       "nome": "Natasha",
       "estado": "ligado",
       "acao": "Natasha conferiu Motiva Trilhos (ViaQuatro e ViaMobilidade): nada novo",
-      "em": "2026-12-20T02:52:30Z"
+      "em": "2026-12-20T03:05:30Z"
     },
     {
       "id": "nia",
@@ -138,6 +138,11 @@
     }
   ],
   "eventos": [
+    {
+      "em": "2026-12-20T03:00:51Z",
+      "agente": "perry",
+      "texto": "Perry tirou 3 do ar"
+    },
     {
       "em": "2026-12-20T03:00:50Z",
       "agente": "jimmy",
@@ -182,15 +187,10 @@
       "em": "2026-12-20T01:04:59Z",
       "agente": "kara",
       "texto": "Kara não conseguiu ler Fábricas de Cultura (unidades da Zona Sul)"
-    },
-    {
-      "em": "2026-12-20T00:22:45Z",
-      "agente": "kara",
-      "texto": "Kara não conseguiu ler Fábricas de Cultura (unidades da Zona Sul)"
     }
   ],
   "hoje": {
-    "coletas": 0,
+    "coletas": 4,
     "itens_novos": 0,
     "textos": 0,
     "aprovadas": 0,
@@ -202,7 +202,7 @@
     "posts_redes": 0,
     "custo_ia_usd": 0.0019,
     "custo_ia_brl": 0.01,
-    "no_ar": 84
+    "no_ar": 81
   },
   "ia": {
     "ligada": true,
@@ -346,7 +346,7 @@
       "anuncios": {},
       "siga_instagram": 1
     },
-    "atualizado_em": "2026-12-20T03:01:33Z",
+    "atualizado_em": "2026-12-20T03:10:33Z",
     "estado": "ok",
     "ativos_agora": 0
   },
@@ -388,6 +388,6 @@
       "estado": "aguardando_permissao",
       "codigo": 10
     },
-    "atualizado_em": "2026-12-20T02:51:33Z"
+    "atualizado_em": "2026-12-20T03:06:33Z"
   }
 }
