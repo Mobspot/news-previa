@@ -1,11 +1,11 @@
 {
   "v": 1,
-  "gerado_em": "2026-12-20T11:15:31.633Z",
+  "gerado_em": "2026-12-20T11:31:31.877Z",
   "demonstracao": false,
   "local": true,
-  "monitor_atualizado_em": "2026-12-20T11:14:30Z",
+  "monitor_atualizado_em": "2026-12-20T11:24:39Z",
   "monitor_atrasado": false,
-  "ultima_coleta": "2026-12-20T11:13:09.000Z",
+  "ultima_coleta": "2026-12-20T11:21:30.000Z",
   "robos": [
     {
       "id": "ceu-sme",
@@ -68,7 +68,7 @@
       "nome": "CIEE (estágio e aprendiz na Zona Sul)",
       "estado": "ok",
       "sinal": null,
-      "ultima_coleta": "2026-12-20T10:40:50.000Z"
+      "ultima_coleta": "2026-12-20T11:21:30.000Z"
     },
     {
       "id": "prefeitura-sp",
@@ -89,7 +89,7 @@
       "nome": "Motiva Trilhos (ViaQuatro e ViaMobilidade)",
       "estado": "ok",
       "sinal": null,
-      "ultima_coleta": "2026-12-20T11:04:30.000Z"
+      "ultima_coleta": "2026-12-20T11:16:55.000Z"
     }
   ],
   "capturados_hoje": 0,
@@ -523,7 +523,7 @@
       "chefe": "sam",
       "descricao": "Recebe a pauta pelo Telegram, prioriza categorias e bairros, pede ou tira matéria do ar.",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-20T11:14:30.000Z",
+      "ultima_execucao": "2026-12-20T11:30:37.000Z",
       "ultimo_trabalho": "2026-12-15T01:19:43.000Z",
       "limite_min": 10,
       "feitos": [
@@ -547,7 +547,7 @@
       "chefe": "clark",
       "descricao": "Escreve cada matéria a partir do item oficial apurado, sem inventar dado.",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-20T11:13:10.000Z",
+      "ultima_execucao": "2026-12-20T11:30:38.000Z",
       "ultimo_trabalho": "2026-12-19T12:48:18.000Z",
       "limite_min": 20,
       "feitos": [
@@ -575,7 +575,7 @@
       "chefe": "clark",
       "descricao": "Confere a matéria contra a fonte: primeiro por código, depois com IA. Aprova, devolve ou reprova.",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-20T11:13:10.000Z",
+      "ultima_execucao": "2026-12-20T11:30:38.000Z",
       "ultimo_trabalho": "2026-12-20T00:55:35.000Z",
       "limite_min": 20,
       "feitos": [
@@ -607,7 +607,7 @@
       "chefe": "clark",
       "descricao": "Procura a foto oficial ou a foto do local com licença; ilustração só em último caso.",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-20T11:13:10.000Z",
+      "ultima_execucao": "2026-12-20T11:30:38.000Z",
       "ultimo_trabalho": "2026-12-20T03:00:50.000Z",
       "limite_min": 20,
       "feitos": [
@@ -635,13 +635,13 @@
       "chefe": "clark",
       "descricao": "Roda a linha de produção item a item, monta o site e publica.",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-20T11:13:10.000Z",
-      "ultimo_trabalho": "2026-12-20T10:44:06.000Z",
+      "ultima_execucao": "2026-12-20T11:30:38.000Z",
+      "ultimo_trabalho": "2026-12-20T11:15:31.000Z",
       "limite_min": 20,
       "feitos": [
         {
           "rotulo": "voltas da linha",
-          "n": 14327
+          "n": 14335
         },
         {
           "rotulo": "edições com mudança",
@@ -671,8 +671,8 @@
       "chefe": "clark",
       "descricao": "Confere fontes, linha de produção e o próprio sistema a cada poucos minutos; abre o conserto quando algo quebra.",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-20T11:14:30.000Z",
-      "ultimo_trabalho": "2026-12-20T11:14:30.000Z",
+      "ultima_execucao": "2026-12-20T11:24:39.000Z",
+      "ultimo_trabalho": "2026-12-20T11:24:39.000Z",
       "limite_min": 25,
       "feitos": [
         {
@@ -810,13 +810,13 @@
       "fonte_id": "senai-sp",
       "categoria": "cursos",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-20T10:35:37.000Z",
-      "ultimo_trabalho": "2026-12-20T10:35:37.000Z",
+      "ultima_execucao": "2026-12-20T11:24:54.000Z",
+      "ultimo_trabalho": "2026-12-20T11:24:54.000Z",
       "limite_min": 85,
       "feitos": [
         {
           "rotulo": "coletas",
-          "n": 631
+          "n": 632
         },
         {
           "rotulo": "itens novos",
@@ -914,13 +914,13 @@
       "fonte_id": "ciee",
       "categoria": "vagas",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-20T10:40:50.000Z",
-      "ultimo_trabalho": "2026-12-20T10:40:50.000Z",
+      "ultima_execucao": "2026-12-20T11:21:30.000Z",
+      "ultimo_trabalho": "2026-12-20T11:21:30.000Z",
       "limite_min": 85,
       "feitos": [
         {
           "rotulo": "coletas",
-          "n": 614
+          "n": 615
         },
         {
           "rotulo": "itens novos",
@@ -1051,13 +1051,13 @@
       "fonte_id": "metro-sp",
       "categoria": "mobilidade",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-20T11:13:09.000Z",
-      "ultimo_trabalho": "2026-12-20T11:13:09.000Z",
+      "ultima_execucao": "2026-12-20T11:27:06.000Z",
+      "ultimo_trabalho": "2026-12-20T11:27:06.000Z",
       "limite_min": 42,
       "feitos": [
         {
           "rotulo": "coletas",
-          "n": 2123
+          "n": 2124
         },
         {
           "rotulo": "itens novos",
@@ -1086,13 +1086,13 @@
       "fonte_id": "motiva-trilhos",
       "categoria": "mobilidade",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-20T11:04:30.000Z",
-      "ultimo_trabalho": "2026-12-20T11:04:30.000Z",
+      "ultima_execucao": "2026-12-20T11:31:30.000Z",
+      "ultimo_trabalho": "2026-12-20T11:31:30.000Z",
       "limite_min": 42,
       "feitos": [
         {
           "rotulo": "coletas",
-          "n": 2124
+          "n": 2126
         },
         {
           "rotulo": "itens novos",
@@ -1117,7 +1117,7 @@
       "tipo": "ia",
       "chefe": "clark",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-20T11:10:34.000Z",
+      "ultima_execucao": "2026-12-20T11:26:32.000Z",
       "ultimo_trabalho": "2026-12-18T10:32:34.000Z",
       "limite_min": 25,
       "feitos": [
@@ -1162,7 +1162,7 @@
     "brl": 31.4743,
     "chamadas": 1674
   },
-  "agentes_gerado_em": "2026-12-20T11:15:31.000Z",
+  "agentes_gerado_em": "2026-12-20T11:31:31.000Z",
   "cambio_brl_por_usd": 5.4,
   "funcoes": [
     {
@@ -1240,7 +1240,7 @@
     }
   ],
   "mobilidade": {
-    "atualizado_em": "2026-12-20T11:04:30.000Z",
+    "atualizado_em": "2026-12-20T11:27:06.000Z",
     "linhas": [
       {
         "numero": "1",
@@ -1250,7 +1250,7 @@
         "cor": "#0455A1",
         "nivel": "normal",
         "operador": "Metrô de São Paulo",
-        "lida_em": "2026-12-20T11:13:09.000Z"
+        "lida_em": "2026-12-20T11:27:06.000Z"
       },
       {
         "numero": "2",
@@ -1260,7 +1260,7 @@
         "cor": "#007E5E",
         "nivel": "normal",
         "operador": "Metrô de São Paulo",
-        "lida_em": "2026-12-20T11:13:09.000Z"
+        "lida_em": "2026-12-20T11:27:06.000Z"
       },
       {
         "numero": "4",
@@ -1270,7 +1270,7 @@
         "cor": "#FCC540",
         "nivel": "normal",
         "operador": "ViaQuatro (Motiva)",
-        "lida_em": "2026-12-20T11:04:30.000Z"
+        "lida_em": "2026-12-20T11:31:30.000Z"
       },
       {
         "numero": "5",
@@ -1280,17 +1280,17 @@
         "cor": "#9B3894",
         "nivel": "normal",
         "operador": "ViaMobilidade (Motiva)",
-        "lida_em": "2026-12-20T11:04:30.000Z"
+        "lida_em": "2026-12-20T11:31:30.000Z"
       },
       {
         "numero": "9",
         "nome": "Esmeralda",
-        "status": "Operação Normal",
-        "descricao": null,
+        "status": "Atividade Programada",
+        "descricao": "Devido à atividade de manutenção programada na região de Osasco, os trens da linha 9-Esmeralda estão circulando entre as estações Varginha e Presidente Altino.",
         "cor": "#01A9A7",
-        "nivel": "normal",
+        "nivel": "atencao",
         "operador": "ViaMobilidade (Motiva)",
-        "lida_em": "2026-12-20T11:04:30.000Z"
+        "lida_em": "2026-12-20T11:31:30.000Z"
       },
       {
         "numero": "17",
@@ -1300,7 +1300,7 @@
         "cor": "#D58405",
         "nivel": "encerrada",
         "operador": "Metrô de São Paulo",
-        "lida_em": "2026-12-20T11:13:09.000Z"
+        "lida_em": "2026-12-20T11:27:06.000Z"
       }
     ],
     "alertas": 0
