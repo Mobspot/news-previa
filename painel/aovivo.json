@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "gerado_em": "2026-12-20T00:56:43Z",
+  "gerado_em": "2026-12-20T01:10:38Z",
   "intervalo_s": 5,
   "agentes": [
     {
@@ -36,35 +36,35 @@
       "nome": "Perry",
       "estado": "ligado",
       "acao": "Perry montou o site (sem mudança)",
-      "em": "2026-12-20T00:41:31Z"
+      "em": "2026-12-20T00:55:37Z"
     },
     {
       "id": "krypto",
       "nome": "Krypto",
       "estado": "ligado",
-      "acao": "Krypto: Metrô de São Paulo (Direto do Metrô e avisos) voltou ao normal",
-      "em": "2026-12-18T04:35:43Z"
+      "acao": "Krypto abriu um conserto: CEJAM (processos seletivos na Zona Sul)",
+      "em": "2026-12-20T01:07:18Z"
     },
     {
       "id": "lana",
       "nome": "Lana",
       "estado": "ligado",
       "acao": "Lana conferiu CEUs da Prefeitura (SME): nada novo",
-      "em": "2026-12-20T00:03:06Z"
+      "em": "2026-12-20T00:57:14Z"
     },
     {
       "id": "kara",
       "nome": "Kara",
       "estado": "atrasado",
       "acao": "Kara não conseguiu ler Fábricas de Cultura (unidades da Zona Sul)",
-      "em": "2026-12-20T00:22:45Z"
+      "em": "2026-12-20T01:04:59Z"
     },
     {
       "id": "lucy",
       "nome": "Lucy",
       "estado": "ligado",
       "acao": "Lucy conferiu Bibliotecas municipais (Biblioteca Viva): nada novo",
-      "em": "2026-12-20T00:14:35Z"
+      "em": "2026-12-20T01:06:30Z"
     },
     {
       "id": "jonathan",
@@ -84,8 +84,8 @@
       "id": "steve",
       "nome": "Steve",
       "estado": "ligado",
-      "acao": "Steve conferiu CEJAM (processos seletivos na Zona Sul): nada novo",
-      "em": "2026-12-20T00:20:04Z"
+      "acao": "Steve não conseguiu ler CEJAM (processos seletivos na Zona Sul)",
+      "em": "2026-12-20T01:05:15Z"
     },
     {
       "id": "ron",
@@ -106,28 +106,28 @@
       "nome": "Cat",
       "estado": "ligado",
       "acao": "Cat conferiu Prefeitura de São Paulo (notícias de todas as secretarias): nada novo",
-      "em": "2026-12-20T00:13:07Z"
+      "em": "2026-12-20T01:05:14Z"
     },
     {
       "id": "chloe",
       "nome": "Chloe",
       "estado": "ligado",
       "acao": "Chloe conferiu Agência SP (Governo do Estado): nada novo",
-      "em": "2026-12-20T00:21:36Z"
+      "em": "2026-12-20T01:05:48Z"
     },
     {
       "id": "irons",
       "nome": "Irons",
       "estado": "ligado",
       "acao": "Irons conferiu Metrô de São Paulo (Direto do Metrô e avisos): nada novo",
-      "em": "2026-12-20T00:55:35Z"
+      "em": "2026-12-20T01:09:30Z"
     },
     {
       "id": "natasha",
       "nome": "Natasha",
       "estado": "ligado",
       "acao": "Natasha conferiu Motiva Trilhos (ViaQuatro e ViaMobilidade): nada novo",
-      "em": "2026-12-20T00:51:30Z"
+      "em": "2026-12-20T01:04:30Z"
     },
     {
       "id": "nia",
@@ -138,6 +138,21 @@
     }
   ],
   "eventos": [
+    {
+      "em": "2026-12-20T01:07:18Z",
+      "agente": "krypto",
+      "texto": "Krypto abriu um conserto: CEJAM (processos seletivos na Zona Sul)"
+    },
+    {
+      "em": "2026-12-20T01:05:15Z",
+      "agente": "steve",
+      "texto": "Steve não conseguiu ler CEJAM (processos seletivos na Zona Sul)"
+    },
+    {
+      "em": "2026-12-20T01:04:59Z",
+      "agente": "kara",
+      "texto": "Kara não conseguiu ler Fábricas de Cultura (unidades da Zona Sul)"
+    },
     {
       "em": "2026-12-20T00:22:45Z",
       "agente": "kara",
@@ -172,25 +187,10 @@
       "em": "2026-12-19T21:16:35Z",
       "agente": "kara",
       "texto": "Kara não conseguiu ler Fábricas de Cultura (unidades da Zona Sul)"
-    },
-    {
-      "em": "2026-12-19T20:35:30Z",
-      "agente": "kara",
-      "texto": "Kara não conseguiu ler Fábricas de Cultura (unidades da Zona Sul)"
-    },
-    {
-      "em": "2026-12-19T19:55:56Z",
-      "agente": "jimmy",
-      "texto": "Jimmy recusou uma foto oficial (fora do padrão)"
-    },
-    {
-      "em": "2026-12-19T19:40:57Z",
-      "agente": "jimmy",
-      "texto": "Jimmy recusou uma foto oficial (fora do padrão)"
     }
   ],
   "hoje": {
-    "coletas": 441,
+    "coletas": 447,
     "itens_novos": 3,
     "textos": 3,
     "aprovadas": 2,
@@ -198,7 +198,7 @@
     "reprovadas": 1,
     "publicadas": 0,
     "expiradas": 0,
-    "quebras": 0,
+    "quebras": 1,
     "posts_redes": 0,
     "custo_ia_usd": 0.1895,
     "custo_ia_brl": 1.02,
@@ -346,7 +346,7 @@
       "anuncios": {},
       "siga_instagram": 1
     },
-    "atualizado_em": "2026-12-20T00:56:33Z",
+    "atualizado_em": "2026-12-20T01:10:33Z",
     "estado": "ok",
     "ativos_agora": 0
   },
@@ -388,6 +388,6 @@
       "estado": "aguardando_permissao",
       "codigo": 10
     },
-    "atualizado_em": "2026-12-20T00:51:33Z"
+    "atualizado_em": "2026-12-20T01:06:33Z"
   }
 }
