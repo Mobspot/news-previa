@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "gerado_em": "2026-12-21T17:10:25Z",
+  "gerado_em": "2026-12-21T17:39:55Z",
   "intervalo_s": 5,
   "agentes": [
     {
@@ -28,15 +28,15 @@
       "id": "jimmy",
       "nome": "Jimmy",
       "estado": "ligado",
-      "acao": "Jimmy pôs a imagem de uma matéria",
-      "em": "2026-12-21T16:13:27Z"
+      "acao": "Jimmy recusou uma foto oficial (fora do padrão)",
+      "em": "2026-12-21T17:38:46Z"
     },
     {
       "id": "perry",
       "nome": "Perry",
       "estado": "ligado",
-      "acao": "Perry tirou 1 do ar",
-      "em": "2026-12-21T16:40:32Z"
+      "acao": "Perry publicou 1 matéria",
+      "em": "2026-12-21T17:09:22Z"
     },
     {
       "id": "krypto",
@@ -57,28 +57,28 @@
       "nome": "Kara",
       "estado": "atrasado",
       "acao": "Kara não conseguiu ler Fábricas de Cultura (unidades da Zona Sul)",
-      "em": "2026-12-21T16:50:30Z"
+      "em": "2026-12-21T17:34:30Z"
     },
     {
       "id": "lucy",
       "nome": "Lucy",
       "estado": "ligado",
       "acao": "Lucy conferiu Bibliotecas municipais (Biblioteca Viva): nada novo",
-      "em": "2026-12-21T16:38:30Z"
+      "em": "2026-12-21T17:20:30Z"
     },
     {
       "id": "jonathan",
       "nome": "Jonathan",
       "estado": "ligado",
       "acao": "Jonathan conferiu Senai SP: nada novo",
-      "em": "2026-12-21T16:47:08Z"
+      "em": "2026-12-21T17:29:37Z"
     },
     {
       "id": "martha",
       "nome": "Martha",
       "estado": "ligado",
       "acao": "Martha conferiu Fundo Social de SP (Escolas de Qualificação): nada novo",
-      "em": "2026-12-21T16:24:30Z"
+      "em": "2026-12-21T17:14:31Z"
     },
     {
       "id": "steve",
@@ -92,7 +92,7 @@
       "nome": "Ron",
       "estado": "ligado",
       "acao": "Ron conferiu CIEE (estágio e aprendiz na Zona Sul): nada novo",
-      "em": "2026-12-21T16:54:30Z"
+      "em": "2026-12-21T17:38:30Z"
     },
     {
       "id": "pete",
@@ -120,14 +120,14 @@
       "nome": "Irons",
       "estado": "ligado",
       "acao": "Irons conferiu Metrô de São Paulo (Direto do Metrô e avisos): nada novo",
-      "em": "2026-12-21T16:59:35Z"
+      "em": "2026-12-21T17:38:35Z"
     },
     {
       "id": "natasha",
       "nome": "Natasha",
       "estado": "ligado",
       "acao": "Natasha conferiu Motiva Trilhos (ViaQuatro e ViaMobilidade): nada novo",
-      "em": "2026-12-21T16:59:30Z"
+      "em": "2026-12-21T17:39:03Z"
     },
     {
       "id": "nia",
@@ -138,6 +138,21 @@
     }
   ],
   "eventos": [
+    {
+      "em": "2026-12-21T17:38:46Z",
+      "agente": "jimmy",
+      "texto": "Jimmy recusou uma foto oficial (fora do padrão)"
+    },
+    {
+      "em": "2026-12-21T17:34:30Z",
+      "agente": "kara",
+      "texto": "Kara não conseguiu ler Fábricas de Cultura (unidades da Zona Sul)"
+    },
+    {
+      "em": "2026-12-21T17:09:22Z",
+      "agente": "perry",
+      "texto": "Perry publicou 1 matéria"
+    },
     {
       "em": "2026-12-21T17:09:17Z",
       "agente": "lex",
@@ -172,37 +187,22 @@
       "em": "2026-12-21T16:13:28Z",
       "agente": "perry",
       "texto": "Perry publicou 2 matérias"
-    },
-    {
-      "em": "2026-12-21T16:13:27Z",
-      "agente": "jimmy",
-      "texto": "Jimmy pôs a imagem de uma matéria"
-    },
-    {
-      "em": "2026-12-21T16:13:10Z",
-      "agente": "jimmy",
-      "texto": "Jimmy recusou uma foto oficial (fora do padrão)"
-    },
-    {
-      "em": "2026-12-21T16:12:54Z",
-      "agente": "lex",
-      "texto": "Lex aprovou uma matéria"
     }
   ],
   "hoje": {
-    "coletas": 288,
+    "coletas": 298,
     "itens_novos": 8,
     "textos": 10,
     "aprovadas": 8,
     "devolvidas": 2,
     "reprovadas": 0,
-    "publicadas": 7,
+    "publicadas": 8,
     "expiradas": 0,
     "quebras": 0,
     "posts_redes": 1,
-    "custo_ia_usd": 0.0922,
-    "custo_ia_brl": 0.5,
-    "no_ar": 80
+    "custo_ia_usd": 0.0946,
+    "custo_ia_brl": 0.51,
+    "no_ar": 81
   },
   "ia": {
     "ligada": true,
@@ -346,7 +346,7 @@
       "anuncios": {},
       "siga_instagram": 1
     },
-    "atualizado_em": "2026-12-21T17:09:35Z",
+    "atualizado_em": "2026-12-21T17:39:35Z",
     "estado": "ok",
     "ativos_agora": 0
   },
@@ -388,6 +388,6 @@
       "estado": "aguardando_permissao",
       "codigo": 10
     },
-    "atualizado_em": "2026-12-21T17:06:35Z"
+    "atualizado_em": "2026-12-21T17:36:35Z"
   }
 }
