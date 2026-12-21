@@ -1,11 +1,11 @@
 {
   "v": 1,
-  "gerado_em": "2026-12-21T14:20:31.742Z",
+  "gerado_em": "2026-12-21T14:29:07.226Z",
   "demonstracao": false,
   "local": true,
-  "monitor_atualizado_em": "2026-12-21T14:14:30Z",
+  "monitor_atualizado_em": "2026-12-21T14:24:30Z",
   "monitor_atrasado": false,
-  "ultima_coleta": "2026-12-21T14:07:30.000Z",
+  "ultima_coleta": "2026-12-21T14:20:43.000Z",
   "robos": [
     {
       "id": "ceu-sme",
@@ -19,7 +19,7 @@
       "nome": "Bibliotecas municipais (Biblioteca Viva)",
       "estado": "quebrado",
       "sinal": "silencio",
-      "ultima_coleta": "2026-12-21T13:31:48.000Z"
+      "ultima_coleta": "2026-12-21T14:15:21.000Z"
     },
     {
       "id": "senai-sp",
@@ -82,14 +82,14 @@
       "nome": "Metrô de São Paulo (Direto do Metrô e avisos)",
       "estado": "ok",
       "sinal": null,
-      "ultima_coleta": "2026-12-21T14:07:30.000Z"
+      "ultima_coleta": "2026-12-21T14:20:43.000Z"
     },
     {
       "id": "motiva-trilhos",
       "nome": "Motiva Trilhos (ViaQuatro e ViaMobilidade)",
       "estado": "ok",
       "sinal": null,
-      "ultima_coleta": "2026-12-21T14:06:30.000Z"
+      "ultima_coleta": "2026-12-21T14:20:30.000Z"
     }
   ],
   "capturados_hoje": 3,
@@ -366,6 +366,13 @@
   "previa_publica": true,
   "acoes": [
     {
+      "em": "2026-12-21T14:20:31.742Z",
+      "acao": "publicou",
+      "fonte": "Publicador do portal",
+      "quantidade": 1,
+      "agente": "Perry"
+    },
+    {
       "em": "2026-12-21T14:09:38.776Z",
       "acao": "aprovou",
       "fonte": "Revisão",
@@ -494,13 +501,6 @@
       "fonte": "Publicador do portal",
       "quantidade": 3,
       "agente": "Perry"
-    },
-    {
-      "em": "2026-12-20T01:30:44.740Z",
-      "acao": "expirou",
-      "fonte": "Publicador do portal",
-      "quantidade": 1,
-      "agente": "Perry"
     }
   ],
   "custo": {
@@ -528,7 +528,7 @@
       "chefe": "sam",
       "descricao": "Recebe a pauta pelo Telegram, prioriza categorias e bairros, pede ou tira matéria do ar.",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-21T14:19:30.000Z",
+      "ultima_execucao": "2026-12-21T14:27:06.000Z",
       "ultimo_trabalho": "2026-12-15T01:19:43.000Z",
       "limite_min": 10,
       "feitos": [
@@ -552,7 +552,7 @@
       "chefe": "clark",
       "descricao": "Escreve cada matéria a partir do item oficial apurado, sem inventar dado.",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-21T14:15:34.000Z",
+      "ultima_execucao": "2026-12-21T14:25:33.000Z",
       "ultimo_trabalho": "2026-12-21T14:09:35.000Z",
       "limite_min": 20,
       "feitos": [
@@ -580,8 +580,8 @@
       "chefe": "clark",
       "descricao": "Confere a matéria contra a fonte: primeiro por código, depois com IA. Aprova, devolve ou reprova.",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-21T14:15:34.000Z",
-      "ultimo_trabalho": "2026-12-21T14:09:38.000Z",
+      "ultima_execucao": "2026-12-21T14:25:33.000Z",
+      "ultimo_trabalho": "2026-12-21T14:25:30.000Z",
       "limite_min": 20,
       "feitos": [
         {
@@ -612,7 +612,7 @@
       "chefe": "clark",
       "descricao": "Procura a foto oficial ou a foto do local com licença; ilustração só em último caso.",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-21T14:15:34.000Z",
+      "ultima_execucao": "2026-12-21T14:25:33.000Z",
       "ultimo_trabalho": "2026-12-21T03:02:26.000Z",
       "limite_min": 20,
       "feitos": [
@@ -640,25 +640,25 @@
       "chefe": "clark",
       "descricao": "Roda a linha de produção item a item, monta o site e publica.",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-21T14:15:34.000Z",
-      "ultimo_trabalho": "2026-12-21T14:08:06.000Z",
+      "ultima_execucao": "2026-12-21T14:25:33.000Z",
+      "ultimo_trabalho": "2026-12-21T14:20:31.000Z",
       "limite_min": 20,
       "feitos": [
         {
           "rotulo": "voltas da linha",
-          "n": 15122
+          "n": 15125
         },
         {
           "rotulo": "edições com mudança",
-          "n": 196
+          "n": 197
         },
         {
           "rotulo": "entraram no ar",
-          "n": 219
+          "n": 220
         },
         {
           "rotulo": "no ar agora",
-          "n": 79
+          "n": 80
         }
       ],
       "custo": {
@@ -676,8 +676,8 @@
       "chefe": "clark",
       "descricao": "Confere fontes, linha de produção e o próprio sistema a cada poucos minutos; abre o conserto quando algo quebra.",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-21T14:14:30.000Z",
-      "ultimo_trabalho": "2026-12-21T14:14:30.000Z",
+      "ultima_execucao": "2026-12-21T14:24:30.000Z",
+      "ultimo_trabalho": "2026-12-21T14:24:30.000Z",
       "limite_min": 25,
       "feitos": [
         {
@@ -815,13 +815,13 @@
       "fonte_id": "senai-sp",
       "categoria": "cursos",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-21T13:36:51.000Z",
-      "ultimo_trabalho": "2026-12-21T13:36:51.000Z",
+      "ultima_execucao": "2026-12-21T14:25:32.000Z",
+      "ultimo_trabalho": "2026-12-21T14:25:32.000Z",
       "limite_min": 85,
       "feitos": [
         {
           "rotulo": "coletas",
-          "n": 666
+          "n": 667
         },
         {
           "rotulo": "itens novos",
@@ -985,13 +985,13 @@
       "fonte_id": "prefeitura-sp",
       "categoria": "servicos",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-21T13:45:05.000Z",
-      "ultimo_trabalho": "2026-12-21T13:45:05.000Z",
+      "ultima_execucao": "2026-12-21T14:29:05.000Z",
+      "ultimo_trabalho": "2026-12-21T14:29:05.000Z",
       "limite_min": 85,
       "feitos": [
         {
           "rotulo": "coletas",
-          "n": 647
+          "n": 648
         },
         {
           "rotulo": "itens novos",
@@ -1054,13 +1054,13 @@
       "fonte_id": "metro-sp",
       "categoria": "mobilidade",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-21T14:07:30.000Z",
-      "ultimo_trabalho": "2026-12-21T14:07:30.000Z",
+      "ultima_execucao": "2026-12-21T14:20:43.000Z",
+      "ultimo_trabalho": "2026-12-21T14:20:43.000Z",
       "limite_min": 42,
       "feitos": [
         {
           "rotulo": "coletas",
-          "n": 2244
+          "n": 2245
         },
         {
           "rotulo": "itens novos",
@@ -1120,7 +1120,7 @@
       "tipo": "ia",
       "chefe": "clark",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-21T14:16:32.000Z",
+      "ultima_execucao": "2026-12-21T14:24:32.000Z",
       "ultimo_trabalho": "2026-12-21T10:32:49.000Z",
       "limite_min": 25,
       "feitos": [
@@ -1165,7 +1165,7 @@
     "brl": 32.0999,
     "chamadas": 1703
   },
-  "agentes_gerado_em": "2026-12-21T14:20:31.000Z",
+  "agentes_gerado_em": "2026-12-21T14:29:06.000Z",
   "cambio_brl_por_usd": 5.4,
   "funcoes": [
     {
@@ -1243,7 +1243,7 @@
     }
   ],
   "mobilidade": {
-    "atualizado_em": "2026-12-21T14:07:30.000Z",
+    "atualizado_em": "2026-12-21T14:20:30.000Z",
     "linhas": [
       {
         "numero": "1",
@@ -1253,17 +1253,17 @@
         "cor": "#0455A1",
         "nivel": "alerta",
         "operador": "Metrô de São Paulo",
-        "lida_em": "2026-12-21T14:07:30.000Z"
+        "lida_em": "2026-12-21T14:20:38.000Z"
       },
       {
         "numero": "2",
         "nome": "Verde",
         "status": "Velocidade Reduzida",
-        "descricao": "Circulação com velocidade reduzida devido à Presença de pessoa na via na estação PARAÍSO, previsão de normalização às 11:13.",
+        "descricao": "Circulação com velocidade reduzida devido à Presença de pessoa na via na estação PARAÍSO, previsão de normalização às 11:20.",
         "cor": "#007E5E",
         "nivel": "alerta",
         "operador": "Metrô de São Paulo",
-        "lida_em": "2026-12-21T14:07:30.000Z"
+        "lida_em": "2026-12-21T14:20:38.000Z"
       },
       {
         "numero": "4",
@@ -1303,7 +1303,7 @@
         "cor": "#D58405",
         "nivel": "especial",
         "operador": "Metrô de São Paulo",
-        "lida_em": "2026-12-21T14:07:30.000Z"
+        "lida_em": "2026-12-21T14:20:38.000Z"
       }
     ],
     "alertas": 2
