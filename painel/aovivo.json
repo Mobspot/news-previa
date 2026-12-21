@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "gerado_em": "2026-12-21T20:59:41Z",
+  "gerado_em": "2026-12-21T21:11:31Z",
   "intervalo_s": 5,
   "agentes": [
     {
@@ -15,14 +15,14 @@
       "nome": "Lois",
       "estado": "ligado",
       "acao": "Lois escreveu um texto",
-      "em": "2026-12-21T20:23:59Z"
+      "em": "2026-12-21T21:00:47Z"
     },
     {
       "id": "lex",
       "nome": "Lex",
       "estado": "ligado",
       "acao": "Lex aprovou uma matéria",
-      "em": "2026-12-21T20:24:03Z"
+      "em": "2026-12-21T21:00:54Z"
     },
     {
       "id": "jimmy",
@@ -35,8 +35,8 @@
       "id": "perry",
       "nome": "Perry",
       "estado": "ligado",
-      "acao": "Perry publicou 1 matéria",
-      "em": "2026-12-21T20:24:27Z"
+      "acao": "Perry montou o site (sem mudança)",
+      "em": "2026-12-21T20:58:34Z"
     },
     {
       "id": "krypto",
@@ -64,7 +64,7 @@
       "nome": "Lucy",
       "estado": "ligado",
       "acao": "Lucy conferiu Bibliotecas municipais (Biblioteca Viva): nada novo",
-      "em": "2026-12-21T20:19:30Z"
+      "em": "2026-12-21T21:05:42Z"
     },
     {
       "id": "jonathan",
@@ -84,15 +84,15 @@
       "id": "steve",
       "nome": "Steve",
       "estado": "ligado",
-      "acao": "Steve conferiu CEJAM (processos seletivos na Zona Sul): nada novo",
-      "em": "2026-12-21T20:15:30Z"
+      "acao": "Steve conferiu CEJAM (processos seletivos na Zona Sul): 1 novo",
+      "em": "2026-12-21T21:00:39Z"
     },
     {
       "id": "ron",
       "nome": "Ron",
       "estado": "ligado",
       "acao": "Ron conferiu CIEE (estágio e aprendiz na Zona Sul): nada novo",
-      "em": "2026-12-21T20:17:16Z"
+      "em": "2026-12-21T21:10:26Z"
     },
     {
       "id": "pete",
@@ -106,28 +106,28 @@
       "nome": "Cat",
       "estado": "ligado",
       "acao": "Cat conferiu Prefeitura de São Paulo (notícias de todas as secretarias): nada novo",
-      "em": "2026-12-21T20:10:05Z"
+      "em": "2026-12-21T21:03:05Z"
     },
     {
       "id": "chloe",
       "nome": "Chloe",
       "estado": "ligado",
-      "acao": "Chloe conferiu Agência SP (Governo do Estado): 1 novo",
-      "em": "2026-12-21T20:23:39Z"
+      "acao": "Chloe conferiu Agência SP (Governo do Estado): nada novo",
+      "em": "2026-12-21T21:11:00Z"
     },
     {
       "id": "irons",
       "nome": "Irons",
       "estado": "ligado",
       "acao": "Irons conferiu Metrô de São Paulo (Direto do Metrô e avisos): nada novo",
-      "em": "2026-12-21T20:46:09Z"
+      "em": "2026-12-21T20:59:50Z"
     },
     {
       "id": "natasha",
       "nome": "Natasha",
       "estado": "ligado",
       "acao": "Natasha conferiu Motiva Trilhos (ViaQuatro e ViaMobilidade): nada novo",
-      "em": "2026-12-21T20:47:06Z"
+      "em": "2026-12-21T20:59:57Z"
     },
     {
       "id": "nia",
@@ -138,6 +138,21 @@
     }
   ],
   "eventos": [
+    {
+      "em": "2026-12-21T21:00:54Z",
+      "agente": "lex",
+      "texto": "Lex aprovou uma matéria"
+    },
+    {
+      "em": "2026-12-21T21:00:47Z",
+      "agente": "lois",
+      "texto": "Lois escreveu um texto"
+    },
+    {
+      "em": "2026-12-21T21:00:39Z",
+      "agente": "steve",
+      "texto": "Steve conferiu CEJAM (processos seletivos na Zona Sul): 1 novo"
+    },
     {
       "em": "2026-12-21T20:51:35Z",
       "agente": "kara",
@@ -172,36 +187,21 @@
       "em": "2026-12-21T20:23:59Z",
       "agente": "lois",
       "texto": "Lois escreveu um texto"
-    },
-    {
-      "em": "2026-12-21T20:23:53Z",
-      "agente": "lex",
-      "texto": "Lex devolveu um texto para reescrita"
-    },
-    {
-      "em": "2026-12-21T20:23:48Z",
-      "agente": "lois",
-      "texto": "Lois escreveu um texto"
-    },
-    {
-      "em": "2026-12-21T20:23:39Z",
-      "agente": "chloe",
-      "texto": "Chloe conferiu Agência SP (Governo do Estado): 1 novo"
     }
   ],
   "hoje": {
-    "coletas": 362,
-    "itens_novos": 9,
-    "textos": 12,
-    "aprovadas": 9,
+    "coletas": 369,
+    "itens_novos": 10,
+    "textos": 13,
+    "aprovadas": 10,
     "devolvidas": 3,
     "reprovadas": 0,
     "publicadas": 9,
     "expiradas": 0,
     "quebras": 0,
     "posts_redes": 1,
-    "custo_ia_usd": 0.1305,
-    "custo_ia_brl": 0.7,
+    "custo_ia_usd": 0.1315,
+    "custo_ia_brl": 0.71,
     "no_ar": 82
   },
   "ia": {
@@ -346,7 +346,7 @@
       "anuncios": {},
       "siga_instagram": 1
     },
-    "atualizado_em": "2026-12-21T20:59:36Z",
+    "atualizado_em": "2026-12-21T21:10:36Z",
     "estado": "ok",
     "ativos_agora": 0
   },
@@ -388,6 +388,6 @@
       "estado": "aguardando_permissao",
       "codigo": 10
     },
-    "atualizado_em": "2026-12-21T20:51:36Z"
+    "atualizado_em": "2026-12-21T21:06:36Z"
   }
 }
