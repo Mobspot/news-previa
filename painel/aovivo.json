@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "gerado_em": "2026-12-21T15:54:35Z",
+  "gerado_em": "2026-12-21T16:04:50Z",
   "intervalo_s": 5,
   "agentes": [
     {
@@ -15,28 +15,28 @@
       "nome": "Lois",
       "estado": "ligado",
       "acao": "Lois escreveu um texto",
-      "em": "2026-12-21T14:33:45Z"
+      "em": "2026-12-21T16:03:16Z"
     },
     {
       "id": "lex",
       "nome": "Lex",
       "estado": "ligado",
-      "acao": "Lex reconferiu a ficha de uma matéria",
-      "em": "2026-12-21T15:39:30Z"
+      "acao": "Lex aprovou uma matéria",
+      "em": "2026-12-21T16:03:24Z"
     },
     {
       "id": "jimmy",
       "nome": "Jimmy",
       "estado": "ligado",
-      "acao": "Jimmy recusou uma foto oficial (fora do padrão)",
-      "em": "2026-12-21T14:34:05Z"
+      "acao": "Jimmy pôs a imagem de uma matéria",
+      "em": "2026-12-21T16:03:46Z"
     },
     {
       "id": "perry",
       "nome": "Perry",
       "estado": "ligado",
       "acao": "Perry montou o site (sem mudança)",
-      "em": "2026-12-21T15:39:32Z"
+      "em": "2026-12-21T15:53:31Z"
     },
     {
       "id": "krypto",
@@ -57,7 +57,7 @@
       "nome": "Kara",
       "estado": "atrasado",
       "acao": "Kara não conseguiu ler Fábricas de Cultura (unidades da Zona Sul)",
-      "em": "2026-12-21T15:11:30Z"
+      "em": "2026-12-21T16:04:35Z"
     },
     {
       "id": "lucy",
@@ -105,8 +105,8 @@
       "id": "cat",
       "nome": "Cat",
       "estado": "ligado",
-      "acao": "Cat conferiu Prefeitura de São Paulo (notícias de todas as secretarias): nada novo",
-      "em": "2026-12-21T15:10:06Z"
+      "acao": "Cat conferiu Prefeitura de São Paulo (notícias de todas as secretarias): 2 novos",
+      "em": "2026-12-21T16:03:07Z"
     },
     {
       "id": "chloe",
@@ -139,6 +139,31 @@
   ],
   "eventos": [
     {
+      "em": "2026-12-21T16:04:35Z",
+      "agente": "kara",
+      "texto": "Kara não conseguiu ler Fábricas de Cultura (unidades da Zona Sul)"
+    },
+    {
+      "em": "2026-12-21T16:03:46Z",
+      "agente": "jimmy",
+      "texto": "Jimmy pôs a imagem de uma matéria"
+    },
+    {
+      "em": "2026-12-21T16:03:24Z",
+      "agente": "lex",
+      "texto": "Lex aprovou uma matéria"
+    },
+    {
+      "em": "2026-12-21T16:03:16Z",
+      "agente": "lois",
+      "texto": "Lois escreveu um texto"
+    },
+    {
+      "em": "2026-12-21T16:03:07Z",
+      "agente": "cat",
+      "texto": "Cat conferiu Prefeitura de São Paulo (notícias de todas as secretarias): 2 novos"
+    },
+    {
       "em": "2026-12-21T15:11:30Z",
       "agente": "kara",
       "texto": "Kara não conseguiu ler Fábricas de Cultura (unidades da Zona Sul)"
@@ -162,46 +187,21 @@
       "em": "2026-12-21T14:34:05Z",
       "agente": "jimmy",
       "texto": "Jimmy recusou uma foto oficial (fora do padrão)"
-    },
-    {
-      "em": "2026-12-21T14:33:48Z",
-      "agente": "lex",
-      "texto": "Lex aprovou uma matéria"
-    },
-    {
-      "em": "2026-12-21T14:33:45Z",
-      "agente": "lois",
-      "texto": "Lois escreveu um texto"
-    },
-    {
-      "em": "2026-12-21T14:33:40Z",
-      "agente": "lex",
-      "texto": "Lex devolveu um texto para reescrita"
-    },
-    {
-      "em": "2026-12-21T14:33:36Z",
-      "agente": "lois",
-      "texto": "Lois escreveu um texto"
-    },
-    {
-      "em": "2026-12-21T14:33:30Z",
-      "agente": "natasha",
-      "texto": "Natasha conferiu Motiva Trilhos (ViaQuatro e ViaMobilidade): 1 novo"
     }
   ],
   "hoje": {
-    "coletas": 262,
-    "itens_novos": 4,
-    "textos": 5,
-    "aprovadas": 4,
+    "coletas": 263,
+    "itens_novos": 6,
+    "textos": 6,
+    "aprovadas": 5,
     "devolvidas": 1,
     "reprovadas": 0,
     "publicadas": 4,
     "expiradas": 0,
     "quebras": 0,
     "posts_redes": 1,
-    "custo_ia_usd": 0.0795,
-    "custo_ia_brl": 0.43,
+    "custo_ia_usd": 0.0833,
+    "custo_ia_brl": 0.45,
     "no_ar": 79
   },
   "ia": {
@@ -346,7 +346,7 @@
       "anuncios": {},
       "siga_instagram": 1
     },
-    "atualizado_em": "2026-12-21T15:54:35Z",
+    "atualizado_em": "2026-12-21T16:04:35Z",
     "estado": "ok",
     "ativos_agora": 0
   },
