@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "gerado_em": "2026-12-21T00:05:14Z",
+  "gerado_em": "2026-12-21T00:35:19Z",
   "intervalo_s": 5,
   "agentes": [
     {
@@ -15,14 +15,14 @@
       "nome": "Lois",
       "estado": "ligado",
       "acao": "Lois escreveu um texto",
-      "em": "2026-12-19T12:48:18Z"
+      "em": "2026-12-21T00:34:02Z"
     },
     {
       "id": "lex",
       "nome": "Lex",
       "estado": "ligado",
-      "acao": "Lex reconferiu a ficha de uma matéria",
-      "em": "2026-12-20T00:55:35Z"
+      "acao": "Lex aprovou uma matéria",
+      "em": "2026-12-21T00:34:07Z"
     },
     {
       "id": "jimmy",
@@ -36,7 +36,7 @@
       "nome": "Perry",
       "estado": "ligado",
       "acao": "Perry montou o site (sem mudança)",
-      "em": "2026-12-20T23:30:37Z"
+      "em": "2026-12-21T00:04:08Z"
     },
     {
       "id": "krypto",
@@ -50,28 +50,28 @@
       "nome": "Lana",
       "estado": "ligado",
       "acao": "Lana conferiu CEUs da Prefeitura (SME): nada novo",
-      "em": "2026-12-20T23:48:05Z"
+      "em": "2026-12-21T00:30:38Z"
     },
     {
       "id": "kara",
       "nome": "Kara",
       "estado": "atrasado",
       "acao": "Kara não conseguiu ler Fábricas de Cultura (unidades da Zona Sul)",
-      "em": "2026-12-20T23:35:21Z"
+      "em": "2026-12-21T00:18:30Z"
     },
     {
       "id": "lucy",
       "nome": "Lucy",
       "estado": "ligado",
       "acao": "Lucy conferiu Bibliotecas municipais (Biblioteca Viva): nada novo",
-      "em": "2026-12-20T23:15:20Z"
+      "em": "2026-12-21T00:07:30Z"
     },
     {
       "id": "jonathan",
       "nome": "Jonathan",
       "estado": "ligado",
-      "acao": "Jonathan conferiu Senai SP: nada novo",
-      "em": "2026-12-20T23:47:22Z"
+      "acao": "Jonathan conferiu Senai SP: 1 novo",
+      "em": "2026-12-21T00:33:54Z"
     },
     {
       "id": "martha",
@@ -85,7 +85,7 @@
       "nome": "Steve",
       "estado": "ligado",
       "acao": "Steve conferiu CEJAM (processos seletivos na Zona Sul): nada novo",
-      "em": "2026-12-20T23:16:30Z"
+      "em": "2026-12-21T00:06:30Z"
     },
     {
       "id": "ron",
@@ -113,21 +113,21 @@
       "nome": "Chloe",
       "estado": "ligado",
       "acao": "Chloe conferiu Agência SP (Governo do Estado): nada novo",
-      "em": "2026-12-20T23:23:36Z"
+      "em": "2026-12-21T00:08:41Z"
     },
     {
       "id": "irons",
       "nome": "Irons",
       "estado": "ligado",
       "acao": "Irons conferiu Metrô de São Paulo (Direto do Metrô e avisos): nada novo",
-      "em": "2026-12-21T00:04:46Z"
+      "em": "2026-12-21T00:30:49Z"
     },
     {
       "id": "natasha",
       "nome": "Natasha",
       "estado": "ligado",
       "acao": "Natasha conferiu Motiva Trilhos (ViaQuatro e ViaMobilidade): nada novo",
-      "em": "2026-12-21T00:01:30Z"
+      "em": "2026-12-21T00:28:30Z"
     },
     {
       "id": "nia",
@@ -138,6 +138,26 @@
     }
   ],
   "eventos": [
+    {
+      "em": "2026-12-21T00:34:07Z",
+      "agente": "lex",
+      "texto": "Lex aprovou uma matéria"
+    },
+    {
+      "em": "2026-12-21T00:34:02Z",
+      "agente": "lois",
+      "texto": "Lois escreveu um texto"
+    },
+    {
+      "em": "2026-12-21T00:33:54Z",
+      "agente": "jonathan",
+      "texto": "Jonathan conferiu Senai SP: 1 novo"
+    },
+    {
+      "em": "2026-12-21T00:18:30Z",
+      "agente": "kara",
+      "texto": "Kara não conseguiu ler Fábricas de Cultura (unidades da Zona Sul)"
+    },
     {
       "em": "2026-12-20T23:35:21Z",
       "agente": "kara",
@@ -167,41 +187,21 @@
       "em": "2026-12-20T21:05:39Z",
       "agente": "kara",
       "texto": "Kara não conseguiu ler Fábricas de Cultura (unidades da Zona Sul)"
-    },
-    {
-      "em": "2026-12-20T20:20:30Z",
-      "agente": "kara",
-      "texto": "Kara não conseguiu ler Fábricas de Cultura (unidades da Zona Sul)"
-    },
-    {
-      "em": "2026-12-20T19:58:46Z",
-      "agente": "jimmy",
-      "texto": "Jimmy recusou uma foto oficial (fora do padrão)"
-    },
-    {
-      "em": "2026-12-20T19:44:57Z",
-      "agente": "jimmy",
-      "texto": "Jimmy recusou uma foto oficial (fora do padrão)"
-    },
-    {
-      "em": "2026-12-20T19:44:48Z",
-      "agente": "jimmy",
-      "texto": "Jimmy recusou uma foto oficial (fora do padrão)"
     }
   ],
   "hoje": {
-    "coletas": 410,
-    "itens_novos": 0,
-    "textos": 0,
-    "aprovadas": 0,
+    "coletas": 419,
+    "itens_novos": 1,
+    "textos": 1,
+    "aprovadas": 1,
     "devolvidas": 0,
     "reprovadas": 0,
     "publicadas": 0,
     "expiradas": 0,
     "quebras": 0,
     "posts_redes": 0,
-    "custo_ia_usd": 0.0409,
-    "custo_ia_brl": 0.22,
+    "custo_ia_usd": 0.0418,
+    "custo_ia_brl": 0.23,
     "no_ar": 81
   },
   "ia": {
@@ -346,7 +346,7 @@
       "anuncios": {},
       "siga_instagram": 1
     },
-    "atualizado_em": "2026-12-21T00:04:34Z",
+    "atualizado_em": "2026-12-21T00:34:34Z",
     "estado": "ok",
     "ativos_agora": 0
   },
@@ -388,6 +388,6 @@
       "estado": "aguardando_permissao",
       "codigo": 10
     },
-    "atualizado_em": "2026-12-20T23:51:34Z"
+    "atualizado_em": "2026-12-21T00:21:34Z"
   }
 }
