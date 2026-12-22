@@ -1,11 +1,11 @@
 {
   "v": 1,
-  "gerado_em": "2026-12-22T21:57:25.083Z",
+  "gerado_em": "2026-12-22T22:06:10.371Z",
   "demonstracao": false,
   "local": true,
-  "monitor_atualizado_em": "2026-12-22T21:48:31Z",
+  "monitor_atualizado_em": "2026-12-22T21:58:31Z",
   "monitor_atrasado": false,
-  "ultima_coleta": "2026-12-22T21:47:36.000Z",
+  "ultima_coleta": "2026-12-22T21:58:21.000Z",
   "robos": [
     {
       "id": "ceu-sme",
@@ -68,7 +68,7 @@
       "nome": "CIEE (estágio e aprendiz na Zona Sul)",
       "estado": "ok",
       "sinal": null,
-      "ultima_coleta": "2026-12-22T21:04:35.000Z"
+      "ultima_coleta": "2026-12-22T21:50:30.000Z"
     },
     {
       "id": "prefeitura-sp",
@@ -82,14 +82,14 @@
       "nome": "Metrô de São Paulo (Direto do Metrô e avisos)",
       "estado": "ok",
       "sinal": null,
-      "ultima_coleta": "2026-12-22T21:45:21.000Z"
+      "ultima_coleta": "2026-12-22T21:58:21.000Z"
     },
     {
       "id": "motiva-trilhos",
       "nome": "Motiva Trilhos (ViaQuatro e ViaMobilidade)",
       "estado": "ok",
       "sinal": null,
-      "ultima_coleta": "2026-12-22T21:40:49.000Z"
+      "ultima_coleta": "2026-12-22T21:53:30.000Z"
     }
   ],
   "capturados_hoje": 2,
@@ -508,9 +508,9 @@
   ],
   "custo": {
     "periodo": "2026-12",
-    "total_brl": 24.7992,
+    "total_brl": 25.1875,
     "itens_publicados": 170,
-    "por_item_brl": 0.14587764705882353
+    "por_item_brl": 0.14816176470588235
   },
   "agentes": [
     {
@@ -531,7 +531,7 @@
       "chefe": "sam",
       "descricao": "Recebe a pauta pelo Telegram, prioriza categorias e bairros, pede ou tira matéria do ar.",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-22T21:55:39.000Z",
+      "ultima_execucao": "2026-12-22T22:04:30.000Z",
       "ultimo_trabalho": "2026-12-15T01:19:43.000Z",
       "limite_min": 10,
       "feitos": [
@@ -555,7 +555,7 @@
       "chefe": "clark",
       "descricao": "Escreve cada matéria a partir do item oficial apurado, sem inventar dado.",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-22T21:55:40.000Z",
+      "ultima_execucao": "2026-12-22T22:00:31.000Z",
       "ultimo_trabalho": "2026-12-22T17:53:39.000Z",
       "limite_min": 20,
       "feitos": [
@@ -583,7 +583,7 @@
       "chefe": "clark",
       "descricao": "Confere a matéria contra a fonte: primeiro por código, depois com IA. Aprova, devolve ou reprova.",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-22T21:55:40.000Z",
+      "ultima_execucao": "2026-12-22T22:00:31.000Z",
       "ultimo_trabalho": "2026-12-22T17:53:45.000Z",
       "limite_min": 20,
       "feitos": [
@@ -601,9 +601,9 @@
         }
       ],
       "custo": {
-        "usd": 0.159534,
-        "brl": 0.8615,
-        "chamadas": 412
+        "usd": 0.159737,
+        "brl": 0.8626,
+        "chamadas": 413
       }
     },
     {
@@ -615,7 +615,7 @@
       "chefe": "clark",
       "descricao": "Procura a foto oficial ou a foto do local com licença; ilustração só em último caso.",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-22T21:55:40.000Z",
+      "ultima_execucao": "2026-12-22T22:00:31.000Z",
       "ultimo_trabalho": "2026-12-22T21:25:53.000Z",
       "limite_min": 20,
       "feitos": [
@@ -643,13 +643,13 @@
       "chefe": "clark",
       "descricao": "Roda a linha de produção item a item, monta o site e publica.",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-22T21:55:40.000Z",
-      "ultimo_trabalho": "2026-12-22T21:25:59.000Z",
+      "ultima_execucao": "2026-12-22T22:00:31.000Z",
+      "ultimo_trabalho": "2026-12-22T21:57:25.000Z",
       "limite_min": 20,
       "feitos": [
         {
           "rotulo": "voltas da linha",
-          "n": 16001
+          "n": 16004
         },
         {
           "rotulo": "edições com mudança",
@@ -679,8 +679,8 @@
       "chefe": "clark",
       "descricao": "Confere fontes, linha de produção e o próprio sistema a cada poucos minutos; abre o conserto quando algo quebra.",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-22T21:48:31.000Z",
-      "ultimo_trabalho": "2026-12-22T21:48:31.000Z",
+      "ultima_execucao": "2026-12-22T21:58:31.000Z",
+      "ultimo_trabalho": "2026-12-22T21:58:31.000Z",
       "limite_min": 25,
       "feitos": [
         {
@@ -818,13 +818,13 @@
       "fonte_id": "senai-sp",
       "categoria": "cursos",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-22T21:20:51.000Z",
-      "ultimo_trabalho": "2026-12-22T21:20:51.000Z",
+      "ultima_execucao": "2026-12-22T22:00:11.000Z",
+      "ultimo_trabalho": "2026-12-22T22:00:11.000Z",
       "limite_min": 85,
       "feitos": [
         {
           "rotulo": "coletas",
-          "n": 705
+          "n": 706
         },
         {
           "rotulo": "itens novos",
@@ -1057,13 +1057,13 @@
       "fonte_id": "metro-sp",
       "categoria": "mobilidade",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-22T21:45:21.000Z",
-      "ultimo_trabalho": "2026-12-22T21:45:21.000Z",
+      "ultima_execucao": "2026-12-22T21:58:21.000Z",
+      "ultimo_trabalho": "2026-12-22T21:58:21.000Z",
       "limite_min": 42,
       "feitos": [
         {
           "rotulo": "coletas",
-          "n": 2387
+          "n": 2388
         },
         {
           "rotulo": "itens novos",
@@ -1123,7 +1123,7 @@
       "tipo": "ia",
       "chefe": "clark",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-22T21:56:34.000Z",
+      "ultima_execucao": "2026-12-22T22:04:32.000Z",
       "ultimo_trabalho": "2026-12-21T10:32:49.000Z",
       "limite_min": 25,
       "feitos": [
@@ -1133,7 +1133,7 @@
         },
         {
           "rotulo": "posts barrados pelo Lex",
-          "n": 8
+          "n": 9
         },
         {
           "rotulo": "directs respondidos",
@@ -1145,9 +1145,9 @@
         }
       ],
       "custo": {
-        "usd": 0.013768,
-        "brl": 0.0743,
-        "chamadas": 40
+        "usd": 0.014117,
+        "brl": 0.0762,
+        "chamadas": 41
       },
       "ultimo_post": {
         "titulo": "Curso de Mecânico de Climatização começa em 19 de janeiro no Senai Ipiranga",
@@ -1158,17 +1158,17 @@
   ],
   "ia": {
     "ligada": true,
-    "hoje_usd": 0.030475,
+    "hoje_usd": 0.102396,
     "teto_dia_usd": 5,
-    "mes_usd": 4.592436,
+    "mes_usd": 4.664357,
     "teto_mes_usd": 60
   },
   "custo_total": {
-    "usd": 6.107033,
-    "brl": 32.978,
-    "chamadas": 1761
+    "usd": 6.178954,
+    "brl": 33.3664,
+    "chamadas": 1765
   },
-  "agentes_gerado_em": "2026-12-22T21:57:24.000Z",
+  "agentes_gerado_em": "2026-12-22T22:06:09.000Z",
   "cambio_brl_por_usd": 5.4,
   "funcoes": [
     {
@@ -1246,7 +1246,7 @@
     }
   ],
   "mobilidade": {
-    "atualizado_em": "2026-12-22T21:45:21.000Z",
+    "atualizado_em": "2026-12-22T21:53:30.000Z",
     "linhas": [
       {
         "numero": "1",
@@ -1256,7 +1256,7 @@
         "cor": "#0455A1",
         "nivel": "normal",
         "operador": "Metrô de São Paulo",
-        "lida_em": "2026-12-22T21:45:21.000Z"
+        "lida_em": "2026-12-22T21:58:21.000Z"
       },
       {
         "numero": "2",
@@ -1266,7 +1266,7 @@
         "cor": "#007E5E",
         "nivel": "normal",
         "operador": "Metrô de São Paulo",
-        "lida_em": "2026-12-22T21:45:21.000Z"
+        "lida_em": "2026-12-22T21:58:21.000Z"
       },
       {
         "numero": "4",
@@ -1306,14 +1306,22 @@
         "cor": "#D58405",
         "nivel": "especial",
         "operador": "Metrô de São Paulo",
-        "lida_em": "2026-12-22T21:45:21.000Z"
+        "lida_em": "2026-12-22T21:58:21.000Z"
       }
     ],
     "alertas": 0
   },
   "reprovadas": {
-    "total": 75,
+    "total": 76,
     "itens": [
+      {
+        "em": "2026-12-22T22:00:40.009Z",
+        "fonte": "CIEE",
+        "motivo": "O texto afirmava algo que a fonte oficial não diz",
+        "post": true,
+        "titulo": "Jovem aprendiz em Mirandópolis: vaga divulgada em 22 de dezembro",
+        "categoria": "vagas"
+      },
       {
         "em": "2026-12-21T22:00:40.123Z",
         "fonte": "CIEE",
@@ -1451,13 +1459,6 @@
         "motivo": "Ficha incompleta ou diferente da fonte: faltava data, endereço ou link de inscrição",
         "titulo": "Cate seleciona operadores e auxiliares para vagas em Santo Amaro",
         "categoria": "vagas"
-      },
-      {
-        "em": "2026-12-14T06:08:01.469Z",
-        "fonte": "Fonte não registrada",
-        "motivo": "Não era da Zona Sul",
-        "titulo": "Incêndio em SP: situação no centro e informações sobre a Zona Sul",
-        "categoria": "noticias"
       }
     ]
   }
