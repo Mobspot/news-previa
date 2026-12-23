@@ -1,18 +1,18 @@
 {
   "v": 1,
-  "gerado_em": "2026-12-23T14:36:30.850Z",
+  "gerado_em": "2026-12-23T14:45:36.742Z",
   "demonstracao": false,
   "local": true,
-  "monitor_atualizado_em": "2026-12-23T14:27:30Z",
+  "monitor_atualizado_em": "2026-12-23T14:37:30Z",
   "monitor_atrasado": false,
-  "ultima_coleta": "2026-12-23T14:27:02.000Z",
+  "ultima_coleta": "2026-12-23T14:37:28.000Z",
   "robos": [
     {
       "id": "ceu-sme",
       "nome": "CEUs da Prefeitura (SME)",
       "estado": "ok",
       "sinal": null,
-      "ultima_coleta": "2026-12-23T13:44:05.000Z"
+      "ultima_coleta": "2026-12-23T14:36:06.000Z"
     },
     {
       "id": "bibliotecas-sp",
@@ -26,7 +26,7 @@
       "nome": "Senai SP",
       "estado": "ok",
       "sinal": null,
-      "ultima_coleta": "2026-12-23T13:49:34.000Z"
+      "ultima_coleta": "2026-12-23T14:35:41.000Z"
     },
     {
       "id": "fundo-social-sp",
@@ -40,7 +40,7 @@
       "nome": "Agência SP (Governo do Estado)",
       "estado": "ok",
       "sinal": null,
-      "ultima_coleta": "2026-12-23T13:43:23.000Z"
+      "ultima_coleta": "2026-12-23T14:37:28.000Z"
     },
     {
       "id": "fabricas-cultura",
@@ -89,15 +89,15 @@
       "nome": "Motiva Trilhos (ViaQuatro e ViaMobilidade)",
       "estado": "ok",
       "sinal": null,
-      "ultima_coleta": "2026-12-23T14:18:30.000Z"
+      "ultima_coleta": "2026-12-23T14:30:43.000Z"
     }
   ],
   "capturados_hoje": 1,
   "capturados_7dias": 35,
   "itens_no_ar": null,
-  "itens_na_previa": 38,
+  "itens_na_previa": 37,
   "programados": 0,
-  "expirando": 14,
+  "expirando": 13,
   "incidentes": [
     {
       "id": "ciclo-20261220T111430Z",
@@ -359,7 +359,7 @@
     },
     {
       "etapa": "No ar",
-      "quantidade": 38,
+      "quantidade": 37,
       "unidade": "itens no ar"
     }
   ],
@@ -531,7 +531,7 @@
       "chefe": "sam",
       "descricao": "Recebe a pauta pelo Telegram, prioriza categorias e bairros, pede ou tira matéria do ar.",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-23T14:36:30.000Z",
+      "ultima_execucao": "2026-12-23T14:45:24.000Z",
       "ultimo_trabalho": "2026-12-15T01:19:43.000Z",
       "limite_min": 10,
       "feitos": [
@@ -555,7 +555,7 @@
       "chefe": "clark",
       "descricao": "Escreve cada matéria a partir do item oficial apurado, sem inventar dado.",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-23T14:35:43.000Z",
+      "ultima_execucao": "2026-12-23T14:43:40.000Z",
       "ultimo_trabalho": "2026-12-23T13:17:46.000Z",
       "limite_min": 20,
       "feitos": [
@@ -583,7 +583,7 @@
       "chefe": "clark",
       "descricao": "Confere a matéria contra a fonte: primeiro por código, depois com IA. Aprova, devolve ou reprova.",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-23T14:35:43.000Z",
+      "ultima_execucao": "2026-12-23T14:43:40.000Z",
       "ultimo_trabalho": "2026-12-23T13:17:54.000Z",
       "limite_min": 20,
       "feitos": [
@@ -615,7 +615,7 @@
       "chefe": "clark",
       "descricao": "Procura a foto oficial ou a foto do local com licença; ilustração só em último caso.",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-23T14:35:43.000Z",
+      "ultima_execucao": "2026-12-23T14:43:40.000Z",
       "ultimo_trabalho": "2026-12-23T14:36:30.000Z",
       "limite_min": 20,
       "feitos": [
@@ -643,13 +643,13 @@
       "chefe": "clark",
       "descricao": "Roda a linha de produção item a item, monta o site e publica.",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-23T14:35:43.000Z",
-      "ultimo_trabalho": "2026-12-23T14:21:21.000Z",
+      "ultima_execucao": "2026-12-23T14:43:40.000Z",
+      "ultimo_trabalho": "2026-12-23T14:36:30.000Z",
       "limite_min": 20,
       "feitos": [
         {
           "rotulo": "voltas da linha",
-          "n": 16490
+          "n": 16494
         },
         {
           "rotulo": "edições com mudança",
@@ -679,8 +679,8 @@
       "chefe": "clark",
       "descricao": "Confere fontes, linha de produção e o próprio sistema a cada poucos minutos; abre o conserto quando algo quebra.",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-23T14:27:30.000Z",
-      "ultimo_trabalho": "2026-12-23T14:27:30.000Z",
+      "ultima_execucao": "2026-12-23T14:37:30.000Z",
+      "ultimo_trabalho": "2026-12-23T14:37:30.000Z",
       "limite_min": 25,
       "feitos": [
         {
@@ -1022,13 +1022,13 @@
       "fonte_id": "agencia-sp",
       "categoria": "noticias",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-23T13:43:23.000Z",
-      "ultimo_trabalho": "2026-12-23T13:43:23.000Z",
+      "ultima_execucao": "2026-12-23T14:37:28.000Z",
+      "ultimo_trabalho": "2026-12-23T14:37:28.000Z",
       "limite_min": 85,
       "feitos": [
         {
           "rotulo": "coletas",
-          "n": 718
+          "n": 719
         },
         {
           "rotulo": "itens novos",
@@ -1057,13 +1057,13 @@
       "fonte_id": "metro-sp",
       "categoria": "mobilidade",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-23T14:25:30.000Z",
-      "ultimo_trabalho": "2026-12-23T14:25:30.000Z",
+      "ultima_execucao": "2026-12-23T14:39:35.000Z",
+      "ultimo_trabalho": "2026-12-23T14:39:35.000Z",
       "limite_min": 42,
       "feitos": [
         {
           "rotulo": "coletas",
-          "n": 2462
+          "n": 2463
         },
         {
           "rotulo": "itens novos",
@@ -1092,13 +1092,13 @@
       "fonte_id": "motiva-trilhos",
       "categoria": "mobilidade",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-23T14:30:43.000Z",
-      "ultimo_trabalho": "2026-12-23T14:30:43.000Z",
+      "ultima_execucao": "2026-12-23T14:43:30.000Z",
+      "ultimo_trabalho": "2026-12-23T14:43:30.000Z",
       "limite_min": 42,
       "feitos": [
         {
           "rotulo": "coletas",
-          "n": 2463
+          "n": 2464
         },
         {
           "rotulo": "itens novos",
@@ -1123,7 +1123,7 @@
       "tipo": "ia",
       "chefe": "clark",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-23T14:34:33.000Z",
+      "ultima_execucao": "2026-12-23T14:42:34.000Z",
       "ultimo_trabalho": "2026-12-23T10:33:06.000Z",
       "limite_min": 25,
       "feitos": [
@@ -1168,7 +1168,7 @@
     "brl": 34.2551,
     "chamadas": 1786
   },
-  "agentes_gerado_em": "2026-12-23T14:36:30.000Z",
+  "agentes_gerado_em": "2026-12-23T14:45:36.000Z",
   "cambio_brl_por_usd": 5.4,
   "funcoes": [
     {
@@ -1246,7 +1246,7 @@
     }
   ],
   "mobilidade": {
-    "atualizado_em": "2026-12-23T14:25:30.000Z",
+    "atualizado_em": "2026-12-23T14:39:30.000Z",
     "linhas": [
       {
         "numero": "1",
@@ -1256,7 +1256,7 @@
         "cor": "#0455A1",
         "nivel": "normal",
         "operador": "Metrô de São Paulo",
-        "lida_em": "2026-12-23T14:25:30.000Z"
+        "lida_em": "2026-12-23T14:39:30.000Z"
       },
       {
         "numero": "2",
@@ -1266,7 +1266,7 @@
         "cor": "#007E5E",
         "nivel": "normal",
         "operador": "Metrô de São Paulo",
-        "lida_em": "2026-12-23T14:25:30.000Z"
+        "lida_em": "2026-12-23T14:39:30.000Z"
       },
       {
         "numero": "4",
@@ -1276,7 +1276,7 @@
         "cor": "#FCC540",
         "nivel": "normal",
         "operador": "ViaQuatro (Motiva)",
-        "lida_em": "2026-12-23T14:30:42.000Z"
+        "lida_em": "2026-12-23T14:43:30.000Z"
       },
       {
         "numero": "5",
@@ -1286,7 +1286,7 @@
         "cor": "#9B3894",
         "nivel": "normal",
         "operador": "ViaMobilidade (Motiva)",
-        "lida_em": "2026-12-23T14:30:42.000Z"
+        "lida_em": "2026-12-23T14:43:30.000Z"
       },
       {
         "numero": "9",
@@ -1296,7 +1296,7 @@
         "cor": "#01A9A7",
         "nivel": "normal",
         "operador": "ViaMobilidade (Motiva)",
-        "lida_em": "2026-12-23T14:30:42.000Z"
+        "lida_em": "2026-12-23T14:43:30.000Z"
       },
       {
         "numero": "17",
@@ -1306,7 +1306,7 @@
         "cor": "#D58405",
         "nivel": "especial",
         "operador": "Metrô de São Paulo",
-        "lida_em": "2026-12-23T14:25:30.000Z"
+        "lida_em": "2026-12-23T14:39:30.000Z"
       }
     ],
     "alertas": 0
