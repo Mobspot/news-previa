@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "gerado_em": "2026-12-23T13:19:18Z",
+  "gerado_em": "2026-12-23T13:50:28Z",
   "intervalo_s": 5,
   "agentes": [
     {
@@ -35,8 +35,8 @@
       "id": "perry",
       "nome": "Perry",
       "estado": "ligado",
-      "acao": "Perry montou o site (sem mudança)",
-      "em": "2026-12-23T12:54:40Z"
+      "acao": "Perry publicou 1 matéria",
+      "em": "2026-12-23T13:18:26Z"
     },
     {
       "id": "krypto",
@@ -50,7 +50,7 @@
       "nome": "Lana",
       "estado": "ligado",
       "acao": "Lana conferiu CEUs da Prefeitura (SME): nada novo",
-      "em": "2026-12-23T12:59:15Z"
+      "em": "2026-12-23T13:44:05Z"
     },
     {
       "id": "kara",
@@ -64,28 +64,28 @@
       "nome": "Lucy",
       "estado": "ligado",
       "acao": "Lucy conferiu Bibliotecas municipais (Biblioteca Viva): nada novo",
-      "em": "2026-12-23T12:48:30Z"
+      "em": "2026-12-23T13:33:30Z"
     },
     {
       "id": "jonathan",
       "nome": "Jonathan",
       "estado": "ligado",
       "acao": "Jonathan conferiu Senai SP: nada novo",
-      "em": "2026-12-23T12:57:08Z"
+      "em": "2026-12-23T13:49:34Z"
     },
     {
       "id": "martha",
       "nome": "Martha",
       "estado": "ligado",
       "acao": "Martha conferiu Fundo Social de SP (Escolas de Qualificação): nada novo",
-      "em": "2026-12-23T12:33:30Z"
+      "em": "2026-12-23T13:28:30Z"
     },
     {
       "id": "steve",
       "nome": "Steve",
       "estado": "ligado",
       "acao": "Steve conferiu CEJAM (processos seletivos na Zona Sul): nada novo",
-      "em": "2026-12-23T12:40:29Z"
+      "em": "2026-12-23T13:20:31Z"
     },
     {
       "id": "ron",
@@ -99,35 +99,35 @@
       "nome": "Pete",
       "estado": "ligado",
       "acao": "Pete conferiu Subprefeituras da Zona Sul (Prefeitura de SP): nada novo",
-      "em": "2026-12-23T12:36:05Z"
+      "em": "2026-12-23T13:26:01Z"
     },
     {
       "id": "cat",
       "nome": "Cat",
       "estado": "ligado",
       "acao": "Cat conferiu Prefeitura de São Paulo (notícias de todas as secretarias): nada novo",
-      "em": "2026-12-23T12:45:01Z"
+      "em": "2026-12-23T13:36:01Z"
     },
     {
       "id": "chloe",
       "nome": "Chloe",
       "estado": "ligado",
       "acao": "Chloe conferiu Agência SP (Governo do Estado): nada novo",
-      "em": "2026-12-23T12:54:38Z"
+      "em": "2026-12-23T13:43:23Z"
     },
     {
       "id": "irons",
       "nome": "Irons",
       "estado": "ligado",
       "acao": "Irons conferiu Metrô de São Paulo (Direto do Metrô e avisos): nada novo",
-      "em": "2026-12-23T13:18:17Z"
+      "em": "2026-12-23T13:45:29Z"
     },
     {
       "id": "natasha",
       "nome": "Natasha",
       "estado": "ligado",
       "acao": "Natasha conferiu Motiva Trilhos (ViaQuatro e ViaMobilidade): nada novo",
-      "em": "2026-12-23T13:13:09Z"
+      "em": "2026-12-23T13:38:30Z"
     },
     {
       "id": "nia",
@@ -138,6 +138,11 @@
     }
   ],
   "eventos": [
+    {
+      "em": "2026-12-23T13:18:26Z",
+      "agente": "perry",
+      "texto": "Perry publicou 1 matéria"
+    },
     {
       "em": "2026-12-23T13:18:25Z",
       "agente": "jimmy",
@@ -182,27 +187,22 @@
       "em": "2026-12-23T12:23:30Z",
       "agente": "kara",
       "texto": "Kara não conseguiu ler Fábricas de Cultura (unidades da Zona Sul)"
-    },
-    {
-      "em": "2026-12-23T11:40:30Z",
-      "agente": "kara",
-      "texto": "Kara não conseguiu ler Fábricas de Cultura (unidades da Zona Sul)"
     }
   ],
   "hoje": {
-    "coletas": 210,
+    "coletas": 222,
     "itens_novos": 1,
     "textos": 2,
     "aprovadas": 1,
     "devolvidas": 1,
     "reprovadas": 0,
-    "publicadas": 0,
+    "publicadas": 1,
     "expiradas": 0,
     "quebras": 0,
     "posts_redes": 1,
     "custo_ia_usd": 0.1513,
     "custo_ia_brl": 0.82,
-    "no_ar": 37
+    "no_ar": 38
   },
   "ia": {
     "ligada": true,
@@ -346,7 +346,7 @@
       "anuncios": {},
       "siga_instagram": 0
     },
-    "atualizado_em": "2026-12-23T13:18:38Z",
+    "atualizado_em": "2026-12-23T13:49:38Z",
     "estado": "ok",
     "ativos_agora": 0
   },
@@ -388,6 +388,6 @@
       "estado": "aguardando_permissao",
       "codigo": 10
     },
-    "atualizado_em": "2026-12-23T13:06:38Z"
+    "atualizado_em": "2026-12-23T13:36:38Z"
   }
 }
