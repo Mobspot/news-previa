@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "gerado_em": "2026-12-23T14:46:28Z",
+  "gerado_em": "2026-12-23T15:01:23Z",
   "intervalo_s": 5,
   "agentes": [
     {
@@ -21,8 +21,8 @@
       "id": "lex",
       "nome": "Lex",
       "estado": "ligado",
-      "acao": "Lex aprovou uma matéria",
-      "em": "2026-12-23T13:17:54Z"
+      "acao": "Lex aprovou um post",
+      "em": "2026-12-23T15:01:06Z"
     },
     {
       "id": "jimmy",
@@ -35,8 +35,8 @@
       "id": "perry",
       "nome": "Perry",
       "estado": "ligado",
-      "acao": "Perry montou o site (sem mudança)",
-      "em": "2026-12-23T14:36:30Z"
+      "acao": "Perry tirou 1 do ar",
+      "em": "2026-12-23T14:45:36Z"
     },
     {
       "id": "krypto",
@@ -57,7 +57,7 @@
       "nome": "Kara",
       "estado": "atrasado",
       "acao": "Kara não conseguiu ler Fábricas de Cultura (unidades da Zona Sul)",
-      "em": "2026-12-23T14:03:30Z"
+      "em": "2026-12-23T14:53:30Z"
     },
     {
       "id": "lucy",
@@ -85,7 +85,7 @@
       "nome": "Steve",
       "estado": "ligado",
       "acao": "Steve conferiu CEJAM (processos seletivos na Zona Sul): nada novo",
-      "em": "2026-12-23T14:11:30Z"
+      "em": "2026-12-23T14:55:29Z"
     },
     {
       "id": "ron",
@@ -99,7 +99,7 @@
       "nome": "Pete",
       "estado": "ligado",
       "acao": "Pete conferiu Subprefeituras da Zona Sul (Prefeitura de SP): nada novo",
-      "em": "2026-12-23T14:12:05Z"
+      "em": "2026-12-23T15:00:44Z"
     },
     {
       "id": "cat",
@@ -120,24 +120,49 @@
       "nome": "Irons",
       "estado": "ligado",
       "acao": "Irons conferiu Metrô de São Paulo (Direto do Metrô e avisos): nada novo",
-      "em": "2026-12-23T14:39:35Z"
+      "em": "2026-12-23T14:53:35Z"
     },
     {
       "id": "natasha",
       "nome": "Natasha",
       "estado": "ligado",
       "acao": "Natasha conferiu Motiva Trilhos (ViaQuatro e ViaMobilidade): nada novo",
-      "em": "2026-12-23T14:43:30Z"
+      "em": "2026-12-23T14:56:30Z"
     },
     {
       "id": "nia",
       "nome": "Nia",
       "estado": "ligado",
       "acao": "Nia montou um post",
-      "em": "2026-12-23T10:31:08Z"
+      "em": "2026-12-23T15:01:06Z"
     }
   ],
   "eventos": [
+    {
+      "em": "2026-12-23T15:01:06Z",
+      "agente": "lex",
+      "texto": "Lex aprovou um post"
+    },
+    {
+      "em": "2026-12-23T15:01:06Z",
+      "agente": "nia",
+      "texto": "Nia montou um post"
+    },
+    {
+      "em": "2026-12-23T15:00:09Z",
+      "agente": "nia",
+      "texto": "Nia serie sem post um post"
+    },
+    {
+      "em": "2026-12-23T14:53:30Z",
+      "agente": "kara",
+      "texto": "Kara não conseguiu ler Fábricas de Cultura (unidades da Zona Sul)"
+    },
+    {
+      "em": "2026-12-23T14:45:36Z",
+      "agente": "perry",
+      "texto": "Perry tirou 1 do ar"
+    },
     {
       "em": "2026-12-23T14:36:30Z",
       "agente": "jimmy",
@@ -162,35 +187,10 @@
       "em": "2026-12-23T13:18:11Z",
       "agente": "jimmy",
       "texto": "Jimmy recusou uma foto oficial (fora do padrão)"
-    },
-    {
-      "em": "2026-12-23T13:17:54Z",
-      "agente": "lex",
-      "texto": "Lex aprovou uma matéria"
-    },
-    {
-      "em": "2026-12-23T13:17:46Z",
-      "agente": "lois",
-      "texto": "Lois escreveu um texto"
-    },
-    {
-      "em": "2026-12-23T13:17:40Z",
-      "agente": "lex",
-      "texto": "Lex devolveu um texto para reescrita"
-    },
-    {
-      "em": "2026-12-23T13:17:29Z",
-      "agente": "lois",
-      "texto": "Lois escreveu um texto"
-    },
-    {
-      "em": "2026-12-23T13:17:21Z",
-      "agente": "ron",
-      "texto": "Ron conferiu CIEE (estágio e aprendiz na Zona Sul): 1 novo"
     }
   ],
   "hoje": {
-    "coletas": 240,
+    "coletas": 244,
     "itens_novos": 1,
     "textos": 2,
     "aprovadas": 1,
@@ -200,9 +200,9 @@
     "expiradas": 0,
     "quebras": 0,
     "posts_redes": 1,
-    "custo_ia_usd": 0.1533,
-    "custo_ia_brl": 0.83,
-    "no_ar": 38
+    "custo_ia_usd": 0.2974,
+    "custo_ia_brl": 1.61,
+    "no_ar": 37
   },
   "ia": {
     "ligada": true,
@@ -346,7 +346,7 @@
       "anuncios": {},
       "siga_instagram": 0
     },
-    "atualizado_em": "2026-12-23T14:45:38Z",
+    "atualizado_em": "2026-12-23T15:00:38Z",
     "estado": "ok",
     "ativos_agora": 0
   },
@@ -388,6 +388,6 @@
       "estado": "aguardando_permissao",
       "codigo": 10
     },
-    "atualizado_em": "2026-12-23T14:36:38Z"
+    "atualizado_em": "2026-12-23T14:51:38Z"
   }
 }
