@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "gerado_em": "2026-12-23T19:46:19Z",
+  "gerado_em": "2026-12-23T19:56:34Z",
   "intervalo_s": 5,
   "agentes": [
     {
@@ -29,14 +29,14 @@
       "nome": "Jimmy",
       "estado": "ligado",
       "acao": "Jimmy recusou uma foto oficial (fora do padrão)",
-      "em": "2026-12-23T19:30:52Z"
+      "em": "2026-12-23T19:51:04Z"
     },
     {
       "id": "perry",
       "nome": "Perry",
       "estado": "ligado",
-      "acao": "Perry montou o site (sem mudança)",
-      "em": "2026-12-23T19:35:40Z"
+      "acao": "Perry publicou 1 matéria",
+      "em": "2026-12-23T19:45:27Z"
     },
     {
       "id": "krypto",
@@ -99,14 +99,14 @@
       "nome": "Pete",
       "estado": "ligado",
       "acao": "Pete conferiu Subprefeituras da Zona Sul (Prefeitura de SP): nada novo",
-      "em": "2026-12-23T19:01:44Z"
+      "em": "2026-12-23T19:51:47Z"
     },
     {
       "id": "cat",
       "nome": "Cat",
       "estado": "ligado",
       "acao": "Cat conferiu Prefeitura de São Paulo (notícias de todas as secretarias): nada novo",
-      "em": "2026-12-23T19:10:10Z"
+      "em": "2026-12-23T19:51:16Z"
     },
     {
       "id": "chloe",
@@ -119,15 +119,15 @@
       "id": "irons",
       "nome": "Irons",
       "estado": "ligado",
-      "acao": "Irons conferiu Metrô de São Paulo (Direto do Metrô e avisos): 1 novo",
-      "em": "2026-12-23T19:35:35Z"
+      "acao": "Irons conferiu Metrô de São Paulo (Direto do Metrô e avisos): nada novo",
+      "em": "2026-12-23T19:48:30Z"
     },
     {
       "id": "natasha",
       "nome": "Natasha",
       "estado": "ligado",
       "acao": "Natasha conferiu Motiva Trilhos (ViaQuatro e ViaMobilidade): nada novo",
-      "em": "2026-12-23T19:40:30Z"
+      "em": "2026-12-23T19:53:30Z"
     },
     {
       "id": "nia",
@@ -138,6 +138,21 @@
     }
   ],
   "eventos": [
+    {
+      "em": "2026-12-23T19:51:04Z",
+      "agente": "jimmy",
+      "texto": "Jimmy recusou uma foto oficial (fora do padrão)"
+    },
+    {
+      "em": "2026-12-23T19:50:54Z",
+      "agente": "jimmy",
+      "texto": "Jimmy recusou uma foto oficial (fora do padrão)"
+    },
+    {
+      "em": "2026-12-23T19:45:27Z",
+      "agente": "perry",
+      "texto": "Perry publicou 1 matéria"
+    },
     {
       "em": "2026-12-23T19:40:41Z",
       "agente": "lex",
@@ -172,37 +187,22 @@
       "em": "2026-12-23T17:50:35Z",
       "agente": "kara",
       "texto": "Kara não conseguiu ler Fábricas de Cultura (unidades da Zona Sul)"
-    },
-    {
-      "em": "2026-12-23T17:07:30Z",
-      "agente": "kara",
-      "texto": "Kara não conseguiu ler Fábricas de Cultura (unidades da Zona Sul)"
-    },
-    {
-      "em": "2026-12-23T16:45:35Z",
-      "agente": "perry",
-      "texto": "Perry publicou 1 matéria"
-    },
-    {
-      "em": "2026-12-23T16:45:28Z",
-      "agente": "lex",
-      "texto": "Lex aprovou uma matéria"
     }
   ],
   "hoje": {
-    "coletas": 340,
+    "coletas": 344,
     "itens_novos": 3,
     "textos": 5,
     "aprovadas": 3,
     "devolvidas": 2,
     "reprovadas": 0,
-    "publicadas": 2,
+    "publicadas": 3,
     "expiradas": 0,
     "quebras": 0,
     "posts_redes": 2,
-    "custo_ia_usd": 0.3021,
-    "custo_ia_brl": 1.63,
-    "no_ar": 37
+    "custo_ia_usd": 0.3094,
+    "custo_ia_brl": 1.67,
+    "no_ar": 38
   },
   "ia": {
     "ligada": true,
@@ -346,7 +346,7 @@
       "anuncios": {},
       "siga_instagram": 0
     },
-    "atualizado_em": "2026-12-23T19:45:39Z",
+    "atualizado_em": "2026-12-23T19:55:39Z",
     "estado": "ok",
     "ativos_agora": 0
   },
@@ -388,6 +388,6 @@
       "estado": "aguardando_permissao",
       "codigo": 10
     },
-    "atualizado_em": "2026-12-23T19:36:39Z"
+    "atualizado_em": "2026-12-23T19:51:39Z"
   }
 }
