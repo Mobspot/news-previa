@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "gerado_em": "2026-12-24T00:41:24Z",
+  "gerado_em": "2026-12-24T01:07:59Z",
   "intervalo_s": 5,
   "agentes": [
     {
@@ -36,7 +36,7 @@
       "nome": "Perry",
       "estado": "ligado",
       "acao": "Perry montou o site (sem mudança)",
-      "em": "2026-12-24T00:05:31Z"
+      "em": "2026-12-24T00:40:31Z"
     },
     {
       "id": "krypto",
@@ -50,14 +50,14 @@
       "nome": "Lana",
       "estado": "ligado",
       "acao": "Lana conferiu CEUs da Prefeitura (SME): nada novo",
-      "em": "2026-12-24T00:06:59Z"
+      "em": "2026-12-24T00:52:32Z"
     },
     {
       "id": "kara",
       "nome": "Kara",
       "estado": "atrasado",
       "acao": "Kara não conseguiu ler Fábricas de Cultura (unidades da Zona Sul)",
-      "em": "2026-12-24T00:04:30Z"
+      "em": "2026-12-24T00:51:43Z"
     },
     {
       "id": "lucy",
@@ -85,14 +85,14 @@
       "nome": "Steve",
       "estado": "ligado",
       "acao": "Steve conferiu CEJAM (processos seletivos na Zona Sul): nada novo",
-      "em": "2026-12-24T00:08:30Z"
+      "em": "2026-12-24T01:01:30Z"
     },
     {
       "id": "ron",
       "nome": "Ron",
       "estado": "ligado",
       "acao": "Ron conferiu CIEE (estágio e aprendiz na Zona Sul): nada novo",
-      "em": "2026-12-24T00:24:30Z"
+      "em": "2026-12-24T01:05:48Z"
     },
     {
       "id": "pete",
@@ -120,14 +120,14 @@
       "nome": "Irons",
       "estado": "ligado",
       "acao": "Irons conferiu Metrô de São Paulo (Direto do Metrô e avisos): nada novo",
-      "em": "2026-12-24T00:40:40Z"
+      "em": "2026-12-24T01:07:08Z"
     },
     {
       "id": "natasha",
       "nome": "Natasha",
       "estado": "ligado",
       "acao": "Natasha conferiu Motiva Trilhos (ViaQuatro e ViaMobilidade): nada novo",
-      "em": "2026-12-24T00:34:30Z"
+      "em": "2026-12-24T01:00:24Z"
     },
     {
       "id": "nia",
@@ -138,6 +138,11 @@
     }
   ],
   "eventos": [
+    {
+      "em": "2026-12-24T00:51:43Z",
+      "agente": "kara",
+      "texto": "Kara não conseguiu ler Fábricas de Cultura (unidades da Zona Sul)"
+    },
     {
       "em": "2026-12-24T00:04:30Z",
       "agente": "kara",
@@ -182,15 +187,10 @@
       "em": "2026-12-23T20:46:30Z",
       "agente": "kara",
       "texto": "Kara não conseguiu ler Fábricas de Cultura (unidades da Zona Sul)"
-    },
-    {
-      "em": "2026-12-23T20:27:22Z",
-      "agente": "perry",
-      "texto": "Perry tirou 1 do ar"
     }
   ],
   "hoje": {
-    "coletas": 442,
+    "coletas": 449,
     "itens_novos": 3,
     "textos": 5,
     "aprovadas": 3,
@@ -210,18 +210,18 @@
   },
   "audiencia": {
     "hoje": {
-      "visitas": 5,
-      "pessoas": 5,
-      "paginas_vistas": 5,
+      "visitas": 6,
+      "pessoas": 6,
+      "paginas_vistas": 6,
       "tempo_medio_s": 0,
       "rejeicao_pct": 100
     },
     "d7": {
-      "visitas": 18,
-      "pessoas": 18,
-      "paginas_vistas": 19,
+      "visitas": 19,
+      "pessoas": 19,
+      "paginas_vistas": 20,
       "tempo_medio_s": 1,
-      "rejeicao_pct": 94
+      "rejeicao_pct": 95
     },
     "serie_7d": [
       {
@@ -256,11 +256,15 @@
       },
       {
         "dia": "2026-12-23",
-        "paginas": 5,
-        "visitas": 5
+        "paginas": 6,
+        "visitas": 6
       }
     ],
     "paginas": [
+      {
+        "x": "/",
+        "n": 4
+      },
       {
         "x": "/cursos/curso-de-mecanico-de-climatizacao-comeca-em-19-de-janeiro-no-senai/",
         "n": 4
@@ -271,10 +275,6 @@
       },
       {
         "x": "/vagas/vaga-de-jovem-aprendiz-na-vila/",
-        "n": 3
-      },
-      {
-        "x": "/",
         "n": 3
       },
       {
@@ -301,7 +301,7 @@
       },
       {
         "x": "BR",
-        "n": 4
+        "n": 5
       },
       {
         "x": "SE",
@@ -325,7 +325,7 @@
       },
       {
         "x": "mobile",
-        "n": 7
+        "n": 8
       },
       {
         "x": "laptop",
@@ -340,20 +340,24 @@
       {
         "x": "m.facebook.com",
         "n": 4
+      },
+      {
+        "x": "l.instagram.com",
+        "n": 1
       }
     ],
     "cliques": {
       "anuncios": {},
       "siga_instagram": 0
     },
-    "atualizado_em": "2026-12-24T00:40:39Z",
+    "atualizado_em": "2026-12-24T01:07:39Z",
     "estado": "ok",
     "ativos_agora": 0
   },
   "instagram": {
     "estado": "ok",
     "usuario": "planetazonasul",
-    "seguidores": 11,
+    "seguidores": 12,
     "seguindo": 21,
     "posts": 44,
     "curtidas": 1,
@@ -388,6 +392,6 @@
       "estado": "aguardando_permissao",
       "codigo": 10
     },
-    "atualizado_em": "2026-12-24T00:36:39Z"
+    "atualizado_em": "2026-12-24T01:06:39Z"
   }
 }
