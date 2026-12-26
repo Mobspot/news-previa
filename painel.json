@@ -1,11 +1,11 @@
 {
   "v": 1,
-  "gerado_em": "2026-12-26T03:00:41.226Z",
+  "gerado_em": "2026-12-26T03:10:40.975Z",
   "demonstracao": false,
   "local": true,
-  "monitor_atualizado_em": "2026-12-26T03:00:39Z",
+  "monitor_atualizado_em": "2026-12-26T03:10:39Z",
   "monitor_atrasado": false,
-  "ultima_coleta": "2026-12-26T02:58:35.000Z",
+  "ultima_coleta": "2026-12-26T03:07:18.000Z",
   "robos": [
     {
       "id": "ceu-sme",
@@ -89,7 +89,7 @@
       "nome": "Motiva Trilhos (ViaQuatro e ViaMobilidade)",
       "estado": "ok",
       "sinal": null,
-      "ultima_coleta": "2026-12-26T02:54:30.000Z"
+      "ultima_coleta": "2026-12-26T03:07:18.000Z"
     }
   ],
   "capturados_hoje": 0,
@@ -374,6 +374,13 @@
   "previa_publica": true,
   "acoes": [
     {
+      "em": "2026-12-26T03:00:41.226Z",
+      "acao": "expirou",
+      "fonte": "Publicador do portal",
+      "quantidade": 2,
+      "agente": "Perry"
+    },
+    {
       "em": "2026-12-25T19:15:33.723Z",
       "acao": "expirou",
       "fonte": "Publicador do portal",
@@ -504,13 +511,6 @@
       "fonte": "Publicador do portal",
       "quantidade": 1,
       "agente": "Perry"
-    },
-    {
-      "em": "2026-12-24T03:31:22.890Z",
-      "acao": "aprovou",
-      "fonte": "Revisão",
-      "agente": "Lex",
-      "quantidade": 1
     }
   ],
   "custo": {
@@ -538,7 +538,7 @@
       "chefe": "sam",
       "descricao": "Recebe a pauta pelo Telegram, prioriza categorias e bairros, pede ou tira matéria do ar.",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-26T03:00:39.000Z",
+      "ultima_execucao": "2026-12-26T03:10:34.000Z",
       "ultimo_trabalho": "2026-12-15T01:19:43.000Z",
       "limite_min": 10,
       "feitos": [
@@ -562,7 +562,7 @@
       "chefe": "clark",
       "descricao": "Escreve cada matéria a partir do item oficial apurado, sem inventar dado.",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-26T02:58:36.000Z",
+      "ultima_execucao": "2026-12-26T03:07:28.000Z",
       "ultimo_trabalho": "2026-12-24T16:33:00.000Z",
       "limite_min": 20,
       "feitos": [
@@ -590,7 +590,7 @@
       "chefe": "clark",
       "descricao": "Confere a matéria contra a fonte: primeiro por código, depois com IA. Aprova, devolve ou reprova.",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-26T02:58:36.000Z",
+      "ultima_execucao": "2026-12-26T03:07:28.000Z",
       "ultimo_trabalho": "2026-12-24T20:33:30.000Z",
       "limite_min": 20,
       "feitos": [
@@ -622,7 +622,7 @@
       "chefe": "clark",
       "descricao": "Procura a foto oficial ou a foto do local com licença; ilustração só em último caso.",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-26T02:58:36.000Z",
+      "ultima_execucao": "2026-12-26T03:07:28.000Z",
       "ultimo_trabalho": "2026-12-25T22:31:04.000Z",
       "limite_min": 20,
       "feitos": [
@@ -650,17 +650,17 @@
       "chefe": "clark",
       "descricao": "Roda a linha de produção item a item, monta o site e publica.",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-26T02:58:36.000Z",
-      "ultimo_trabalho": "2026-12-26T02:50:11.000Z",
+      "ultima_execucao": "2026-12-26T03:07:28.000Z",
+      "ultimo_trabalho": "2026-12-26T03:00:41.000Z",
       "limite_min": 20,
       "feitos": [
         {
           "rotulo": "voltas da linha",
-          "n": 18253
+          "n": 18257
         },
         {
           "rotulo": "edições com mudança",
-          "n": 229
+          "n": 230
         },
         {
           "rotulo": "entraram no ar",
@@ -668,7 +668,7 @@
         },
         {
           "rotulo": "no ar agora",
-          "n": 35
+          "n": 33
         }
       ],
       "custo": {
@@ -1099,13 +1099,13 @@
       "fonte_id": "motiva-trilhos",
       "categoria": "mobilidade",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-26T02:54:30.000Z",
-      "ultimo_trabalho": "2026-12-26T02:54:30.000Z",
+      "ultima_execucao": "2026-12-26T03:07:18.000Z",
+      "ultimo_trabalho": "2026-12-26T03:07:18.000Z",
       "limite_min": 42,
       "feitos": [
         {
           "rotulo": "coletas",
-          "n": 2735
+          "n": 2736
         },
         {
           "rotulo": "itens novos",
@@ -1130,7 +1130,7 @@
       "tipo": "ia",
       "chefe": "clark",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-26T02:57:32.000Z",
+      "ultima_execucao": "2026-12-26T03:05:32.000Z",
       "ultimo_trabalho": "2026-12-25T15:02:11.000Z",
       "limite_min": 25,
       "feitos": [
@@ -1175,7 +1175,7 @@
     "brl": 36.9358,
     "chamadas": 1842
   },
-  "agentes_gerado_em": "2026-12-26T03:00:40.000Z",
+  "agentes_gerado_em": "2026-12-26T03:10:40.000Z",
   "cambio_brl_por_usd": 5.4,
   "funcoes": [
     {
@@ -1253,7 +1253,7 @@
     }
   ],
   "mobilidade": {
-    "atualizado_em": "2026-12-26T02:54:30.000Z",
+    "atualizado_em": "2026-12-26T02:58:30.000Z",
     "linhas": [
       {
         "numero": "1",
@@ -1278,32 +1278,32 @@
       {
         "numero": "4",
         "nome": "Amarela",
-        "status": "Operação Normal",
+        "status": "Operação Encerrada",
         "descricao": null,
         "cor": "#FCC540",
-        "nivel": "normal",
+        "nivel": "encerrada",
         "operador": "ViaQuatro (Motiva)",
-        "lida_em": "2026-12-26T02:54:30.000Z"
+        "lida_em": "2026-12-26T03:07:18.000Z"
       },
       {
         "numero": "5",
         "nome": "Lilás",
-        "status": "Operação Normal",
+        "status": "Operação Encerrada",
         "descricao": null,
         "cor": "#9B3894",
-        "nivel": "normal",
+        "nivel": "encerrada",
         "operador": "ViaMobilidade (Motiva)",
-        "lida_em": "2026-12-26T02:54:30.000Z"
+        "lida_em": "2026-12-26T03:07:18.000Z"
       },
       {
         "numero": "9",
         "nome": "Esmeralda",
-        "status": "Operação Normal",
+        "status": "Operação Encerrada",
         "descricao": null,
         "cor": "#01A9A7",
-        "nivel": "normal",
+        "nivel": "encerrada",
         "operador": "ViaMobilidade (Motiva)",
-        "lida_em": "2026-12-26T02:54:30.000Z"
+        "lida_em": "2026-12-26T03:07:18.000Z"
       },
       {
         "numero": "17",
