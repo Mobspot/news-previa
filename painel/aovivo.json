@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "gerado_em": "2026-12-27T12:39:21Z",
+  "gerado_em": "2026-12-27T13:01:21Z",
   "intervalo_s": 5,
   "agentes": [
     {
@@ -21,8 +21,8 @@
       "id": "lex",
       "nome": "Lex",
       "estado": "ligado",
-      "acao": "Lex aprovou uma matéria",
-      "em": "2026-12-27T03:22:02Z"
+      "acao": "Lex aprovou serie um post",
+      "em": "2026-12-27T13:00:38Z"
     },
     {
       "id": "jimmy",
@@ -36,7 +36,7 @@
       "nome": "Perry",
       "estado": "ligado",
       "acao": "Perry montou o site (sem mudança)",
-      "em": "2026-12-27T12:05:41Z"
+      "em": "2026-12-27T12:38:31Z"
     },
     {
       "id": "krypto",
@@ -50,7 +50,7 @@
       "nome": "Lana",
       "estado": "ligado",
       "acao": "Lana conferiu CEUs da Prefeitura (SME): nada novo",
-      "em": "2026-12-27T12:03:21Z"
+      "em": "2026-12-27T12:56:30Z"
     },
     {
       "id": "kara",
@@ -106,7 +106,7 @@
       "nome": "Cat",
       "estado": "ligado",
       "acao": "Cat conferiu Prefeitura de São Paulo (notícias de todas as secretarias): nada novo",
-      "em": "2026-12-27T11:52:57Z"
+      "em": "2026-12-27T12:46:52Z"
     },
     {
       "id": "chloe",
@@ -120,24 +120,34 @@
       "nome": "Irons",
       "estado": "ligado",
       "acao": "Irons conferiu Metrô de São Paulo (Direto do Metrô e avisos): nada novo",
-      "em": "2026-12-27T12:31:59Z"
+      "em": "2026-12-27T12:58:38Z"
     },
     {
       "id": "natasha",
       "nome": "Natasha",
       "estado": "ligado",
       "acao": "Natasha conferiu Motiva Trilhos (ViaQuatro e ViaMobilidade): nada novo",
-      "em": "2026-12-27T12:38:30Z"
+      "em": "2026-12-27T12:52:30Z"
     },
     {
       "id": "nia",
       "nome": "Nia",
       "estado": "ligado",
-      "acao": "Nia serie sem post um post",
-      "em": "2026-12-26T22:00:09Z"
+      "acao": "Nia montou serie um post",
+      "em": "2026-12-27T13:00:38Z"
     }
   ],
   "eventos": [
+    {
+      "em": "2026-12-27T13:00:38Z",
+      "agente": "lex",
+      "texto": "Lex aprovou serie um post"
+    },
+    {
+      "em": "2026-12-27T13:00:38Z",
+      "agente": "nia",
+      "texto": "Nia montou serie um post"
+    },
     {
       "em": "2026-12-27T12:13:30Z",
       "agente": "kara",
@@ -177,20 +187,10 @@
       "em": "2026-12-27T06:30:09Z",
       "agente": "kara",
       "texto": "Kara não conseguiu ler Fábricas de Cultura (unidades da Zona Sul)"
-    },
-    {
-      "em": "2026-12-27T05:46:01Z",
-      "agente": "kara",
-      "texto": "Kara não conseguiu ler Fábricas de Cultura (unidades da Zona Sul)"
-    },
-    {
-      "em": "2026-12-27T04:53:30Z",
-      "agente": "kara",
-      "texto": "Kara não conseguiu ler Fábricas de Cultura (unidades da Zona Sul)"
     }
   ],
   "hoje": {
-    "coletas": 196,
+    "coletas": 201,
     "itens_novos": 2,
     "textos": 2,
     "aprovadas": 2,
@@ -200,8 +200,8 @@
     "expiradas": 0,
     "quebras": 0,
     "posts_redes": 0,
-    "custo_ia_usd": 0.0045,
-    "custo_ia_brl": 0.02,
+    "custo_ia_usd": 0.0756,
+    "custo_ia_brl": 0.41,
     "no_ar": 34
   },
   "ia": {
@@ -350,7 +350,7 @@
       "anuncios": {},
       "siga_instagram": 0
     },
-    "atualizado_em": "2026-12-27T12:38:56Z",
+    "atualizado_em": "2026-12-27T13:00:56Z",
     "estado": "ok",
     "ativos_agora": 0
   },
@@ -392,6 +392,6 @@
       "estado": "aguardando_permissao",
       "codigo": 10
     },
-    "atualizado_em": "2026-12-27T12:32:56Z"
+    "atualizado_em": "2026-12-27T12:47:56Z"
   }
 }
