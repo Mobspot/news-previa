@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "gerado_em": "2026-12-27T03:31:25Z",
+  "gerado_em": "2026-12-27T04:05:20Z",
   "intervalo_s": 5,
   "agentes": [
     {
@@ -36,7 +36,7 @@
       "nome": "Perry",
       "estado": "ligado",
       "acao": "Perry publicou 1 matéria",
-      "em": "2026-12-27T03:20:44Z"
+      "em": "2026-12-27T03:30:37Z"
     },
     {
       "id": "krypto",
@@ -64,42 +64,42 @@
       "nome": "Lucy",
       "estado": "ligado",
       "acao": "Lucy conferiu Bibliotecas municipais (Biblioteca Viva): nada novo",
-      "em": "2026-12-27T02:54:30Z"
+      "em": "2026-12-27T03:39:30Z"
     },
     {
       "id": "jonathan",
       "nome": "Jonathan",
       "estado": "ligado",
-      "acao": "Jonathan conferiu Senai SP: 2 novos",
-      "em": "2026-12-27T03:20:18Z"
+      "acao": "Jonathan conferiu Senai SP: nada novo",
+      "em": "2026-12-27T04:04:33Z"
     },
     {
       "id": "martha",
       "nome": "Martha",
       "estado": "ligado",
       "acao": "Martha conferiu Fundo Social de SP (Escolas de Qualificação): nada novo",
-      "em": "2026-12-27T03:05:30Z"
+      "em": "2026-12-27T03:50:42Z"
     },
     {
       "id": "steve",
       "nome": "Steve",
       "estado": "ligado",
       "acao": "Steve conferiu CEJAM (processos seletivos na Zona Sul): nada novo",
-      "em": "2026-12-27T02:56:30Z"
+      "em": "2026-12-27T03:45:24Z"
     },
     {
       "id": "ron",
       "nome": "Ron",
       "estado": "ligado",
       "acao": "Ron conferiu CIEE (estágio e aprendiz na Zona Sul): nada novo",
-      "em": "2026-12-27T03:14:40Z"
+      "em": "2026-12-27T04:04:30Z"
     },
     {
       "id": "pete",
       "nome": "Pete",
       "estado": "ligado",
       "acao": "Pete conferiu Subprefeituras da Zona Sul (Prefeitura de SP): nada novo",
-      "em": "2026-12-27T03:01:16Z"
+      "em": "2026-12-27T03:47:05Z"
     },
     {
       "id": "cat",
@@ -113,21 +113,21 @@
       "nome": "Chloe",
       "estado": "ligado",
       "acao": "Chloe conferiu Agência SP (Governo do Estado): nada novo",
-      "em": "2026-12-27T03:21:20Z"
+      "em": "2026-12-27T04:04:37Z"
     },
     {
       "id": "irons",
       "nome": "Irons",
       "estado": "ligado",
       "acao": "Irons conferiu Metrô de São Paulo (Direto do Metrô e avisos): nada novo",
-      "em": "2026-12-27T03:23:30Z"
+      "em": "2026-12-27T04:04:44Z"
     },
     {
       "id": "natasha",
       "nome": "Natasha",
       "estado": "ligado",
       "acao": "Natasha conferiu Motiva Trilhos (ViaQuatro e ViaMobilidade): nada novo",
-      "em": "2026-12-27T03:28:30Z"
+      "em": "2026-12-27T03:55:35Z"
     },
     {
       "id": "nia",
@@ -138,6 +138,11 @@
     }
   ],
   "eventos": [
+    {
+      "em": "2026-12-27T03:30:37Z",
+      "agente": "perry",
+      "texto": "Perry publicou 1 matéria"
+    },
     {
       "em": "2026-12-27T03:25:41Z",
       "agente": "kara",
@@ -182,27 +187,22 @@
       "em": "2026-12-27T03:00:42Z",
       "agente": "perry",
       "texto": "Perry tirou 1 do ar"
-    },
-    {
-      "em": "2026-12-27T02:44:30Z",
-      "agente": "kara",
-      "texto": "Kara não conseguiu ler Fábricas de Cultura (unidades da Zona Sul)"
     }
   ],
   "hoje": {
-    "coletas": 12,
+    "coletas": 24,
     "itens_novos": 2,
     "textos": 2,
     "aprovadas": 2,
     "devolvidas": 0,
     "reprovadas": 0,
-    "publicadas": 1,
+    "publicadas": 2,
     "expiradas": 0,
     "quebras": 0,
     "posts_redes": 0,
     "custo_ia_usd": 0.0045,
     "custo_ia_brl": 0.02,
-    "no_ar": 33
+    "no_ar": 34
   },
   "ia": {
     "ligada": true,
@@ -210,18 +210,18 @@
   },
   "audiencia": {
     "hoje": {
-      "visitas": 0,
-      "pessoas": 0,
-      "paginas_vistas": 0,
-      "tempo_medio_s": 0,
-      "rejeicao_pct": 0
+      "visitas": 2,
+      "pessoas": 2,
+      "paginas_vistas": 3,
+      "tempo_medio_s": 4,
+      "rejeicao_pct": 50
     },
     "d7": {
-      "visitas": 26,
-      "pessoas": 24,
-      "paginas_vistas": 27,
+      "visitas": 28,
+      "pessoas": 25,
+      "paginas_vistas": 30,
       "tempo_medio_s": 1,
-      "rejeicao_pct": 96
+      "rejeicao_pct": 93
     },
     "serie_7d": [
       {
@@ -256,21 +256,21 @@
       },
       {
         "dia": "2026-12-27",
-        "paginas": 0,
-        "visitas": 0
+        "paginas": 3,
+        "visitas": 2
       }
     ],
     "paginas": [
+      {
+        "x": "/",
+        "n": 5
+      },
       {
         "x": "/cursos/curso-de-manutencao-em-climatizacao-no-senai/",
         "n": 5
       },
       {
         "x": "/cursos/curso-de-mecanico-de-climatizacao-comeca-em-19-de-janeiro-no-senai/",
-        "n": 4
-      },
-      {
-        "x": "/",
         "n": 4
       },
       {
@@ -286,11 +286,11 @@
         "n": 2
       },
       {
-        "x": "/cursos/santo-amaro/",
-        "n": 1
+        "x": "/painel/",
+        "n": 2
       },
       {
-        "x": "/noticias/segundo-g1-falha-de-energia-paralisa-linha-17-ouro-na-zona/",
+        "x": "/cursos/ipiranga/",
         "n": 1
       }
     ],
@@ -308,11 +308,11 @@
         "n": 3
       },
       {
-        "x": "IE",
-        "n": 1
+        "x": "JP",
+        "n": 2
       },
       {
-        "x": "JP",
+        "x": "IE",
         "n": 1
       }
     ],
@@ -329,7 +329,7 @@
       },
       {
         "x": "laptop",
-        "n": 3
+        "n": 4
       }
     ],
     "referencias": [
@@ -350,7 +350,7 @@
       "anuncios": {},
       "siga_instagram": 0
     },
-    "atualizado_em": "2026-12-27T03:30:55Z",
+    "atualizado_em": "2026-12-27T04:04:55Z",
     "estado": "ok",
     "ativos_agora": 0
   },
@@ -358,7 +358,7 @@
     "estado": "ok",
     "usuario": "planetazonasul",
     "seguidores": 12,
-    "seguindo": 21,
+    "seguindo": 22,
     "posts": 50,
     "curtidas": 2,
     "comentarios": 0,
@@ -392,6 +392,6 @@
       "estado": "aguardando_permissao",
       "codigo": 10
     },
-    "atualizado_em": "2026-12-27T03:17:55Z"
+    "atualizado_em": "2026-12-27T04:02:55Z"
   }
 }
