@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "gerado_em": "2026-12-27T13:01:21Z",
+  "gerado_em": "2026-12-27T13:11:21Z",
   "intervalo_s": 5,
   "agentes": [
     {
@@ -35,8 +35,8 @@
       "id": "perry",
       "nome": "Perry",
       "estado": "ligado",
-      "acao": "Perry montou o site (sem mudança)",
-      "em": "2026-12-27T12:38:31Z"
+      "acao": "Perry postou no Instagram e no Facebook",
+      "em": "2026-12-27T13:04:13Z"
     },
     {
       "id": "krypto",
@@ -57,28 +57,28 @@
       "nome": "Kara",
       "estado": "atrasado",
       "acao": "Kara não conseguiu ler Fábricas de Cultura (unidades da Zona Sul)",
-      "em": "2026-12-27T12:13:30Z"
+      "em": "2026-12-27T13:01:51Z"
     },
     {
       "id": "lucy",
       "nome": "Lucy",
       "estado": "ligado",
       "acao": "Lucy conferiu Bibliotecas municipais (Biblioteca Viva): nada novo",
-      "em": "2026-12-27T12:27:06Z"
+      "em": "2026-12-27T13:10:40Z"
     },
     {
       "id": "jonathan",
       "nome": "Jonathan",
       "estado": "ligado",
       "acao": "Jonathan conferiu Senai SP: nada novo",
-      "em": "2026-12-27T12:12:32Z"
+      "em": "2026-12-27T13:07:09Z"
     },
     {
       "id": "martha",
       "nome": "Martha",
       "estado": "ligado",
       "acao": "Martha conferiu Fundo Social de SP (Escolas de Qualificação): nada novo",
-      "em": "2026-12-27T12:08:30Z"
+      "em": "2026-12-27T13:03:09Z"
     },
     {
       "id": "steve",
@@ -92,7 +92,7 @@
       "nome": "Ron",
       "estado": "ligado",
       "acao": "Ron conferiu CIEE (estágio e aprendiz na Zona Sul): nada novo",
-      "em": "2026-12-27T12:22:30Z"
+      "em": "2026-12-27T13:02:57Z"
     },
     {
       "id": "pete",
@@ -127,7 +127,7 @@
       "nome": "Natasha",
       "estado": "ligado",
       "acao": "Natasha conferiu Motiva Trilhos (ViaQuatro e ViaMobilidade): nada novo",
-      "em": "2026-12-27T12:52:30Z"
+      "em": "2026-12-27T13:05:47Z"
     },
     {
       "id": "nia",
@@ -138,6 +138,16 @@
     }
   ],
   "eventos": [
+    {
+      "em": "2026-12-27T13:04:13Z",
+      "agente": "perry",
+      "texto": "Perry postou no Instagram e no Facebook"
+    },
+    {
+      "em": "2026-12-27T13:01:51Z",
+      "agente": "kara",
+      "texto": "Kara não conseguiu ler Fábricas de Cultura (unidades da Zona Sul)"
+    },
     {
       "em": "2026-12-27T13:00:38Z",
       "agente": "lex",
@@ -177,20 +187,10 @@
       "em": "2026-12-27T08:05:38Z",
       "agente": "kara",
       "texto": "Kara não conseguiu ler Fábricas de Cultura (unidades da Zona Sul)"
-    },
-    {
-      "em": "2026-12-27T07:21:44Z",
-      "agente": "kara",
-      "texto": "Kara não conseguiu ler Fábricas de Cultura (unidades da Zona Sul)"
-    },
-    {
-      "em": "2026-12-27T06:30:09Z",
-      "agente": "kara",
-      "texto": "Kara não conseguiu ler Fábricas de Cultura (unidades da Zona Sul)"
     }
   ],
   "hoje": {
-    "coletas": 201,
+    "coletas": 206,
     "itens_novos": 2,
     "textos": 2,
     "aprovadas": 2,
@@ -199,7 +199,7 @@
     "publicadas": 2,
     "expiradas": 0,
     "quebras": 0,
-    "posts_redes": 0,
+    "posts_redes": 1,
     "custo_ia_usd": 0.0756,
     "custo_ia_brl": 0.41,
     "no_ar": 34
@@ -210,18 +210,18 @@
   },
   "audiencia": {
     "hoje": {
-      "visitas": 4,
-      "pessoas": 4,
-      "paginas_vistas": 5,
-      "tempo_medio_s": 2,
-      "rejeicao_pct": 75
+      "visitas": 5,
+      "pessoas": 5,
+      "paginas_vistas": 6,
+      "tempo_medio_s": 1,
+      "rejeicao_pct": 80
     },
     "d7": {
-      "visitas": 30,
-      "pessoas": 27,
-      "paginas_vistas": 32,
+      "visitas": 31,
+      "pessoas": 28,
+      "paginas_vistas": 33,
       "tempo_medio_s": 1,
-      "rejeicao_pct": 93
+      "rejeicao_pct": 94
     },
     "serie_7d": [
       {
@@ -256,8 +256,8 @@
       },
       {
         "dia": "2026-12-27",
-        "paginas": 5,
-        "visitas": 4
+        "paginas": 6,
+        "visitas": 5
       }
     ],
     "paginas": [
@@ -290,8 +290,8 @@
         "n": 2
       },
       {
-        "x": "/noticias/segundo-g1-falha-de-energia-paralisa-linha-17-ouro-na-zona/",
-        "n": 1
+        "x": "/cursos/ipiranga/",
+        "n": 2
       }
     ],
     "paises": [
@@ -309,7 +309,7 @@
       },
       {
         "x": "SE",
-        "n": 3
+        "n": 4
       },
       {
         "x": "IE",
@@ -320,12 +320,12 @@
     "cidades": [],
     "dispositivos": [
       {
-        "x": "mobile",
+        "x": "desktop",
         "n": 11
       },
       {
-        "x": "desktop",
-        "n": 10
+        "x": "mobile",
+        "n": 11
       },
       {
         "x": "laptop",
@@ -335,7 +335,7 @@
     "referencias": [
       {
         "x": "facebook.com",
-        "n": 10
+        "n": 11
       },
       {
         "x": "m.facebook.com",
@@ -350,7 +350,7 @@
       "anuncios": {},
       "siga_instagram": 0
     },
-    "atualizado_em": "2026-12-27T13:00:56Z",
+    "atualizado_em": "2026-12-27T13:10:56Z",
     "estado": "ok",
     "ativos_agora": 0
   },
@@ -392,6 +392,6 @@
       "estado": "aguardando_permissao",
       "codigo": 10
     },
-    "atualizado_em": "2026-12-27T12:47:56Z"
+    "atualizado_em": "2026-12-27T13:02:56Z"
   }
 }
