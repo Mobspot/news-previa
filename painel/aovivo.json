@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "gerado_em": "2026-12-27T12:06:30Z",
+  "gerado_em": "2026-12-27T12:39:21Z",
   "intervalo_s": 5,
   "agentes": [
     {
@@ -36,7 +36,7 @@
       "nome": "Perry",
       "estado": "ligado",
       "acao": "Perry montou o site (sem mudança)",
-      "em": "2026-12-27T11:34:31Z"
+      "em": "2026-12-27T12:05:41Z"
     },
     {
       "id": "krypto",
@@ -57,49 +57,49 @@
       "nome": "Kara",
       "estado": "atrasado",
       "acao": "Kara não conseguiu ler Fábricas de Cultura (unidades da Zona Sul)",
-      "em": "2026-12-27T11:26:09Z"
+      "em": "2026-12-27T12:13:30Z"
     },
     {
       "id": "lucy",
       "nome": "Lucy",
       "estado": "ligado",
       "acao": "Lucy conferiu Bibliotecas municipais (Biblioteca Viva): nada novo",
-      "em": "2026-12-27T11:34:30Z"
+      "em": "2026-12-27T12:27:06Z"
     },
     {
       "id": "jonathan",
       "nome": "Jonathan",
       "estado": "ligado",
       "acao": "Jonathan conferiu Senai SP: nada novo",
-      "em": "2026-12-27T11:20:46Z"
+      "em": "2026-12-27T12:12:32Z"
     },
     {
       "id": "martha",
       "nome": "Martha",
       "estado": "ligado",
       "acao": "Martha conferiu Fundo Social de SP (Escolas de Qualificação): nada novo",
-      "em": "2026-12-27T11:15:20Z"
+      "em": "2026-12-27T12:08:30Z"
     },
     {
       "id": "steve",
       "nome": "Steve",
       "estado": "ligado",
       "acao": "Steve conferiu CEJAM (processos seletivos na Zona Sul): nada novo",
-      "em": "2026-12-27T11:40:31Z"
+      "em": "2026-12-27T12:31:30Z"
     },
     {
       "id": "ron",
       "nome": "Ron",
       "estado": "ligado",
       "acao": "Ron conferiu CIEE (estágio e aprendiz na Zona Sul): nada novo",
-      "em": "2026-12-27T11:28:30Z"
+      "em": "2026-12-27T12:22:30Z"
     },
     {
       "id": "pete",
       "nome": "Pete",
       "estado": "ligado",
       "acao": "Pete conferiu Subprefeituras da Zona Sul (Prefeitura de SP): nada novo",
-      "em": "2026-12-27T11:39:05Z"
+      "em": "2026-12-27T12:32:05Z"
     },
     {
       "id": "cat",
@@ -113,21 +113,21 @@
       "nome": "Chloe",
       "estado": "ligado",
       "acao": "Chloe conferiu Agência SP (Governo do Estado): nada novo",
-      "em": "2026-12-27T11:45:30Z"
+      "em": "2026-12-27T12:27:23Z"
     },
     {
       "id": "irons",
       "nome": "Irons",
       "estado": "ligado",
       "acao": "Irons conferiu Metrô de São Paulo (Direto do Metrô e avisos): nada novo",
-      "em": "2026-12-27T12:04:30Z"
+      "em": "2026-12-27T12:31:59Z"
     },
     {
       "id": "natasha",
       "nome": "Natasha",
       "estado": "ligado",
       "acao": "Natasha conferiu Motiva Trilhos (ViaQuatro e ViaMobilidade): nada novo",
-      "em": "2026-12-27T11:57:06Z"
+      "em": "2026-12-27T12:38:30Z"
     },
     {
       "id": "nia",
@@ -138,6 +138,11 @@
     }
   ],
   "eventos": [
+    {
+      "em": "2026-12-27T12:13:30Z",
+      "agente": "kara",
+      "texto": "Kara não conseguiu ler Fábricas de Cultura (unidades da Zona Sul)"
+    },
     {
       "em": "2026-12-27T11:26:09Z",
       "agente": "kara",
@@ -182,15 +187,10 @@
       "em": "2026-12-27T04:53:30Z",
       "agente": "kara",
       "texto": "Kara não conseguiu ler Fábricas de Cultura (unidades da Zona Sul)"
-    },
-    {
-      "em": "2026-12-27T04:07:06Z",
-      "agente": "kara",
-      "texto": "Kara não conseguiu ler Fábricas de Cultura (unidades da Zona Sul)"
     }
   ],
   "hoje": {
-    "coletas": 184,
+    "coletas": 196,
     "itens_novos": 2,
     "textos": 2,
     "aprovadas": 2,
@@ -210,16 +210,16 @@
   },
   "audiencia": {
     "hoje": {
-      "visitas": 3,
-      "pessoas": 3,
-      "paginas_vistas": 4,
+      "visitas": 4,
+      "pessoas": 4,
+      "paginas_vistas": 5,
       "tempo_medio_s": 2,
-      "rejeicao_pct": 67
+      "rejeicao_pct": 75
     },
     "d7": {
-      "visitas": 29,
-      "pessoas": 26,
-      "paginas_vistas": 31,
+      "visitas": 30,
+      "pessoas": 27,
+      "paginas_vistas": 32,
       "tempo_medio_s": 1,
       "rejeicao_pct": 93
     },
@@ -256,8 +256,8 @@
       },
       {
         "dia": "2026-12-27",
-        "paginas": 4,
-        "visitas": 3
+        "paginas": 5,
+        "visitas": 4
       }
     ],
     "paginas": [
@@ -270,6 +270,10 @@
         "n": 5
       },
       {
+        "x": "/painel/",
+        "n": 4
+      },
+      {
         "x": "/cursos/curso-de-mecanico-de-climatizacao-comeca-em-19-de-janeiro-no-senai/",
         "n": 4
       },
@@ -279,10 +283,6 @@
       },
       {
         "x": "/cursos/colorimetria-automotiva-tera-turma-no-senai/",
-        "n": 3
-      },
-      {
-        "x": "/painel/",
         "n": 3
       },
       {
@@ -305,7 +305,7 @@
       },
       {
         "x": "JP",
-        "n": 3
+        "n": 4
       },
       {
         "x": "SE",
@@ -329,7 +329,7 @@
       },
       {
         "x": "laptop",
-        "n": 5
+        "n": 6
       }
     ],
     "referencias": [
@@ -350,7 +350,7 @@
       "anuncios": {},
       "siga_instagram": 0
     },
-    "atualizado_em": "2026-12-27T12:05:55Z",
+    "atualizado_em": "2026-12-27T12:38:56Z",
     "estado": "ok",
     "ativos_agora": 0
   },
@@ -392,6 +392,6 @@
       "estado": "aguardando_permissao",
       "codigo": 10
     },
-    "atualizado_em": "2026-12-27T12:02:55Z"
+    "atualizado_em": "2026-12-27T12:32:56Z"
   }
 }
