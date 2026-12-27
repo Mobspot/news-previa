@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "gerado_em": "2026-12-27T03:21:30Z",
+  "gerado_em": "2026-12-27T03:31:25Z",
   "intervalo_s": 5,
   "agentes": [
     {
@@ -15,14 +15,14 @@
       "nome": "Lois",
       "estado": "ligado",
       "acao": "Lois escreveu um texto",
-      "em": "2026-12-27T03:20:27Z"
+      "em": "2026-12-27T03:21:55Z"
     },
     {
       "id": "lex",
       "nome": "Lex",
       "estado": "ligado",
       "acao": "Lex aprovou uma matéria",
-      "em": "2026-12-27T03:20:33Z"
+      "em": "2026-12-27T03:22:02Z"
     },
     {
       "id": "jimmy",
@@ -35,8 +35,8 @@
       "id": "perry",
       "nome": "Perry",
       "estado": "ligado",
-      "acao": "Perry montou o site (sem mudança)",
-      "em": "2026-12-27T03:10:41Z"
+      "acao": "Perry publicou 1 matéria",
+      "em": "2026-12-27T03:20:44Z"
     },
     {
       "id": "krypto",
@@ -50,14 +50,14 @@
       "nome": "Lana",
       "estado": "ligado",
       "acao": "Lana conferiu CEUs da Prefeitura (SME): nada novo",
-      "em": "2026-12-27T02:36:16Z"
+      "em": "2026-12-27T03:27:30Z"
     },
     {
       "id": "kara",
       "nome": "Kara",
       "estado": "atrasado",
       "acao": "Kara não conseguiu ler Fábricas de Cultura (unidades da Zona Sul)",
-      "em": "2026-12-27T02:44:30Z"
+      "em": "2026-12-27T03:25:41Z"
     },
     {
       "id": "lucy",
@@ -106,7 +106,7 @@
       "nome": "Cat",
       "estado": "ligado",
       "acao": "Cat conferiu Prefeitura de São Paulo (notícias de todas as secretarias): nada novo",
-      "em": "2026-12-27T02:37:55Z"
+      "em": "2026-12-27T03:24:51Z"
     },
     {
       "id": "chloe",
@@ -120,14 +120,14 @@
       "nome": "Irons",
       "estado": "ligado",
       "acao": "Irons conferiu Metrô de São Paulo (Direto do Metrô e avisos): nada novo",
-      "em": "2026-12-27T03:10:34Z"
+      "em": "2026-12-27T03:23:30Z"
     },
     {
       "id": "natasha",
       "nome": "Natasha",
       "estado": "ligado",
       "acao": "Natasha conferiu Motiva Trilhos (ViaQuatro e ViaMobilidade): nada novo",
-      "em": "2026-12-27T03:16:09Z"
+      "em": "2026-12-27T03:28:30Z"
     },
     {
       "id": "nia",
@@ -138,6 +138,26 @@
     }
   ],
   "eventos": [
+    {
+      "em": "2026-12-27T03:25:41Z",
+      "agente": "kara",
+      "texto": "Kara não conseguiu ler Fábricas de Cultura (unidades da Zona Sul)"
+    },
+    {
+      "em": "2026-12-27T03:22:02Z",
+      "agente": "lex",
+      "texto": "Lex aprovou uma matéria"
+    },
+    {
+      "em": "2026-12-27T03:21:55Z",
+      "agente": "lois",
+      "texto": "Lois escreveu um texto"
+    },
+    {
+      "em": "2026-12-27T03:20:44Z",
+      "agente": "perry",
+      "texto": "Perry publicou 1 matéria"
+    },
     {
       "em": "2026-12-27T03:20:33Z",
       "agente": "lex",
@@ -167,42 +187,22 @@
       "em": "2026-12-27T02:44:30Z",
       "agente": "kara",
       "texto": "Kara não conseguiu ler Fábricas de Cultura (unidades da Zona Sul)"
-    },
-    {
-      "em": "2026-12-27T01:51:30Z",
-      "agente": "kara",
-      "texto": "Kara não conseguiu ler Fábricas de Cultura (unidades da Zona Sul)"
-    },
-    {
-      "em": "2026-12-27T01:02:35Z",
-      "agente": "kara",
-      "texto": "Kara não conseguiu ler Fábricas de Cultura (unidades da Zona Sul)"
-    },
-    {
-      "em": "2026-12-27T00:10:30Z",
-      "agente": "kara",
-      "texto": "Kara não conseguiu ler Fábricas de Cultura (unidades da Zona Sul)"
-    },
-    {
-      "em": "2026-12-26T23:40:07Z",
-      "agente": "perry",
-      "texto": "Perry tirou 1 do ar"
     }
   ],
   "hoje": {
-    "coletas": 8,
+    "coletas": 12,
     "itens_novos": 2,
-    "textos": 1,
-    "aprovadas": 1,
+    "textos": 2,
+    "aprovadas": 2,
     "devolvidas": 0,
     "reprovadas": 0,
-    "publicadas": 0,
+    "publicadas": 1,
     "expiradas": 0,
     "quebras": 0,
     "posts_redes": 0,
-    "custo_ia_usd": 0.0037,
+    "custo_ia_usd": 0.0045,
     "custo_ia_brl": 0.02,
-    "no_ar": 32
+    "no_ar": 33
   },
   "ia": {
     "ligada": true,
@@ -350,7 +350,7 @@
       "anuncios": {},
       "siga_instagram": 0
     },
-    "atualizado_em": "2026-12-27T03:20:55Z",
+    "atualizado_em": "2026-12-27T03:30:55Z",
     "estado": "ok",
     "ativos_agora": 0
   },
