@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "gerado_em": "2026-12-28T02:56:48.054Z",
+  "gerado_em": "2026-12-28T03:05:06.931Z",
   "demonstracao": false,
   "local": true,
   "monitor_atualizado_em": "2026-12-28T02:55:35Z",
@@ -92,12 +92,12 @@
       "ultima_coleta": "2026-12-28T02:52:30.000Z"
     }
   ],
-  "capturados_hoje": 2,
+  "capturados_hoje": 0,
   "capturados_7dias": 26,
   "itens_no_ar": null,
-  "itens_na_previa": 34,
+  "itens_na_previa": 32,
   "programados": 0,
-  "expirando": 9,
+  "expirando": 7,
   "incidentes": [
     {
       "id": "ciclo-20261225T164232Z",
@@ -355,7 +355,7 @@
     },
     {
       "etapa": "Coleta",
-      "quantidade": 2,
+      "quantidade": 0,
       "unidade": "itens novos hoje"
     },
     {
@@ -370,7 +370,7 @@
     },
     {
       "etapa": "No ar",
-      "quantidade": 34,
+      "quantidade": 32,
       "unidade": "itens no ar"
     }
   ],
@@ -542,7 +542,7 @@
       "chefe": "sam",
       "descricao": "Recebe a pauta pelo Telegram, prioriza categorias e bairros, pede ou tira matéria do ar.",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-28T02:55:35.000Z",
+      "ultima_execucao": "2026-12-28T03:04:30.000Z",
       "ultimo_trabalho": "2026-12-15T01:19:43.000Z",
       "limite_min": 10,
       "feitos": [
@@ -566,7 +566,7 @@
       "chefe": "clark",
       "descricao": "Escreve cada matéria a partir do item oficial apurado, sem inventar dado.",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-28T02:55:47.000Z",
+      "ultima_execucao": "2026-12-28T03:04:51.000Z",
       "ultimo_trabalho": "2026-12-27T15:46:31.000Z",
       "limite_min": 20,
       "feitos": [
@@ -594,7 +594,7 @@
       "chefe": "clark",
       "descricao": "Confere a matéria contra a fonte: primeiro por código, depois com IA. Aprova, devolve ou reprova.",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-28T02:55:47.000Z",
+      "ultima_execucao": "2026-12-28T03:04:51.000Z",
       "ultimo_trabalho": "2026-12-27T15:46:41.000Z",
       "limite_min": 20,
       "feitos": [
@@ -626,7 +626,7 @@
       "chefe": "clark",
       "descricao": "Procura a foto oficial ou a foto do local com licença; ilustração só em último caso.",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-28T02:55:47.000Z",
+      "ultima_execucao": "2026-12-28T03:04:51.000Z",
       "ultimo_trabalho": "2026-12-27T22:36:33.000Z",
       "limite_min": 20,
       "feitos": [
@@ -654,13 +654,13 @@
       "chefe": "clark",
       "descricao": "Roda a linha de produção item a item, monta o site e publica.",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-28T02:55:47.000Z",
-      "ultimo_trabalho": "2026-12-28T02:25:28.000Z",
+      "ultima_execucao": "2026-12-28T03:04:51.000Z",
+      "ultimo_trabalho": "2026-12-28T02:56:48.000Z",
       "limite_min": 20,
       "feitos": [
         {
           "rotulo": "voltas da linha",
-          "n": 19671
+          "n": 19676
         },
         {
           "rotulo": "edições com mudança",
@@ -843,7 +843,7 @@
         },
         {
           "rotulo": "novos hoje",
-          "n": 2
+          "n": 0
         }
       ],
       "custo": {
@@ -965,13 +965,13 @@
       "fonte_id": "subprefeituras-zs",
       "categoria": "servicos",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-28T02:15:56.000Z",
-      "ultimo_trabalho": "2026-12-28T02:15:56.000Z",
+      "ultima_execucao": "2026-12-28T03:05:05.000Z",
+      "ultimo_trabalho": "2026-12-28T03:05:05.000Z",
       "limite_min": 85,
       "feitos": [
         {
           "rotulo": "coletas",
-          "n": 851
+          "n": 852
         },
         {
           "rotulo": "itens novos",
@@ -1033,13 +1033,13 @@
       "fonte_id": "agencia-sp",
       "categoria": "noticias",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-28T02:15:27.000Z",
-      "ultimo_trabalho": "2026-12-28T02:15:27.000Z",
+      "ultima_execucao": "2026-12-28T03:03:36.000Z",
+      "ultimo_trabalho": "2026-12-28T03:03:36.000Z",
       "limite_min": 85,
       "feitos": [
         {
           "rotulo": "coletas",
-          "n": 853
+          "n": 854
         },
         {
           "rotulo": "itens novos",
@@ -1103,13 +1103,13 @@
       "fonte_id": "motiva-trilhos",
       "categoria": "mobilidade",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-28T02:52:30.000Z",
-      "ultimo_trabalho": "2026-12-28T02:52:30.000Z",
+      "ultima_execucao": "2026-12-28T03:04:49.000Z",
+      "ultimo_trabalho": "2026-12-28T03:04:49.000Z",
       "limite_min": 42,
       "feitos": [
         {
           "rotulo": "coletas",
-          "n": 2950
+          "n": 2951
         },
         {
           "rotulo": "itens novos",
@@ -1134,7 +1134,7 @@
       "tipo": "ia",
       "chefe": "clark",
       "estado": "ligado",
-      "ultima_execucao": "2026-12-28T02:50:48.000Z",
+      "ultima_execucao": "2026-12-28T02:58:32.000Z",
       "ultimo_trabalho": "2026-12-27T22:02:15.000Z",
       "limite_min": 25,
       "feitos": [
@@ -1169,7 +1169,7 @@
   ],
   "ia": {
     "ligada": true,
-    "hoje_usd": 0.096601,
+    "hoje_usd": 0,
     "teto_dia_usd": 5,
     "mes_usd": 5.516147,
     "teto_mes_usd": 60
@@ -1179,7 +1179,7 @@
     "brl": 37.966,
     "chamadas": 1877
   },
-  "agentes_gerado_em": "2026-12-28T02:56:47.000Z",
+  "agentes_gerado_em": "2026-12-28T03:05:06.000Z",
   "cambio_brl_por_usd": 5.4,
   "funcoes": [
     {
@@ -1257,7 +1257,7 @@
     }
   ],
   "mobilidade": {
-    "atualizado_em": "2026-12-28T02:52:30.000Z",
+    "atualizado_em": "2026-12-28T02:56:30.000Z",
     "linhas": [
       {
         "numero": "1",
@@ -1282,32 +1282,32 @@
       {
         "numero": "4",
         "nome": "Amarela",
-        "status": "Operação Normal",
+        "status": "Operação Encerrada",
         "descricao": null,
         "cor": "#FCC540",
-        "nivel": "normal",
+        "nivel": "encerrada",
         "operador": "ViaQuatro (Motiva)",
-        "lida_em": "2026-12-28T02:52:30.000Z"
+        "lida_em": "2026-12-28T03:04:49.000Z"
       },
       {
         "numero": "5",
         "nome": "Lilás",
-        "status": "Operação Normal",
+        "status": "Operação Encerrada",
         "descricao": null,
         "cor": "#9B3894",
-        "nivel": "normal",
+        "nivel": "encerrada",
         "operador": "ViaMobilidade (Motiva)",
-        "lida_em": "2026-12-28T02:52:30.000Z"
+        "lida_em": "2026-12-28T03:04:49.000Z"
       },
       {
         "numero": "9",
         "nome": "Esmeralda",
-        "status": "Operação Normal",
+        "status": "Operação Encerrada",
         "descricao": null,
         "cor": "#01A9A7",
-        "nivel": "normal",
+        "nivel": "encerrada",
         "operador": "ViaMobilidade (Motiva)",
-        "lida_em": "2026-12-28T02:52:30.000Z"
+        "lida_em": "2026-12-28T03:04:49.000Z"
       },
       {
         "numero": "17",
