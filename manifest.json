@@ -2,18 +2,23 @@
   "v": 1,
   "codigo": "news",
   "subdominio": "news.mobspot.com.br",
-  "release": "ba1dd90bfc36d54f5c285f66",
+  "release": "5d114514ac161b9cf327f918",
   "template_versao": "portal-0.1.0",
   "modo": "producao",
-  "gerado_em": "2026-12-29T12:24:31.973Z",
+  "gerado_em": "2026-12-29T12:36:18.075Z",
   "demonstracao": false,
   "og_origem": "fallback-editorial",
-  "og_url": "/_releases/ba1dd90bfc36d54f5c285f66/assets/og-a25ff16ad0aef170.png",
+  "og_url": "/_releases/5d114514ac161b9cf327f918/assets/og-a25ff16ad0aef170.png",
   "itens": [
     {
       "id": "03f9f24cfb8a0e87",
       "url": "/noticias/linha-17-ouro-tera-operacao-parcial-entre-congonhas-e-campo/",
       "valido_ate": "2027-01-08T15:24:09-03:00"
+    },
+    {
+      "id": "0a4a77304ccc168c",
+      "url": "/noticias/atividades-gratuitas-de-ferias-na-fabrica-de-cultura-jardim-sao/",
+      "valido_ate": "2027-01-19T08:48:22-03:00"
     },
     {
       "id": "0b32df8ad25c19ea",
@@ -191,6 +196,7 @@
     "/bairro/campo-limpo/",
     "/bairro/ipiranga/",
     "/noticias/linha-17-ouro-tera-operacao-parcial-entre-congonhas-e-campo/",
+    "/noticias/atividades-gratuitas-de-ferias-na-fabrica-de-cultura-jardim-sao/",
     "/noticias/programa-ambiental-destinou-mais-de-r-1-2-milhao-a-conservacao-na-zona/",
     "/cursos/curso-de-refrigeracao-comercial-no-senai-ipiranga-comeca-em-23-de/",
     "/cursos/curso-de-operacao-de-empilhadeira-no-senai-santo/",
@@ -234,7 +240,7 @@
     "/cursos/ipiranga/": 8,
     "/vagas/": 2,
     "/servicos/": 2,
-    "/noticias/": 12,
+    "/noticias/": 13,
     "/mobilidade/": 2,
     "/bairro/santo-amaro/": 9,
     "/bairro/cidade-dutra/": 3,
@@ -242,20 +248,20 @@
     "/bairro/ipiranga/": 8
   },
   "checks": {
-    "html": 53,
+    "html": 54,
     "links": "ok",
     "jsonld": "ok",
     "paginas_ralas": "ok",
     "og_bytes": 12778
   },
   "bytes_por_pagina": {
-    "index.html": 831566,
+    "index.html": 890151,
     "cursos/index.html": 421012,
     "cursos/santo-amaro/index.html": 342508,
     "cursos/ipiranga/index.html": 339101,
     "vagas/index.html": 352586,
     "servicos/index.html": 316974,
-    "noticias/index.html": 475768,
+    "noticias/index.html": 538234,
     "mobilidade/index.html": 236970,
     "bairros/index.html": 157064,
     "bairro/santo-amaro/index.html": 229059,
@@ -263,6 +269,7 @@
     "bairro/campo-limpo/index.html": 188453,
     "bairro/ipiranga/index.html": 199416,
     "noticias/linha-17-ouro-tera-operacao-parcial-entre-congonhas-e-campo/index.html": 319669,
+    "noticias/atividades-gratuitas-de-ferias-na-fabrica-de-cultura-jardim-sao/index.html": 275346,
     "noticias/programa-ambiental-destinou-mais-de-r-1-2-milhao-a-conservacao-na-zona/index.html": 293096,
     "cursos/curso-de-refrigeracao-comercial-no-senai-ipiranga-comeca-em-23-de/index.html": 280347,
     "cursos/curso-de-operacao-de-empilhadeira-no-senai-santo/index.html": 284378,
@@ -301,11 +308,11 @@
     "exclusao-de-dados/index.html": 156172,
     "busca/index.html": 154949,
     "404.html": 154369,
-    "painel/index.html": 204867
+    "painel/index.html": 204896
   },
   "arquivos": {
     "404.html": {
-      "sha256": "b7de1e57ceddd481f931aa55f906c8481888912cc38fd81c34a271343d7741b0",
+      "sha256": "4801ed69de61ba04762187b85435ddc86b568f4a40daff88bee59e91953ba370",
       "bytes": 11491
     },
     "_headers": {
@@ -313,7 +320,7 @@
       "bytes": 88
     },
     "anuncie/index.html": {
-      "sha256": "c0cb0fbd0ff50a9e4b7c9d7f7311386c40a4af9c808a8349bd7af5a9c45ba609",
+      "sha256": "ee0185f34f78c6f4b747355bfd22de3241dd88df8e51ff2019e0a94cd5578837",
       "bytes": 13262
     },
     "assets/font-02194deb92d3975d.woff2": {
@@ -372,6 +379,10 @@
       "sha256": "05f8e3bdf319f4fb8ee3555947745399861bdbe5bdfe14dfe057243945b6fa2f",
       "bytes": 22314
     },
+    "assets/img-0689d327bbab717f.jpg": {
+      "sha256": "0689d327bbab717f536d8d78fc697d1cea91635a96d70cd326d5609dfb2a7aa6",
+      "bytes": 3074
+    },
     "assets/img-06b14b7a4fabea00.jpg": {
       "sha256": "06b14b7a4fabea00b0e10fe2545c893957639d150bcfe51219b68be6d3a01c5b",
       "bytes": 8576
@@ -427,6 +438,10 @@
     "assets/img-0d578f6f1880ec22.jpg": {
       "sha256": "0d578f6f1880ec221f69a25008d7191afc2d3790d075029e76c500f09af48159",
       "bytes": 158185
+    },
+    "assets/img-0d97c6e7bedf2120.webp": {
+      "sha256": "0d97c6e7bedf21201ce828d1398f0f237fbb2a7b2abe7eee92eba76e520aa1de",
+      "bytes": 2442
     },
     "assets/img-0eeffd071543476c.jpg": {
       "sha256": "0eeffd071543476cf08710bd53cc66318bcfecb295d0b77a26dda225a52aac35",
@@ -523,6 +538,10 @@
     "assets/img-175d026e64ce03aa.jpg": {
       "sha256": "175d026e64ce03aadf9bf850f9f57588fa27590730d94df40a6199677f0b39d2",
       "bytes": 292867
+    },
+    "assets/img-17899f2be926876c.jpg": {
+      "sha256": "17899f2be926876c389dbdc4c11f8d4cec1235013efcd7084a152b0e6d5e7036",
+      "bytes": 17867
     },
     "assets/img-17ed6c2ad8ab0e1b.jpg": {
       "sha256": "17ed6c2ad8ab0e1b17560058245f55188e26a68dbd9cf09759e9756a3f7f0aa3",
@@ -748,6 +767,10 @@
       "sha256": "33e6bf90ae10cbc4bf1f21889ed933c9e37312cac2d36060f1d3a630cb4573cd",
       "bytes": 30742
     },
+    "assets/img-34875f84cb63b62a.webp": {
+      "sha256": "34875f84cb63b62ab2941da4f191c24d55a49e9a7b3ffd252742cb9662c93bf3",
+      "bytes": 7804
+    },
     "assets/img-34c6593cc58673c1.jpg": {
       "sha256": "34c6593cc58673c10a9c549e25f233a79d9b7f63eab3c9cfd9bce9cba27850fb",
       "bytes": 95413
@@ -764,6 +787,10 @@
       "sha256": "3676d57a7fae5a4a995d84ebf5be094d9c1d0b7843b22657138d56962647066d",
       "bytes": 16880
     },
+    "assets/img-379c27e50a2f8712.webp": {
+      "sha256": "379c27e50a2f871280b7722f4618602f8249d631579ba4e26acf8787c3e05ff7",
+      "bytes": 7552
+    },
     "assets/img-37d9b0751e6eafcd.webp": {
       "sha256": "37d9b0751e6eafcd2000801090d9f1feee3a1729feadc499b2d73b3ebf82e641",
       "bytes": 225196
@@ -771,6 +798,10 @@
     "assets/img-3864313f1e3c1abe.webp": {
       "sha256": "3864313f1e3c1abeaab57d002df2ff9f7efc8a72b0cfae350c62a28b17eba7ab",
       "bytes": 61792
+    },
+    "assets/img-386b05a26c47a0ff.jpg": {
+      "sha256": "386b05a26c47a0ff59a937667f1088ea0ca8c3fd68fe3cb5c6f40fa068ef92ea",
+      "bytes": 8851
     },
     "assets/img-3918593b83fe1427.jpg": {
       "sha256": "3918593b83fe1427a6f75416d11077728ad609c8f25f7f3a7de86257ab7f81bd",
@@ -875,6 +906,14 @@
     "assets/img-43408c7eb66e33da.jpg": {
       "sha256": "43408c7eb66e33da297905fa989e0207b04cfc94a64e9af69810f8c3370bb95f",
       "bytes": 330878
+    },
+    "assets/img-436763b3705bd242.jpg": {
+      "sha256": "436763b3705bd242e7d880409adee97d6e9b8da039e2bf837d83da27e2e3acfb",
+      "bytes": 18388
+    },
+    "assets/img-44301ac6aef3d2a0.jpg": {
+      "sha256": "44301ac6aef3d2a0ed0d2fb1161eeec820462f6cfc706833bfd6a465d9dfe65f",
+      "bytes": 31398
     },
     "assets/img-44321894ac11173a.jpg": {
       "sha256": "44321894ac11173a5ec4c0ccaa711ab4ca00f951088a7958a691c494be69a46e",
@@ -996,9 +1035,17 @@
       "sha256": "513d74b98ca5523d89a2ac0972617055fca5549e47bf2accd9e23a009561d245",
       "bytes": 18296
     },
+    "assets/img-5171ca28e6086d39.jpg": {
+      "sha256": "5171ca28e6086d392d8bf9202cb82ab9fde457bc7dab65c486bc234ada8b50ce",
+      "bytes": 8047
+    },
     "assets/img-51ac238215b1058f.jpg": {
       "sha256": "51ac238215b1058fb40d64e28dd9c1ab5e70e3b53fab02b2cb14c4767a096353",
       "bytes": 174319
+    },
+    "assets/img-51b5c87627d2e8d5.jpg": {
+      "sha256": "51b5c87627d2e8d53f49719c0fd1aa6f5a5b5b088de91b953f6bd9a2834663b8",
+      "bytes": 3405
     },
     "assets/img-52ac9e0f1b446dd3.jpg": {
       "sha256": "52ac9e0f1b446dd3da7323400d4abf27b66a7dc3bfeca811a3545a3408247067",
@@ -1223,6 +1270,10 @@
     "assets/img-70940ac6d83a99bc.webp": {
       "sha256": "70940ac6d83a99bc9a14197bdf585ab0ec8d21f594d09459871e2f17b60dd808",
       "bytes": 145078
+    },
+    "assets/img-70d2f0bae562a78d.webp": {
+      "sha256": "70d2f0bae562a78dbfbfd4b37f98530a1de12f8e584a12a76f3c6f80fadb1805",
+      "bytes": 2752
     },
     "assets/img-70da4c41be3d4890.jpg": {
       "sha256": "70da4c41be3d489006fcdda7065a9525f503db51d164bf878c1e9d2d1b7440f8",
@@ -1496,6 +1547,10 @@
       "sha256": "946f1cf554b1e9500bfa3612ba4d6315e91a8ddd4e51262544f69bdc2a71a37a",
       "bytes": 3516
     },
+    "assets/img-96adee5353ff022f.webp": {
+      "sha256": "96adee5353ff022f961d407ebfa069e5afa277e8bd5bc63b8c31ae1300538620",
+      "bytes": 13286
+    },
     "assets/img-96f03fc2bc853990.webp": {
       "sha256": "96f03fc2bc85399085b2a5ecbe71df2be4dd103fead4ff2884a60bcdb47b919d",
       "bytes": 15504
@@ -1515,6 +1570,18 @@
     "assets/img-9803122a99ef3305.webp": {
       "sha256": "9803122a99ef330589ed5f811ceaba4086b117a2889d0564fce140dc51b65203",
       "bytes": 4090
+    },
+    "assets/img-983024641ca0c7a7.webp": {
+      "sha256": "983024641ca0c7a70c32ba581ad6afd1b3daba2e48a768f649de96e1a6f5aace",
+      "bytes": 8894
+    },
+    "assets/img-9857f24bcbee3650.webp": {
+      "sha256": "9857f24bcbee36500ed6df21780827c32b312ccff4542c60f62d1052676e599d",
+      "bytes": 4232
+    },
+    "assets/img-9946ddc092812bd1.webp": {
+      "sha256": "9946ddc092812bd168893a9c55d096fb3fc49618f5edffbcfebcef97eb9aa527",
+      "bytes": 11278
     },
     "assets/img-99b01a72c93c7c33.jpg": {
       "sha256": "99b01a72c93c7c3387616516b6fcb93344409f4d418b900c483e07d604a679d1",
@@ -1560,6 +1627,10 @@
       "sha256": "9f377bdd4d9a191081faa33d30aaa1d149fefe6a9557cdcfbb58540db6be1f45",
       "bytes": 30737
     },
+    "assets/img-9f551d5720ca450e.webp": {
+      "sha256": "9f551d5720ca450ecc1ca43e65491d5fd80152e2755f2f0ec8358b73c8250f05",
+      "bytes": 3534
+    },
     "assets/img-9fdac1de570389f4.webp": {
       "sha256": "9fdac1de570389f4f1f50f6d0764547a4e92175e6322d4e33884780c24091b80",
       "bytes": 17090
@@ -1603,6 +1674,10 @@
     "assets/img-a38252f1d223bb1e.jpg": {
       "sha256": "a38252f1d223bb1efe257af89cfebf5453e309272cab5a1fd53885bcc10a7274",
       "bytes": 25828
+    },
+    "assets/img-a49c685f64e47404.jpg": {
+      "sha256": "a49c685f64e47404f3a8cba7b85fdcd40ad1fbc81552cfa1158a234cdc7f1419",
+      "bytes": 20236
     },
     "assets/img-a4f1add94fa8d96c.jpg": {
       "sha256": "a4f1add94fa8d96c7f16a3e1d127700bf169a292010db30c1d0b5252d76a967b",
@@ -1659,6 +1734,10 @@
     "assets/img-aae9ca361216d476.jpg": {
       "sha256": "aae9ca361216d476370588fac589c3ef8ac16d4a4bd2f5df12909b1e92ad8879",
       "bytes": 6036
+    },
+    "assets/img-abecd2b8fb347a3d.jpg": {
+      "sha256": "abecd2b8fb347a3d159277accae141a0b18d27a952907d2f0a75c0e77100d83b",
+      "bytes": 7154
     },
     "assets/img-ac1df8f6a17ec6a6.webp": {
       "sha256": "ac1df8f6a17ec6a6aacd311cf3d03491aa783becf1d151de40678534ad1b04ab",
@@ -1748,6 +1827,10 @@
       "sha256": "b688ba86c3c326d5a0221d6c80991e66f0599c24a49c4247c6be4ffe3984b676",
       "bytes": 9520
     },
+    "assets/img-b71a21c4af8508f4.webp": {
+      "sha256": "b71a21c4af8508f45431cd1fa72d170510de0ff6c45d3249578ac1feaf5bd18a",
+      "bytes": 5156
+    },
     "assets/img-b777288bafc8386f.webp": {
       "sha256": "b777288bafc8386f1c1df4bff243b79d497244161d7d3efcea46a468ac2d4cb4",
       "bytes": 10904
@@ -1760,6 +1843,10 @@
       "sha256": "b895b15d6463fa678bdebd694a18c6f2912aa4ae0481553754bec14b5508dcfd",
       "bytes": 11608
     },
+    "assets/img-b8ecae7f44349a51.webp": {
+      "sha256": "b8ecae7f44349a517abe389cc277546853fa070ec2c2ecdb23029e33c5c40a13",
+      "bytes": 8830
+    },
     "assets/img-b8f361b733fe8200.webp": {
       "sha256": "b8f361b733fe8200c4e8bdb8af3d6ac10143120bbb89e18abfb2ad90aa91c2bf",
       "bytes": 34436
@@ -1767,6 +1854,10 @@
     "assets/img-b90f5134b3febafe.jpg": {
       "sha256": "b90f5134b3febafee6c2120fca8f0c156b54ab6e4a6122ae2e269f156e650caa",
       "bytes": 2459
+    },
+    "assets/img-ba5b3b2702e20fb1.jpg": {
+      "sha256": "ba5b3b2702e20fb1be8fd15a4cf82373b14d426a5ba7c0ca2a8bc920daf25c32",
+      "bytes": 28581
     },
     "assets/img-ba9e810dc2d1ecd1.jpg": {
       "sha256": "ba9e810dc2d1ecd1860a9687c682579c299fa032170955f833e0ae5d0bf48512",
@@ -1823,6 +1914,10 @@
     "assets/img-c22116dd9da50f0e.jpg": {
       "sha256": "c22116dd9da50f0ef0115dfc744f39fc070671bbf615763cb783908a5d7e9d87",
       "bytes": 19716
+    },
+    "assets/img-c2f742ce31af5ee3.jpg": {
+      "sha256": "c2f742ce31af5ee3b90423a3e512f773a9a6653c489eeec9bc4f9b6474995e82",
+      "bytes": 7221
     },
     "assets/img-c35778c6bb62ed61.jpg": {
       "sha256": "c35778c6bb62ed612bac456f784b9929b205845c5be4a5a2ed0dbfce9a8154d0",
@@ -1888,6 +1983,10 @@
       "sha256": "ce9be0710938c9cc6d22dfe2c9b5fb3cf7b37abc17585d391dc8babf628aebeb",
       "bytes": 7889
     },
+    "assets/img-cf86cd6aeddd63e0.webp": {
+      "sha256": "cf86cd6aeddd63e0bb53010650e3b5215f9f9c0b3b84509679ab778eeabc1620",
+      "bytes": 5790
+    },
     "assets/img-d04513d6c12f53a8.webp": {
       "sha256": "d04513d6c12f53a839f3ccf944ad22e2cbc2f763b337a4ce911d54b3fe911e1e",
       "bytes": 99328
@@ -1915,6 +2014,10 @@
     "assets/img-d0cca731291d6002.webp": {
       "sha256": "d0cca731291d6002f4f8318052569bdee7735d90878fc14b49da618e6baad8d3",
       "bytes": 1672
+    },
+    "assets/img-d0dad8a6b2f1e146.jpg": {
+      "sha256": "d0dad8a6b2f1e146e7ee9600b8e917049e22bcc23649add4cd31adc0ca1b7658",
+      "bytes": 2585
     },
     "assets/img-d1c8040b6df84a41.jpg": {
       "sha256": "d1c8040b6df84a418360cfc44bf713e5514dd064bcc0e27682b6bbe919819c22",
@@ -1979,6 +2082,14 @@
     "assets/img-d8513ce842137b67.jpg": {
       "sha256": "d8513ce842137b674f45abe2cc3c572758f0b755c5abb51d686712eb314ae317",
       "bytes": 161022
+    },
+    "assets/img-d8b725b1c0fa8da9.jpg": {
+      "sha256": "d8b725b1c0fa8da9281fd86f0e3e4dd1bda8ea9c49062e918419bf45252efcae",
+      "bytes": 30858
+    },
+    "assets/img-d8bfb92538d0360b.jpg": {
+      "sha256": "d8bfb92538d0360bdf32308d2c800231b7a7f3d472fb4f1d3a908ed4876ddb0e",
+      "bytes": 2569
     },
     "assets/img-d9038846585bb3e7.webp": {
       "sha256": "d9038846585bb3e76a21150bb11c27dfcfd2c1b8668b199117a59e8f6e7875ca",
@@ -2108,6 +2219,10 @@
       "sha256": "e862f8d21f4a91f9cb64befa1c2f5731997c66d906a46177a8f279071fa6b3dc",
       "bytes": 198360
     },
+    "assets/img-e934c80ec364e193.jpg": {
+      "sha256": "e934c80ec364e193ca593e506323708debab143c7b24c49bcaa2e000b4775603",
+      "bytes": 34603
+    },
     "assets/img-e9eb02b29deef8f9.jpg": {
       "sha256": "e9eb02b29deef8f9aa9034d653ea1077e728aad8d58168edbef6bd1b65ed98f8",
       "bytes": 32802
@@ -2208,6 +2323,10 @@
       "sha256": "f974a2d8f673d85895971b21340e9f7220955c594bdb9ca929fa3920568428e5",
       "bytes": 331157
     },
+    "assets/img-f9b618ac96046a9c.jpg": {
+      "sha256": "f9b618ac96046a9c2a100a70a1e646ccbe7f7537f9ec172e78379c72a8fa22f9",
+      "bytes": 20600
+    },
     "assets/img-fa0ad7cc006c20af.jpg": {
       "sha256": "fa0ad7cc006c20afaed31402c06f2053b4e5bb3c563948db6ec9485114c6770f",
       "bytes": 116138
@@ -2259,6 +2378,10 @@
     "assets/og-item-03f9f24cfb8a0e87-7fb2f336ab2ca17b.png": {
       "sha256": "7fb2f336ab2ca17b3b55d3ad6694eee8a57af35430ab67ecb8d904256677fc00",
       "bytes": 80283
+    },
+    "assets/og-item-0a4a77304ccc168c-cb047c95db452a45.png": {
+      "sha256": "cb047c95db452a45822b60e290ab8e996b604b1bbb22ec513da4228473250b6f",
+      "bytes": 40491
     },
     "assets/og-item-0b32df8ad25c19ea-d472db17c0a188fa.png": {
       "sha256": "d472db17c0a188fa96c479c50a98ad1ab9ec7aaf70d2cf32b367f480075c3bae",
@@ -2388,8 +2511,8 @@
       "sha256": "4283739bfa6586d8a2dfea211f950825ae7925205cd645ccd433966891e71972",
       "bytes": 48767
     },
-    "assets/site-cb858f1920fa1ffe.css": {
-      "sha256": "cb858f1920fa1ffeb58ac614a6364d66aad81887610009e1577d66cc241a1b5c",
+    "assets/site-4d552cbd9f16ff19.css": {
+      "sha256": "4d552cbd9f16ff191a53a7b4ee82b1bddaf50440c4d23cea7ba7f23a5f5792d0",
       "bytes": 46624
     },
     "assets/site-da18e452a6581daa.js": {
@@ -2397,116 +2520,116 @@
       "bytes": 6334
     },
     "bairro/campo-limpo/index.html": {
-      "sha256": "800a46286bbd7e908a3917492666fd8c744093d31dbc6a18e7a5d1a108962f7d",
+      "sha256": "e308e34b153e76a4d5a2e2ff32f4ae33df2fc038c347fcc9b1e1b2244f5d35a6",
       "bytes": 26996
     },
     "bairro/cidade-dutra/index.html": {
-      "sha256": "3247438da18e7ca1af5ea598c74a3d1bf83742651d8432090cf05949ad2654c3",
+      "sha256": "1aca505c8bbba2aabe9859b302df596c127a5cbec1cb6fd27ab41ab06a11eaf9",
       "bytes": 26499
     },
     "bairro/ipiranga/index.html": {
-      "sha256": "026787be9b4f9dff3b5dc24b2fb3f5fd49f7866050f45caf691133e126ab7f50",
+      "sha256": "f03440be667239d2a1b855f1893f663bf0676194b7b953ae4d0fcdbfa0defedd",
       "bytes": 31204
     },
     "bairro/santo-amaro/index.html": {
-      "sha256": "ba72ad2a9e0b4c4dfd04939ba526e78752d1c638d80c1e5fa58d1ab4a510395c",
+      "sha256": "f24ab815d299190296449da18d06129331dfe355fed15f8fdbe27aac733d493b",
       "bytes": 40190
     },
     "bairros/index.html": {
-      "sha256": "2004b221d9d427fd18314c9df0feade5971f9ceb736a784712a997d022712857",
+      "sha256": "adbf45aba71377a4a885f2cc4bfcf57770a7ea8d889725138463dd7b937ec2bf",
       "bytes": 14186
     },
     "busca/index.html": {
-      "sha256": "e174fc859e9a9d124ffdb322904bfc7dce5fa09f0b56fa2ad4467c4ca19ecb56",
+      "sha256": "b435f4da2fc5ab9d308c9c1cfd22f3ea0e69c2bba9890257f7fb674a926b7223",
       "bytes": 12071
     },
     "busca/index.json": {
-      "sha256": "d397352f4032b597f030aacd1075e46bbf2e29486e85023b0bcca48efeaa1a9d",
-      "bytes": 10844
+      "sha256": "a091b1e89dbb729b8ae436818dc93c7b003a9c21f545bc7f6c0ea84991ebb5ca",
+      "bytes": 11195
     },
     "cursos/colorimetria-automotiva-tera-turma-no-senai/index.html": {
-      "sha256": "8ed6162a682aa1dba5c8b4f3a53ed4fcd5a9c19973c7ce92fc94e2e41941df9b",
+      "sha256": "7abeebca0cbe829b163366f8b9027e274d419e0b855932d6bec5652163cb0162",
       "bytes": 56123
     },
     "cursos/curso-de-autocad-2d-no-senai-santo-amaro/index.html": {
-      "sha256": "f6ce3a3ef166eefebdf659e70163f118a802cbc02b4797708f3d9a063ea960c1",
+      "sha256": "9a41329dd3831fb1138e22a7cea725de79c7e8bb806ac48aa65f32da0f7ecaa3",
       "bytes": 56368
     },
     "cursos/curso-de-confeiteiro-aos-sabados-no-senai-santo-amaro-comeca-em-6-de-fev/index.html": {
-      "sha256": "f7f2ad21da5d5d47cf12fa1f9048432637aec11c4c077991a6987c9003043f88",
+      "sha256": "888e6852603271519c7118c44e88ee241afc0d9215859fa2533033f1aaf42af8",
       "bytes": 56538
     },
     "cursos/curso-de-confeiteiro-no-senai-santo-amaro-comeca-em-2-de-fevereiro/index.html": {
-      "sha256": "4a638e9724318761f4731232cba107b8da41da09f98f4ee91f96ac884710fda2",
+      "sha256": "d93b2abdee1861b993a87c74ffd0d7fd433bc22d875975b9709e1e175bcdf617",
       "bytes": 56459
     },
     "cursos/curso-de-empilhadeira-comeca-em-16-de-janeiro-no-senai-santo/index.html": {
-      "sha256": "bb0a5473addaa9416801707d74488a7d3c41f1f0304d7193f19b62381c3acc76",
+      "sha256": "21092aa0bcdf01720a34a9f285a1ab62cc1c1b9e16f06b6376c646d3a6652129",
       "bytes": 56380
     },
     "cursos/curso-de-fabricacao-de-ovos-de-pascoa-no-senai-santo-amaro/index.html": {
-      "sha256": "d11855cbb8caabbf4a73f9c632a18dd2dc6ca9ae6bce8b493e9bff215e77e8e9",
+      "sha256": "6176c91d590b1c6a57661ee731da6978bdadef199841f0c2cfbc3a3675725c32",
       "bytes": 55841
     },
     "cursos/curso-de-manutencao-em-climatizacao-no-senai/index.html": {
-      "sha256": "148009526ff0c82ee61389f4422e1bd458e6e896971794b0274c335d3cb77c54",
+      "sha256": "e5cd47eeb5e16e51eb10778cc6768e918cdea0e955f574ff260ca130aff0cc62",
       "bytes": 56034
     },
     "cursos/curso-de-manutencao-em-refrigeracao-comercial-no-senai/index.html": {
-      "sha256": "2bc9f061d83cf1d6933727ab63b2eec5e04ca56cff0f58e307b342de5953149d",
+      "sha256": "3b05a2891def703b45669beae5213bcb8493159e75b63d65e8dfd604905d967f",
       "bytes": 57322
     },
     "cursos/curso-de-manutencao-em-sistemas-vrf-no-senai/index.html": {
-      "sha256": "24f94c8292e8ead10b96a4505761a50167c022d09f4cf9454c7bbd97f1bbaaf2",
+      "sha256": "2054d54906dbe636f690eec7658e0f5f17381015845f924f1e8d5025c784ce0a",
       "bytes": 56016
     },
     "cursos/curso-de-mecanico-de-climatizacao-comeca-em-19-de-janeiro-no-senai/index.html": {
-      "sha256": "960c365940e32a0b9cea5756fb092d4fa801120ba3dc7e48a7f81cca466821e7",
+      "sha256": "edb005cefa434eb1c59eabf3e1d0b4f544df20302e326d5ae30e41e1920fcfd8",
       "bytes": 56638
     },
     "cursos/curso-de-mecanico-de-climatizacao-comeca-em-janeiro-no-senai/index.html": {
-      "sha256": "1789fa28fed556693bb066acaedd74f6dcdf6a2fc6128d9e8397c5404ade62a4",
+      "sha256": "aab94433b600f67d7472d7f5cce6e5821d06d9aa8c915542c2ef2a2d65352dfc",
       "bytes": 56517
     },
     "cursos/curso-de-operacao-de-empilhadeira-no-senai-santo/index.html": {
-      "sha256": "ea68297e0b67edb3d9889c18532ed1ffb9401d8a5c8a4596dcf15a61d2e28dc2",
+      "sha256": "3b6871a5fdbd507c91e5115bdfdb79cfebd5ff88dcf09394528124ee0bfc79bc",
       "bytes": 56295
     },
     "cursos/curso-de-pilotagem-de-drone-tem-turma-no-senai-santo/index.html": {
-      "sha256": "341a9f980378859cbe9095c136b3a5c76a6827a8546100512bf03076beca0d6e",
+      "sha256": "5ef62af0caaf781dd1d0528209a34516563a4200940cb1c73f1d0e46ca8df8a9",
       "bytes": 55994
     },
     "cursos/curso-de-refrigeracao-comercial-no-senai-ipiranga-comeca-em-23-de/index.html": {
-      "sha256": "bf93f5d7ccb5452cd4eb973969257ff422934e39116191d8f8a3eff243c8d7bd",
+      "sha256": "32fe84964e5c18a62f88cc76c636faf98f646d81a21f43348ae0b570f0b57965",
       "bytes": 56452
     },
     "cursos/curso-sobre-motocicletas-harley-davidson-no-senai/index.html": {
-      "sha256": "2a34bf2e036488f32347081648233e192cf6d3fccec740b4677d8723d0a41eed",
+      "sha256": "7a2f951d7dfb9e88a189aa48ba4b4036a760f2408b6063f6147ed849acb51ffc",
       "bytes": 56321
     },
     "cursos/index.html": {
-      "sha256": "fce233155a5d4596887e330ddf140b44ef582ace459bf36dd030f6bf8520cb4c",
+      "sha256": "7b3cdf964e59cc4869a35b5a3df2c548eb55deab125e476671f4bda3a853f718",
       "bytes": 98738
     },
     "cursos/ipiranga/index.html": {
-      "sha256": "35635f53869987b08312ace210715c7ae7c5422f62feced83823b84ac29a4ad8",
+      "sha256": "29bff6974b4649f484e918a70fe223316054e50da3717b1e9faf06066031fc81",
       "bytes": 66804
     },
     "cursos/santo-amaro/index.html": {
-      "sha256": "944abed0cdd2d1116581274145640899606bdafd9289cfc5e6089aacaafa60d7",
+      "sha256": "d74494a0d8d08e6ff1b296fa54b002a594007dfb9946ea36f6948b05a55873f5",
       "bytes": 63115
     },
     "exclusao-de-dados/index.html": {
-      "sha256": "d951526c7b7c6f792f7cb4df4aeaeb3d85ab0aba040e79ac941908610c905d39",
+      "sha256": "fbb8c954b2ffb1f5cf7ee6e7e5e2c02a7cf8522f8057ca7f48cd1b356789ecd6",
       "bytes": 13294
     },
     "expediente/index.html": {
-      "sha256": "18cd40a1267824c89a9a860b52383e9e0c9b399199dfef7074afe27067d7228e",
+      "sha256": "2b9fa6e7ce70c8102ac83a84351542836023a5c2cd5d25d0f9bc076e87417eec",
       "bytes": 13330
     },
     "index.html": {
-      "sha256": "7700fa00127061743941ddcbdcc735fc33f2d844dfe4b8d36fa6ee9f92a6313a",
-      "bytes": 131120
+      "sha256": "2f918669623e18fef87a75a1f4fbe4e1cdcd09a57b6d946b8f72ec0fc027cc78",
+      "bytes": 131924
     },
     "licenses/icons.txt": {
       "sha256": "b69331bf4b9f524658f9ca25fc1c61cb558073436489f1af33b0098e50f02ef0",
@@ -2521,76 +2644,80 @@
       "bytes": 4314
     },
     "llms.txt": {
-      "sha256": "1acef76b513a09679965e6fa19de93493e7eea4f28078d63a105387a676b547d",
-      "bytes": 6585
+      "sha256": "70c97f54645da036477089cebcad6f15942f69c1b7e1ead9b4317e57d9686bf6",
+      "bytes": 6767
     },
     "mobilidade/index.html": {
-      "sha256": "27c9c7416f4a84bdad09352014c5c78d182b995c09203c10efcb7a9d8bc686e7",
+      "sha256": "f6505e8c359aa67a4c7151acb2112ee68c083bede0a8d647bb1e7e93c4186714",
       "bytes": 42419
     },
     "mobilidade/linha-9-esmeralda-velocidade-reduzida-as-d8f004/index.html": {
-      "sha256": "d6bfbf51c6d4349dede3821fbb3f98ccf45ef6c482bc59e7d61049685401a35f",
+      "sha256": "05d40f9457b85c7813f2676ae7b42f270b0a9caf9e17049cb526bf3252d5d278",
       "bytes": 44309
     },
     "mobilidade/metro-de-sao-paulo-tera-operacao-especial-no-natal-e-no/index.html": {
-      "sha256": "9eaf856fa183bb355c970840dafe7565dd13047528e390aa858c56954830a51b",
+      "sha256": "0416d0d04371b458140375c547bbb539c6a733443dcb593eafd94f418103c975",
       "bytes": 45060
     },
+    "noticias/atividades-gratuitas-de-ferias-na-fabrica-de-cultura-jardim-sao/index.html": {
+      "sha256": "181197d8e02a490cf9f7182a8ff92ad84eba60f7dc9a2b9d3abfd7e0afa8fcab",
+      "bytes": 41611
+    },
     "noticias/bom-prato-capao-redondo-e-santo-amaro-abrem-no/index.html": {
-      "sha256": "0c6799c92e0a3db577dcbd64893c9f7d7d225353cd88d621ad5c7f403fed27a0",
+      "sha256": "2957381b05b54370e5123ddebc7b19d1aaa7fc76d688055c82bf421aa4c0dd65",
       "bytes": 41545
     },
     "noticias/campeonato-paulista-de-automobilismo-encerra-temporada-em/index.html": {
-      "sha256": "15dfbba257d6466974a5a1a9426ec0c21b8b4b6a0a89dd9fc1f5ccb31e04a9e4",
+      "sha256": "043f21ffef61069d5972921ab4f4ff20d3bb6f5c04b6984a5a2af21c7c8d402f",
       "bytes": 46999
     },
     "noticias/estudante-de-marsilac-fez-intercambio-na-australia-em/index.html": {
-      "sha256": "29df94197660ddb65d6a1d7bda340424124d5db62d10f93069aa552e3967fe57",
+      "sha256": "bb18c83f63601563f7612085c438293e895d069b2c2e4dc6f13574365bf0d8b3",
       "bytes": 41806
     },
     "noticias/index.html": {
-      "sha256": "f1be446310a2e5a63e617bc506ff61c5ea608c92ebc93a1f1cbba754b17fdd64",
-      "bytes": 85982
+      "sha256": "1f1d7948648f70a00acffd3b9ffa5fe55b15cce2a96a9adca104b2b16f168477",
+      "bytes": 90667
     },
     "noticias/inscricoes-para-vagas-remanescentes-do-cades-terminam-em-17-de-dezembro/index.html": {
-      "sha256": "d89c13eec2094bdbf8ed657b6635cfaae264ab4acb15451fab2a9e83fa819476",
+      "sha256": "6714c35ba48bcd8e7f1207bd76c968e932dcfd2d4779ac955cfc7b6164bffd74",
       "bytes": 47219
     },
     "noticias/linha-17-ouro-tera-operacao-parcial-entre-congonhas-e-campo/index.html": {
-      "sha256": "80b72f63b5f5438762c96b817f729fb11b47081b7d7549e61c0c2cbf36cf3a72",
+      "sha256": "3d08021fc981a6c007277a0aa376b1096653e057318ae425fa825f339a1f44fd",
       "bytes": 41901
     },
     "noticias/passeios-gratuitos-e-trilhas-monitoradas-no-polo-de/index.html": {
-      "sha256": "316314ad30bf4162dd3997fb0b4074ed0664cca55c7ec78e2e105cdf76ae131a",
+      "sha256": "2f9824b549acd235b46b781ed0a5579bc4194be1ec3b59cb4e8434fd8136d160",
       "bytes": 47026
     },
     "noticias/prefeitura-inaugura-casa-mae-paulistana-no-campo/index.html": {
-      "sha256": "98f9333f99f478c180dfb09642a3de90b0a7089bca999ee493a94955a0ef0ec1",
+      "sha256": "9aaf440fbcfb33c617cb8e875fe02bada53744f6afb082f207e1fbe10242d033",
       "bytes": 41567
     },
     "noticias/primavera-sound-reuniu-mais-de-85-mil-pessoas-no-autodromo-de/index.html": {
-      "sha256": "001131a4d56fa71c4a23489bf45bf941abc125d386bbcb22c57d724d40c69807",
+      "sha256": "657ddabf072eb68800c204f694d9f5526ee8019bd0f100729b12956ae15545de",
       "bytes": 46788
     },
     "noticias/programa-ambiental-destinou-mais-de-r-1-2-milhao-a-conservacao-na-zona/index.html": {
-      "sha256": "17d77bd8b77824570dfc22497f719eb4ef5ecc36bffde88bed2a7bafaf180cc9",
+      "sha256": "a3b79c9359a11e7564f210fc19a0df999a0519ad1a3963b89bffd225ec687455",
       "bytes": 47069
     },
     "noticias/programa-mananciais-da-zona-sul-participa-de-encontro-em/index.html": {
-      "sha256": "801f8e3dbdf9fc45c1862f8f91acbbd3c954fd49255beb5c9c7560b0fe6672aa",
+      "sha256": "b197356849ecde7281e5bd086aeab3be88ae69adea39968c3442b1677a0db5cd",
       "bytes": 46820
     },
     "noticias/programa-mananciais-registra-entregas-e-obras-na-zona/index.html": {
-      "sha256": "2ecbe62fcaf734f255de1dd6f02406b5d82c2743881ce41cae32f29d25dadfb9",
+      "sha256": "b5605327a106badde3815644885c010655cb72e0c9785e326ad6b3a548713849",
       "bytes": 46357
     },
     "noticias/vistoria-prepara-rua-laguna-em-santo-amaro-para/index.html": {
-      "sha256": "8cfd4518a80ef78d3e3e9418f97b08e6d2c9962844507b38748935326221795b",
+      "sha256": "1b6bad318ba3cdd1c85bebd20bb33f89815241434b577b2f2b1fe865b67b4d6f",
       "bytes": 46516
     },
     "painel.json": {
-      "sha256": "8370c0699386fc6c557ceca7caa75bddb33e2fcae0cd583a9f9a16afad0cfb1d",
-      "bytes": 40801
+      "sha256": "366a2d7fc9982313e92f4ddf4c3782f02bd5207131cd701146464ae13b81b670",
+      "bytes": 40818
     },
     "painel/aovivo-render.js": {
       "sha256": "703286b4e2e9b0643e185387e3d8c46cf590b2247e9c854a59a76f21f4d4c3d6",
@@ -2601,8 +2728,8 @@
       "bytes": 1914
     },
     "painel/aovivo.json": {
-      "sha256": "99971ec89b512a9f8c18a8e0932f3fccf31835c907089fc91c3d292e072859c3",
-      "bytes": 8906
+      "sha256": "24971734fa2485b8480203bb96d5191b0ea8f2ed740444d119cb44c9fa383c2b",
+      "bytes": 8932
     },
     "painel/config.json": {
       "sha256": "ec13b768872ffb19e0746c7d86b733178276ec463faa7c3df88090e918eeab43",
@@ -2641,8 +2768,8 @@
       "bytes": 4314
     },
     "painel/index.html": {
-      "sha256": "1bd93872306fd0fdf857d3d14da558e5e1349cbf3bdfb721ef5023400172ded6",
-      "bytes": 61989
+      "sha256": "48b6dc1fa515c0301b91d2772ffb437a0264b44dbf57dbabc4515cfb294658bd",
+      "bytes": 62018
     },
     "painel/painel.css": {
       "sha256": "3959e5fbaed3439acc045005a652f80410f07d0d5ad2c3947354841045ae39ad",
@@ -2653,15 +2780,15 @@
       "bytes": 1891
     },
     "painel/painel.json": {
-      "sha256": "8370c0699386fc6c557ceca7caa75bddb33e2fcae0cd583a9f9a16afad0cfb1d",
-      "bytes": 40801
+      "sha256": "366a2d7fc9982313e92f4ddf4c3782f02bd5207131cd701146464ae13b81b670",
+      "bytes": 40818
     },
     "painel/render.js": {
       "sha256": "1499259dc8e655bd93a7e7a916f9a05bf9f836b63fca6130f65671f808e73500",
       "bytes": 23204
     },
     "privacidade/index.html": {
-      "sha256": "257906cd711c16078c992d90de5f2672c0cd6ce8ad1cc12a4999e63f87adb5a7",
+      "sha256": "bb90f4a47e7c8c0c6e71e32be174a2177d72bbbb3065b6903c07c34545063419",
       "bytes": 15411
     },
     "robots.txt": {
@@ -2669,31 +2796,31 @@
       "bytes": 72
     },
     "servicos/index.html": {
-      "sha256": "5293dde72cc07047bbf5ae08a06593a1e71fcca6bc9fd327dd61eb253558a861",
+      "sha256": "f1e791bf6d933c26cac17d2d1171d694d1296678a00c93c3c0acff2ac8ecb39f",
       "bytes": 40303
     },
     "servicos/paraoficina-movel-atende-em-interlagos-em-6-de/index.html": {
-      "sha256": "ce02a5e4106982354a7e6f9b36ec0820b9048c3644cfbfe55d60766c4538ba63",
+      "sha256": "18b0e6753759fcde9bb9f7ee862bc67d4439470a60299efb31dcee2a1241e235",
       "bytes": 41615
     },
     "servicos/paraoficina-movel-faz-reparos-na-unidade-campo-limpo-em-5-de/index.html": {
-      "sha256": "0ffe6769c0f1fc4d94a9dcecea5efe31b2769025d05298c4456c934df4a44a62",
+      "sha256": "970bc3706dc1edbcc6e2a158ed4e93852385985e58e61a6060cdf21e8cbe2d18",
       "bytes": 41730
     },
     "sitemap.xml": {
-      "sha256": "4d99655c3832e9065f56b4a0879de41df7b9dec3042acbdaf73da5eea8eacf2c",
-      "bytes": 4998
+      "sha256": "30083b5320e8fba45fb8988c121b426dd41d368789ab8c7bdbc63215ec358cf9",
+      "bytes": 5121
     },
     "vagas/cejam-abre-selecao-para-tecnico-de-gasoterapia-em-hospitais-de-sao/index.html": {
-      "sha256": "c4bdae4d6a2da4eae05fbec32d57d9c3a729e27a9ab12e2873d47002c9c6811c",
+      "sha256": "937f24e5266cebdf36082eafa17a7c19bf768a4d1d09033b0b6dd10a88ae9453",
       "bytes": 43692
     },
     "vagas/cejam-seleciona-medico-mastologista-para-a-regiao-sul-de-sao/index.html": {
-      "sha256": "0aec71b93e3259b0e930a29057b8af59c6a9b5a190b926d44903a2a1100e9c0c",
+      "sha256": "d72e7fe98e68c27a4ae8579e32894d5006e5d38fba19abb1b23966e8767fdcfa",
       "bytes": 42831
     },
     "vagas/index.html": {
-      "sha256": "6f28e86febcc921a7339690b9c47b5078bdbdf08e05f136f5f2ceaea8cffbd13",
+      "sha256": "4a50a26e434514111249e7dc0ba359772d9a8b81473734d215d31399de73a63f",
       "bytes": 40306
     }
   }
