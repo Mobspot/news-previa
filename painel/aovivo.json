@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "gerado_em": "2027-01-01T11:33:28Z",
+  "gerado_em": "2027-01-01T11:47:29Z",
   "intervalo_s": 5,
   "agentes": [
     {
@@ -21,8 +21,8 @@
       "id": "lex",
       "nome": "Lex",
       "estado": "ligado",
-      "acao": "Lex aprovou uma matéria",
-      "em": "2027-01-01T11:32:37Z"
+      "acao": "Lex reconferiu a ficha de uma matéria",
+      "em": "2027-01-01T11:46:35Z"
     },
     {
       "id": "jimmy",
@@ -35,8 +35,8 @@
       "id": "perry",
       "nome": "Perry",
       "estado": "ligado",
-      "acao": "Perry montou o site (sem mudança)",
-      "em": "2027-01-01T11:15:32Z"
+      "acao": "Perry publicou 1 matéria",
+      "em": "2027-01-01T11:32:38Z"
     },
     {
       "id": "krypto",
@@ -78,7 +78,7 @@
       "nome": "Martha",
       "estado": "ligado",
       "acao": "Martha conferiu Fundo Social de SP (Escolas de Qualificação): nada novo",
-      "em": "2027-01-01T10:53:30Z"
+      "em": "2027-01-01T11:39:30Z"
     },
     {
       "id": "steve",
@@ -99,7 +99,7 @@
       "nome": "Pete",
       "estado": "ligado",
       "acao": "Pete conferiu Subprefeituras da Zona Sul (Prefeitura de SP): nada novo",
-      "em": "2027-01-01T10:51:19Z"
+      "em": "2027-01-01T11:37:05Z"
     },
     {
       "id": "cat",
@@ -112,22 +112,22 @@
       "id": "chloe",
       "nome": "Chloe",
       "estado": "ligado",
-      "acao": "Chloe conferiu Agência SP (Governo do Estado): 1 novo",
-      "em": "2027-01-01T10:43:36Z"
+      "acao": "Chloe conferiu Agência SP (Governo do Estado): nada novo",
+      "em": "2027-01-01T11:34:36Z"
     },
     {
       "id": "irons",
       "nome": "Irons",
       "estado": "ligado",
-      "acao": "Irons conferiu Metrô de São Paulo (Direto do Metrô e avisos): 1 novo",
-      "em": "2027-01-01T11:32:25Z"
+      "acao": "Irons conferiu Metrô de São Paulo (Direto do Metrô e avisos): nada novo",
+      "em": "2027-01-01T11:46:35Z"
     },
     {
       "id": "natasha",
       "nome": "Natasha",
       "estado": "ligado",
       "acao": "Natasha conferiu Motiva Trilhos (ViaQuatro e ViaMobilidade): nada novo",
-      "em": "2027-01-01T11:33:23Z"
+      "em": "2027-01-01T11:47:14Z"
     },
     {
       "id": "nia",
@@ -138,6 +138,11 @@
     }
   ],
   "eventos": [
+    {
+      "em": "2027-01-01T11:32:38Z",
+      "agente": "perry",
+      "texto": "Perry publicou 1 matéria"
+    },
     {
       "em": "2027-01-01T11:32:37Z",
       "agente": "lex",
@@ -182,27 +187,22 @@
       "em": "2027-01-01T10:43:53Z",
       "agente": "lex",
       "texto": "Lex devolveu um texto para reescrita"
-    },
-    {
-      "em": "2027-01-01T10:43:47Z",
-      "agente": "lois",
-      "texto": "Lois escreveu um texto"
     }
   ],
   "hoje": {
-    "coletas": 173,
+    "coletas": 178,
     "itens_novos": 3,
     "textos": 4,
     "aprovadas": 3,
     "devolvidas": 1,
     "reprovadas": 0,
-    "publicadas": 2,
+    "publicadas": 3,
     "expiradas": 0,
     "quebras": 0,
     "posts_redes": 0,
     "custo_ia_usd": 0.0083,
     "custo_ia_brl": 0.04,
-    "no_ar": 32
+    "no_ar": 33
   },
   "ia": {
     "ligada": true,
@@ -348,7 +348,7 @@
       },
       "siga_instagram": 0
     },
-    "atualizado_em": "2027-01-01T11:33:03Z",
+    "atualizado_em": "2027-01-01T11:47:04Z",
     "estado": "ok",
     "ativos_agora": 0
   },
