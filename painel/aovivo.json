@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "gerado_em": "2027-01-01T20:01:29Z",
+  "gerado_em": "2027-01-01T20:17:14Z",
   "intervalo_s": 5,
   "agentes": [
     {
@@ -29,14 +29,14 @@
       "nome": "Jimmy",
       "estado": "ligado",
       "acao": "Jimmy recusou uma foto oficial (fora do padrão)",
-      "em": "2027-01-01T15:01:47Z"
+      "em": "2027-01-01T20:16:19Z"
     },
     {
       "id": "perry",
       "nome": "Perry",
       "estado": "ligado",
       "acao": "Perry montou o site (sem mudança)",
-      "em": "2027-01-01T19:27:14Z"
+      "em": "2027-01-01T20:00:38Z"
     },
     {
       "id": "krypto",
@@ -57,7 +57,7 @@
       "nome": "Kara",
       "estado": "atrasado",
       "acao": "Kara não conseguiu ler Fábricas de Cultura (unidades da Zona Sul)",
-      "em": "2027-01-01T19:29:30Z"
+      "em": "2027-01-01T20:11:35Z"
     },
     {
       "id": "lucy",
@@ -71,7 +71,7 @@
       "nome": "Jonathan",
       "estado": "ligado",
       "acao": "Jonathan conferiu Senai SP: nada novo",
-      "em": "2027-01-01T19:19:50Z"
+      "em": "2027-01-01T20:12:32Z"
     },
     {
       "id": "martha",
@@ -91,15 +91,15 @@
       "id": "ron",
       "nome": "Ron",
       "estado": "ligado",
-      "acao": "Ron conferiu CIEE (estágio e aprendiz na Zona Sul): nada novo",
-      "em": "2027-01-01T19:11:55Z"
+      "acao": "Ron conferiu CIEE (estágio e aprendiz na Zona Sul): 1 novo",
+      "em": "2027-01-01T20:02:02Z"
     },
     {
       "id": "pete",
       "nome": "Pete",
       "estado": "ligado",
       "acao": "Pete conferiu Subprefeituras da Zona Sul (Prefeitura de SP): nada novo",
-      "em": "2027-01-01T19:27:05Z"
+      "em": "2027-01-01T20:16:01Z"
     },
     {
       "id": "cat",
@@ -113,21 +113,21 @@
       "nome": "Chloe",
       "estado": "ligado",
       "acao": "Chloe conferiu Agência SP (Governo do Estado): nada novo",
-      "em": "2027-01-01T19:17:29Z"
+      "em": "2027-01-01T20:11:36Z"
     },
     {
       "id": "irons",
       "nome": "Irons",
       "estado": "ligado",
       "acao": "Irons conferiu Metrô de São Paulo (Direto do Metrô e avisos): nada novo",
-      "em": "2027-01-01T19:48:35Z"
+      "em": "2027-01-01T20:15:26Z"
     },
     {
       "id": "natasha",
       "nome": "Natasha",
       "estado": "ligado",
       "acao": "Natasha conferiu Motiva Trilhos (ViaQuatro e ViaMobilidade): nada novo",
-      "em": "2027-01-01T19:48:30Z"
+      "em": "2027-01-01T20:15:26Z"
     },
     {
       "id": "nia",
@@ -138,6 +138,21 @@
     }
   ],
   "eventos": [
+    {
+      "em": "2027-01-01T20:16:19Z",
+      "agente": "jimmy",
+      "texto": "Jimmy recusou uma foto oficial (fora do padrão)"
+    },
+    {
+      "em": "2027-01-01T20:11:35Z",
+      "agente": "kara",
+      "texto": "Kara não conseguiu ler Fábricas de Cultura (unidades da Zona Sul)"
+    },
+    {
+      "em": "2027-01-01T20:02:02Z",
+      "agente": "ron",
+      "texto": "Ron conferiu CIEE (estágio e aprendiz na Zona Sul): 1 novo"
+    },
     {
       "em": "2027-01-01T19:29:30Z",
       "agente": "kara",
@@ -172,26 +187,11 @@
       "em": "2027-01-01T15:01:47Z",
       "agente": "jimmy",
       "texto": "Jimmy recusou uma foto oficial (fora do padrão)"
-    },
-    {
-      "em": "2027-01-01T15:00:09Z",
-      "agente": "nia",
-      "texto": "Nia serie sem post um post"
-    },
-    {
-      "em": "2027-01-01T14:30:29Z",
-      "agente": "kara",
-      "texto": "Kara não conseguiu ler Fábricas de Cultura (unidades da Zona Sul)"
-    },
-    {
-      "em": "2027-01-01T13:40:24Z",
-      "agente": "kara",
-      "texto": "Kara não conseguiu ler Fábricas de Cultura (unidades da Zona Sul)"
     }
   ],
   "hoje": {
-    "coletas": 342,
-    "itens_novos": 4,
+    "coletas": 350,
+    "itens_novos": 5,
     "textos": 5,
     "aprovadas": 4,
     "devolvidas": 1,
@@ -200,8 +200,8 @@
     "expiradas": 0,
     "quebras": 0,
     "posts_redes": 0,
-    "custo_ia_usd": 0.0149,
-    "custo_ia_brl": 0.08,
+    "custo_ia_usd": 0.0183,
+    "custo_ia_brl": 0.1,
     "no_ar": 32
   },
   "ia": {
@@ -348,7 +348,7 @@
       },
       "siga_instagram": 0
     },
-    "atualizado_em": "2027-01-01T20:01:04Z",
+    "atualizado_em": "2027-01-01T20:17:04Z",
     "estado": "ok",
     "ativos_agora": 0
   },
@@ -390,6 +390,6 @@
       "estado": "aguardando_permissao",
       "codigo": 10
     },
-    "atualizado_em": "2027-01-01T19:48:04Z"
+    "atualizado_em": "2027-01-01T20:03:04Z"
   }
 }
