@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "gerado_em": "2027-01-01T07:21:18Z",
+  "gerado_em": "2027-01-01T07:34:33Z",
   "intervalo_s": 5,
   "agentes": [
     {
@@ -22,7 +22,7 @@
       "nome": "Lex",
       "estado": "ligado",
       "acao": "Lex reconferiu a ficha de uma matéria",
-      "em": "2027-01-01T07:20:30Z"
+      "em": "2027-01-01T07:33:30Z"
     },
     {
       "id": "jimmy",
@@ -36,7 +36,7 @@
       "nome": "Perry",
       "estado": "ligado",
       "acao": "Perry montou o site (sem mudança)",
-      "em": "2027-01-01T07:06:32Z"
+      "em": "2027-01-01T07:20:32Z"
     },
     {
       "id": "krypto",
@@ -50,14 +50,14 @@
       "nome": "Lana",
       "estado": "ligado",
       "acao": "Lana conferiu CEUs da Prefeitura (SME): nada novo",
-      "em": "2027-01-01T06:43:16Z"
+      "em": "2027-01-01T07:26:11Z"
     },
     {
       "id": "kara",
       "nome": "Kara",
       "estado": "atrasado",
       "acao": "Kara não conseguiu ler Fábricas de Cultura (unidades da Zona Sul)",
-      "em": "2027-01-01T06:52:30Z"
+      "em": "2027-01-01T07:32:45Z"
     },
     {
       "id": "lucy",
@@ -71,7 +71,7 @@
       "nome": "Jonathan",
       "estado": "ligado",
       "acao": "Jonathan conferiu Senai SP: nada novo",
-      "em": "2027-01-01T06:45:38Z"
+      "em": "2027-01-01T07:26:46Z"
     },
     {
       "id": "martha",
@@ -120,14 +120,14 @@
       "nome": "Irons",
       "estado": "ligado",
       "acao": "Irons conferiu Metrô de São Paulo (Direto do Metrô e avisos): nada novo",
-      "em": "2027-01-01T07:20:30Z"
+      "em": "2027-01-01T07:34:01Z"
     },
     {
       "id": "natasha",
       "nome": "Natasha",
       "estado": "ligado",
       "acao": "Natasha conferiu Motiva Trilhos (ViaQuatro e ViaMobilidade): nada novo",
-      "em": "2027-01-01T07:20:30Z"
+      "em": "2027-01-01T07:33:30Z"
     },
     {
       "id": "nia",
@@ -138,6 +138,11 @@
     }
   ],
   "eventos": [
+    {
+      "em": "2027-01-01T07:32:45Z",
+      "agente": "kara",
+      "texto": "Kara não conseguiu ler Fábricas de Cultura (unidades da Zona Sul)"
+    },
     {
       "em": "2027-01-01T06:52:30Z",
       "agente": "kara",
@@ -182,15 +187,10 @@
       "em": "2027-01-01T03:36:35Z",
       "agente": "kara",
       "texto": "Kara não conseguiu ler Fábricas de Cultura (unidades da Zona Sul)"
-    },
-    {
-      "em": "2027-01-01T03:30:45Z",
-      "agente": "jimmy",
-      "texto": "Jimmy recusou uma foto oficial (fora do padrão)"
     }
   ],
   "hoje": {
-    "coletas": 88,
+    "coletas": 92,
     "itens_novos": 1,
     "textos": 1,
     "aprovadas": 1,
@@ -348,7 +348,7 @@
       },
       "siga_instagram": 0
     },
-    "atualizado_em": "2027-01-01T07:21:03Z",
+    "atualizado_em": "2027-01-01T07:34:03Z",
     "estado": "ok",
     "ativos_agora": 0
   },
@@ -390,6 +390,6 @@
       "estado": "aguardando_permissao",
       "codigo": 10
     },
-    "atualizado_em": "2027-01-01T07:18:03Z"
+    "atualizado_em": "2027-01-01T07:33:03Z"
   }
 }
