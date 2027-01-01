@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "gerado_em": "2027-01-01T03:01:28Z",
+  "gerado_em": "2027-01-01T03:09:58Z",
   "intervalo_s": 5,
   "agentes": [
     {
@@ -35,8 +35,8 @@
       "id": "perry",
       "nome": "Perry",
       "estado": "ligado",
-      "acao": "Perry montou o site (sem mudança)",
-      "em": "2027-01-01T02:40:36Z"
+      "acao": "Perry tirou 1 do ar",
+      "em": "2027-01-01T03:00:39Z"
     },
     {
       "id": "krypto",
@@ -64,7 +64,7 @@
       "nome": "Lucy",
       "estado": "ligado",
       "acao": "Lucy conferiu Bibliotecas municipais (Biblioteca Viva): nada novo",
-      "em": "2027-01-01T02:17:16Z"
+      "em": "2027-01-01T03:09:08Z"
     },
     {
       "id": "jonathan",
@@ -85,7 +85,7 @@
       "nome": "Steve",
       "estado": "ligado",
       "acao": "Steve conferiu CEJAM (processos seletivos na Zona Sul): nada novo",
-      "em": "2027-01-01T02:14:30Z"
+      "em": "2027-01-01T03:05:25Z"
     },
     {
       "id": "ron",
@@ -120,14 +120,14 @@
       "nome": "Irons",
       "estado": "ligado",
       "acao": "Irons conferiu Metrô de São Paulo (Direto do Metrô e avisos): nada novo",
-      "em": "2027-01-01T02:52:30Z"
+      "em": "2027-01-01T03:05:29Z"
     },
     {
       "id": "natasha",
       "nome": "Natasha",
       "estado": "ligado",
       "acao": "Natasha conferiu Motiva Trilhos (ViaQuatro e ViaMobilidade): nada novo",
-      "em": "2027-01-01T02:52:30Z"
+      "em": "2027-01-01T03:06:30Z"
     },
     {
       "id": "nia",
@@ -138,6 +138,11 @@
     }
   ],
   "eventos": [
+    {
+      "em": "2027-01-01T03:00:39Z",
+      "agente": "perry",
+      "texto": "Perry tirou 1 do ar"
+    },
     {
       "em": "2027-01-01T02:44:30Z",
       "agente": "kara",
@@ -182,15 +187,10 @@
       "em": "2026-12-31T22:02:48Z",
       "agente": "perry",
       "texto": "Perry postou no Instagram e no Facebook"
-    },
-    {
-      "em": "2026-12-31T22:00:38Z",
-      "agente": "lex",
-      "texto": "Lex aprovou um post"
     }
   ],
   "hoje": {
-    "coletas": 1,
+    "coletas": 5,
     "itens_novos": 0,
     "textos": 0,
     "aprovadas": 0,
@@ -202,7 +202,7 @@
     "posts_redes": 0,
     "custo_ia_usd": 0,
     "custo_ia_brl": 0,
-    "no_ar": 33
+    "no_ar": 32
   },
   "ia": {
     "ligada": true,
@@ -348,7 +348,7 @@
       },
       "siga_instagram": 0
     },
-    "atualizado_em": "2027-01-01T03:01:03Z",
+    "atualizado_em": "2027-01-01T03:09:03Z",
     "estado": "ok",
     "ativos_agora": 0
   },
@@ -390,6 +390,6 @@
       "estado": "aguardando_permissao",
       "codigo": 10
     },
-    "atualizado_em": "2027-01-01T02:48:03Z"
+    "atualizado_em": "2027-01-01T03:03:03Z"
   }
 }
