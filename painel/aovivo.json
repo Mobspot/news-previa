@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "gerado_em": "2027-01-02T12:50:35Z",
+  "gerado_em": "2027-01-02T13:01:20Z",
   "intervalo_s": 5,
   "agentes": [
     {
@@ -21,8 +21,8 @@
       "id": "lex",
       "nome": "Lex",
       "estado": "ligado",
-      "acao": "Lex aprovou uma matéria",
-      "em": "2027-01-02T03:19:04Z"
+      "acao": "Lex reprovou um post",
+      "em": "2027-01-02T13:00:44Z"
     },
     {
       "id": "jimmy",
@@ -36,7 +36,7 @@
       "nome": "Perry",
       "estado": "ligado",
       "acao": "Perry montou o site (sem mudança)",
-      "em": "2027-01-02T12:22:39Z"
+      "em": "2027-01-02T12:49:45Z"
     },
     {
       "id": "krypto",
@@ -57,7 +57,7 @@
       "nome": "Kara",
       "estado": "atrasado",
       "acao": "Kara não conseguiu ler Fábricas de Cultura (unidades da Zona Sul)",
-      "em": "2027-01-02T12:07:30Z"
+      "em": "2027-01-02T12:53:35Z"
     },
     {
       "id": "lucy",
@@ -85,7 +85,7 @@
       "nome": "Steve",
       "estado": "ligado",
       "acao": "Steve conferiu CEJAM (processos seletivos na Zona Sul): nada novo",
-      "em": "2027-01-02T12:08:30Z"
+      "em": "2027-01-02T12:58:30Z"
     },
     {
       "id": "ron",
@@ -106,14 +106,14 @@
       "nome": "Cat",
       "estado": "ligado",
       "acao": "Cat conferiu Prefeitura de São Paulo (notícias de todas as secretarias): nada novo",
-      "em": "2027-01-02T12:01:47Z"
+      "em": "2027-01-02T12:56:47Z"
     },
     {
       "id": "chloe",
       "nome": "Chloe",
       "estado": "ligado",
       "acao": "Chloe conferiu Agência SP (Governo do Estado): nada novo",
-      "em": "2027-01-02T12:08:36Z"
+      "em": "2027-01-02T12:53:39Z"
     },
     {
       "id": "irons",
@@ -133,11 +133,31 @@
       "id": "nia",
       "nome": "Nia",
       "estado": "ligado",
-      "acao": "Nia serie sem post um post",
-      "em": "2027-01-01T22:00:09Z"
+      "acao": "Nia montou um post",
+      "em": "2027-01-02T13:00:44Z"
     }
   ],
   "eventos": [
+    {
+      "em": "2027-01-02T13:00:44Z",
+      "agente": "lex",
+      "texto": "Lex reprovou um post"
+    },
+    {
+      "em": "2027-01-02T13:00:44Z",
+      "agente": "nia",
+      "texto": "Nia montou um post"
+    },
+    {
+      "em": "2027-01-02T13:00:09Z",
+      "agente": "nia",
+      "texto": "Nia serie sem post um post"
+    },
+    {
+      "em": "2027-01-02T12:53:35Z",
+      "agente": "kara",
+      "texto": "Kara não conseguiu ler Fábricas de Cultura (unidades da Zona Sul)"
+    },
     {
       "em": "2027-01-02T12:49:44Z",
       "agente": "jimmy",
@@ -167,30 +187,10 @@
       "em": "2027-01-02T08:57:06Z",
       "agente": "kara",
       "texto": "Kara não conseguiu ler Fábricas de Cultura (unidades da Zona Sul)"
-    },
-    {
-      "em": "2027-01-02T08:05:43Z",
-      "agente": "kara",
-      "texto": "Kara não conseguiu ler Fábricas de Cultura (unidades da Zona Sul)"
-    },
-    {
-      "em": "2027-01-02T07:14:30Z",
-      "agente": "kara",
-      "texto": "Kara não conseguiu ler Fábricas de Cultura (unidades da Zona Sul)"
-    },
-    {
-      "em": "2027-01-02T06:23:30Z",
-      "agente": "kara",
-      "texto": "Kara não conseguiu ler Fábricas de Cultura (unidades da Zona Sul)"
-    },
-    {
-      "em": "2027-01-02T05:37:35Z",
-      "agente": "kara",
-      "texto": "Kara não conseguiu ler Fábricas de Cultura (unidades da Zona Sul)"
     }
   ],
   "hoje": {
-    "coletas": 201,
+    "coletas": 204,
     "itens_novos": 1,
     "textos": 1,
     "aprovadas": 1,
@@ -200,8 +200,8 @@
     "expiradas": 0,
     "quebras": 0,
     "posts_redes": 0,
-    "custo_ia_usd": 0.0054,
-    "custo_ia_brl": 0.03,
+    "custo_ia_usd": 0.0776,
+    "custo_ia_brl": 0.42,
     "no_ar": 33
   },
   "ia": {
@@ -344,7 +344,7 @@
       },
       "siga_instagram": 0
     },
-    "atualizado_em": "2027-01-02T12:50:05Z",
+    "atualizado_em": "2027-01-02T13:01:05Z",
     "estado": "ok",
     "ativos_agora": 0
   },
